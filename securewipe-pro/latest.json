@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "### Added\n\n- **Check the last pass (verify):** reads everything the last pass wrote back from the drive, past Windows' cache, and checks it matches.\n- **Clean the file table (NTFS):** overwrites the free entries in NTFS's file table, where very small deleted files can remain. Not on the Windows drive.\n- **Secure Format:** erases a whole spare or removable drive with a Windows full format (NTFS, exFAT or FAT32). Asks for the drive letter and the word ERASE, and refuses the Windows drive, the drive the app runs from, and drives with Windows or a page file on them.\n- Time estimates use the speed measured the last time each drive was wiped.\n- Your verify and file-table choices are remembered.\n\n### Changed\n\n- Updates now come from the public BrainsTrust releases page on GitHub, so update checks work for everyone.",
+  "pub_date": "2026-12-12T16:17:16+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.1.0/SecureWipePro_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlVIMkVhcTRLMXVuSmRBSVRlRlEzeUQyNEFKODU1ZnpBRi9MbXVVQWxGaUNGUEJGa2ZJczNXVnhTb2VvUExnRkRQRVY1UVpiRFROU1lTQzR0ZEZsekFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNDYxCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4wCkMyQktycEtNMzNsREFOcnBESU01ai9maElPekxWRnI0d0lhRHR0N1IvVUZGUDFJcmtUck9hVDhqYktRaitGZ3h2WlhHa2ExOVZzMEFhMjZQRldpT0R3PT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.1.0/SecureWipePro_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlVIMkVhcTRLMXVuSmRBSVRlRlEzeUQyNEFKODU1ZnpBRi9MbXVVQWxGaUNGUEJGa2ZJczNXVnhTb2VvUExnRkRQRVY1UVpiRFROU1lTQzR0ZEZsekFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxNDYxCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4wCkMyQktycEtNMzNsREFOcnBESU01ai9maElPekxWRnI0d0lhRHR0N1IvVUZGUDFJcmtUck9hVDhqYktRaitGZ3h2WlhHa2ExOVZzMEFhMjZQRldpT0R3PT0K"
+    }
+  }
+}
