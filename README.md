@@ -1,0 +1,12 @@
+# BrainsTrust Software Development — app downloads
+
+This repository holds only the release files for BrainsTrust apps: Windows installers (MSI), portable EXEs, Android APKs, web-app zips and the update feeds the apps read. The apps' source code is private.
+
+Each app has a folder here with its download page (README.md) and its update feed (`latest.json`). Files are attached to the releases, tagged `<app>-v<version>`.
+
+Windows files aren't code-signed yet, so Windows SmartScreen may warn before installing ("More info" → "Run anyway").
+
+© 2026 BrainsTrust Software Development. All rights reserved. Support: geffish67@gmail.com
+
+## Apps
+
