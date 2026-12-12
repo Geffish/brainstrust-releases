@@ -10,3 +10,4 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 
 ## Apps
 
+- [Subnet Calculator](subnet-calculator/) 1.2.0: Plans IPv4 and IPv6 networks: subnets, VLSM and address details.

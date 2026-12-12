@@ -1,0 +1,8 @@
+{
+  "name": "Subnet Calculator",
+  "version": "1.2.0",
+  "date": "13/12/2026",
+  "description": "Plans IPv4 and IPv6 networks: subnets, VLSM and address details.",
+  "site": "https://brainstrust-subnet-calculator.web.app",
+  "prerelease": false
+}

@@ -1,0 +1,15 @@
+{
+  "version": "1.2.0",
+  "notes": "### Added\n\n- **Route summary (supernet)** on the Network tools tab: enter two or more IPv4 networks to get the one network that holds them all, how many extra addresses it takes in, and the fewest networks that cover exactly what you entered.\n- **Export to CSV** for IPv6 subnets and VLSM allocations, as the IPv4 table already had.\n- The app remembers the networks and numbers you last entered on each tab.\n\n### Changed\n\n- Downloads and updates now come from the public BrainsTrust releases page on GitHub, so update checks work again.",
+  "pub_date": "2026-12-12T15:05:33+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.2.0/SubnetCalculator_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWxIT1NGR3A0djgvU056RlRyL2d4SHNRSFFXcWo3eS9nVGxNRWhzSlNScXliWlZSKy9vNzRDcmVkT21USFUvOTRSclRtYUtiVldxQUZUMVcxN2FKaVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg3NDM1CWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wCnZEYTJpdU5aNjZDZWNoQUwzcmFnY2tOS2EvekQ3SUdUc2FsL0dhc09IODRaUHhnNndmUW9CQ3BTenViRkd4Sm9ockdhTmpXRCtZejhMYnBKWk5aUENnPT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.2.0/SubnetCalculator_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWxIT1NGR3A0djgvU056RlRyL2d4SHNRSFFXcWo3eS9nVGxNRWhzSlNScXliWlZSKy9vNzRDcmVkT21USFUvOTRSclRtYUtiVldxQUZUMVcxN2FKaVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg3NDM1CWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wCnZEYTJpdU5aNjZDZWNoQUwzcmFnY2tOS2EvekQ3SUdUc2FsL0dhc09IODRaUHhnNndmUW9CQ3BTenViRkd4Sm9ockdhTmpXRCtZejhMYnBKWk5aUENnPT0K"
+    }
+  }
+}
