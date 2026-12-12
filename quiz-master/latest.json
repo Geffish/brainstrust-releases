@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "### Added\n\n- **Teams and scores** in Spin & Solve: 2 to 6 teams take turns, letters earn the wheel's value for each time they appear, and the app tracks whose turn it is and who solved each phrase.\n- **Phrase list** for the host: prepare phrases (with categories) before the game, then put each on the board with **Next phrase**.\n- **Your own questions** in the question vault, which play in Heads or Tails and stay when questions are downloaded again.\n- **Choose categories** for Heads or Tails in Settings.\n\n### Changed\n\n- Downloads and updates now come from the public BrainsTrust releases page on GitHub, so update checks work again.",
+  "pub_date": "2026-12-12T15:30:55+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.1.0/QuizMaster_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMC9TejRsNjByalB0aGpmT3J2d1J3VnoxUmhacEpWTWplWnIxRExQWlM1VjFKQlBSRVNzUzdUdE91NEpNY0ZhQncrSWlYcmlCS29SS1VhZzdmNklYUVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg5MDExCWZpbGU6UXVpeiBNYXN0ZXJfMS4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4wClBSaytML3N3YStRekRqSWVBUVl3MVVuSE5pbGpNa005SEQ0ejZLTDZVRmQ0N3RaSjNHdUUxa2tsQWluQy9KckRYNEt1Sy9Zc201UzlTNFhLMWtaWURnPT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.1.0/QuizMaster_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMC9TejRsNjByalB0aGpmT3J2d1J3VnoxUmhacEpWTWplWnIxRExQWlM1VjFKQlBSRVNzUzdUdE91NEpNY0ZhQncrSWlYcmlCS29SS1VhZzdmNklYUVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg5MDExCWZpbGU6UXVpeiBNYXN0ZXJfMS4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4wClBSaytML3N3YStRekRqSWVBUVl3MVVuSE5pbGpNa005SEQ0ejZLTDZVRmQ0N3RaSjNHdUUxa2tsQWluQy9KckRYNEt1Sy9Zc201UzlTNFhLMWtaWURnPT0K"
+    }
+  }
+}
