@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "### Added\n\n- **Checklist** view: every template for one site in one list. Run each search, record whether it found something, add notes, and export the results as a CSV report. Results are kept for each domain.\n- **Bing and DuckDuckGo**, as well as Google. Queries are adjusted where the engines' operators differ, with a note when a search may find less.\n- **My templates**: save your own queries as templates, with the target domain turned into `{target}` so they work for any site.\n\n### Changed\n\n- Downloads and updates now come from the public BrainsTrust releases page on GitHub, so update checks work again.\n\n### Security\n\n- Updated serde_json to 1.0.157 (RUSTSEC-2026-0649, -0650, -0659).",
+  "pub_date": "2026-12-12T15:56:57+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.1.0/DorkBuilder_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueHZheHM5dVVheXpOQ2NENWk4R2lQd3RDc2UzNU9PYk1HY1RsTlhnRjljbHJ1b1owc2QvVDZHampVSGhWcjlHU1RpdjFqYXNxK0lJUFR5SWtiT0pzTndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg5ODAzCWZpbGU6RG9yayBCdWlsZGVyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApMMldqN1lqYkFuOVhOWmxFRXpIa1BHNTRwMWIyekNudTRCSHFiM1dVQ1lLN3UwU2p1ZE4wZVpaWkwwdC81MkM3WW1CL2E1b1ZHMEVkc2FxVzJUM1RBZz09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.1.0/DorkBuilder_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueHZheHM5dVVheXpOQ2NENWk4R2lQd3RDc2UzNU9PYk1HY1RsTlhnRjljbHJ1b1owc2QvVDZHampVSGhWcjlHU1RpdjFqYXNxK0lJUFR5SWtiT0pzTndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg5ODAzCWZpbGU6RG9yayBCdWlsZGVyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApMMldqN1lqYkFuOVhOWmxFRXpIa1BHNTRwMWIyekNudTRCSHFiM1dVQ1lLN3UwU2p1ZE4wZVpaWkwwdC81MkM3WW1CL2E1b1ZHMEVkc2FxVzJUM1RBZz09Cg=="
+    }
+  }
+}

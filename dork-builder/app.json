@@ -1,0 +1,8 @@
+{
+  "name": "Dork Builder",
+  "version": "1.1.0",
+  "date": "13/12/2026",
+  "description": "Builds advanced search queries that show what a website exposes by mistake, for checking sites you're responsible for.",
+  "site": "https://brainstrust-dork-builder.web.app",
+  "prerelease": false
+}
