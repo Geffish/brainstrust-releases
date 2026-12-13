@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "Universal Updater is now a Windows app, in place of the PowerShell script.\n\n### Added\n\n- **One place for every package manager**: winget, Microsoft Store apps, Chocolatey, Scoop, pip (Python) and npm (Node.js) are found automatically, with a link to get the ones that aren't installed.\n- **Check for updates** lists every available update with its installed and available versions, and changes nothing.\n- **Update selected** updates only the packages you tick, one package manager at a time, with each tool's output live in the **Output log**. **Cancel** stops the tool that's running.\n- **Windows Update**: lists the updates Windows is waiting to install, and opens Windows Update to install them.\n- Administrator rights only when needed: the app runs as you, and Windows asks once when Chocolatey updates.\n- Settings: check when the app starts, include winget packages with unknown versions, update Scoop's buckets before checking.\n- The last check and the log are kept between runs; copy or save the log.\n- Windows installer and portable app, with the BrainsTrust start-up screens, Help Guide, What's New, light and dark themes, and updates.\n\n### Removed\n\n- Ninite: the script ran Ninite installers with a switch only Ninite Pro accepts.\n- The script's restart-as-administrator button: the app asks only when a tool needs it.",
+  "pub_date": "2026-12-13T12:31:02+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.0.0/UniversalUpdater_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNHpUUFdjRGdMVEtVaXJQV1YzTktoQUQ0UVRDeDhHS3h1c2pmZWUyTENZblpINURsQ0h4MXM0YStad3RpY3hPeXVnaGJZWml1Q0k3eTV1QzRyM2RsTHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY0OTQ3CWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4wLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4wCllON2JoSWpZUXpuZC9TNU5GY2R0MzFjcUsrMDlWeGZWdXNJYk9MUUtPNDVpNmUvS2c5WXBrd2pNTGU5TUpoUkxBKzA2Y3I1MWRVZFQwYVRCdlltd0JRPT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.0.0/UniversalUpdater_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNHpUUFdjRGdMVEtVaXJQV1YzTktoQUQ0UVRDeDhHS3h1c2pmZWUyTENZblpINURsQ0h4MXM0YStad3RpY3hPeXVnaGJZWml1Q0k3eTV1QzRyM2RsTHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY0OTQ3CWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4wLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4wCllON2JoSWpZUXpuZC9TNU5GY2R0MzFjcUsrMDlWeGZWdXNJYk9MUUtPNDVpNmUvS2c5WXBrd2pNTGU5TUpoUkxBKzA2Y3I1MWRVZFQwYVRCdlltd0JRPT0K"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Universal Updater",
+  "version": "1.0.0",
+  "date": "13/12/2026",
+  "description": "Checks every package manager on your PC for updates in one place (winget, Microsoft Store, Chocolatey, Scoop, pip and npm, plus Windows Update), shows what would change, and updates what you choose with the output live on screen.",
+  "site": "https://brainstrust-universal-updater.web.app",
+  "prerelease": false
+}
