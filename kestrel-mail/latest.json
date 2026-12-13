@@ -1,0 +1,15 @@
+{
+  "version": "0.4.0",
+  "notes": "### Added\n- **Undo send.** After you choose Send, a bar shows a countdown with **Undo** and **Send now**. Undo opens the message again so you can change it. Choose how long to wait (off, 5, 10, 20 or 30 seconds) in **Settings \u2192 Mail**. The message is saved as a draft while it waits.\n- **Conversation view.** Tick **Conversations** above the message list to group replies with the message they answer. Each conversation shows its newest message and a count; open it to see the rest.\n\n### Changed\n- Downloads and updates now come from the public BrainsTrust releases page (https://github.com/Geffish/brainstrust-releases/tree/main/kestrel-mail). **If you have version 0.3.0, download and install 0.4.0 once by hand**: the update check in 0.3.0 can't reach new versions. Later updates install themselves.\n- Problem reports sent as a GitHub issue go to the BrainsTrust releases repository.",
+  "pub_date": "2026-12-13T09:39:03+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.4.0/KestrelMail_0.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMHZiUG5xZzJQclN3Z3RuVDFSbHA0bEZHN1p0cXhqL1dPY0h5VHFmaFlXQ0dPM3hLUkcyUTlsWUlFbnhZVTROV1JJZG1iL0VHencrYUpYOUtzdE43U3lmU1Z6dVBxc1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM4OTE0CWZpbGU6Rm9udFZhdWx0XzAuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMApxamRUQWQ4NVQ0YlNTTmZ0WEtGZjFyWEFwaHU2NERLZUVtZS9kejBZSnJ5Z2pVNHh2cUJrYnNIZ2Jzc1ZUc3hJd28zWmJaK1lZa3p1ZlNvZ0JWaEpEQT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.4.0/KestrelMail_0.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMHZiUG5xZzJQclN3Z3RuVDFSbHA0bEZHN1p0cXhqL1dPY0h5VHFmaFlXQ0dPM3hLUkcyUTlsWUlFbnhZVTROV1JJZG1iL0VHencrYUpYOUtzdE43U3lmU1Z6dVBxc1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM4OTE0CWZpbGU6Rm9udFZhdWx0XzAuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMApxamRUQWQ4NVQ0YlNTTmZ0WEtGZjFyWEFwaHU2NERLZUVtZS9kejBZSnJ5Z2pVNHh2cUJrYnNIZ2Jzc1ZUc3hJd28zWmJaK1lZa3p1ZlNvZ0JWaEpEQT09Cg=="
+    }
+  }
+}

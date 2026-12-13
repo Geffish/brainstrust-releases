@@ -19,6 +19,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [FontVault](font-vault/) 0.4.0: FontVault — catalogue, preview and inspect fonts
 - [Hard Drive Defragmenter](hard-drive-defragmenter/) 0.2.0: 
 - [Household Inventory Manager](household-inventory-manager/) 1.2.0: Keeps a list of your household's belongings: what each item is, where it is, where it's going when you move, how many there are, what they're worth, and a photo.
+- [Kestrel Mail](kestrel-mail/) 0.4.0: Kestrel Mail - secure email, news, feeds, calendar and contacts (Tauri)
 - [Pool Queue Manager](pool-queue-manager/) 1.1.0: 
 - [Quiz Master](quiz-master/) 1.1.0: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
 - [Random Value Generator](random-value-generator/) 0.2.0: 
