@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "First release. Network Tools replaces four apps: NetScope, Network Discovery, Self Port Scanner and Fingerprint Collector.\n\n### Added\n\n- **Network:** finds every device on the ranges you choose (ARP, ping, TCP, neighbour cache, mDNS and SSDP), with its name, maker, type and open services. Device details have quick actions: open its web page or shared folders, connect with Remote Desktop, wake it with Wake-on-LAN, or check it again.\n- **Your devices:** name your devices, mark them as known, and see which are new or missing since the last scan. The last 100 scans are kept.\n- **Map:** a map of the last scan, with the router in the middle and devices grouped around it by type.\n- **Security:** risky and out-of-date services explained in plain English, and an optional default password check for one device at a time (private addresses only, after you confirm).\n- **This device:** its fingerprint history, network interfaces and Wi-Fi, its listening ports with the program that owns each, and a check of any port range.\n- **Attached:** USB devices, drives, printers, monitors and other plugged-in devices.\n- **Reports:** a full report as HTML (print it to PDF), JSON, CSV or text.\n- Automatic scans every 15 minutes to once a day while the app is open, with notifications for new and missing devices.\n- Import your history from Fingerprint Collector (This device \u2192 History \u2192 Import CSV).\n- Help Guide, themes, settings backup, update checks and Report a problem.\n\n### Changed from the old apps\n\n- One scanner instead of three: Fingerprint Collector's, which finds and identifies the most devices.\n- No system-tray mode or start at sign-in in this version. Automatic scans run while the app is open.\n- No web version: a browser can't scan a network.",
+  "pub_date": "2026-12-13T13:00:34+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.0.0/NetworkTools_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VEFjdHB4UE8yU21EL2d5Wm1McjB6NGNObGVtbWJIT1BQUDRacms0SmxqUCs0SHlXM2FFNGd5Rk5MYlM3WUZwSzkyYVY2WmNBL04za0x4NkJFZjNjQndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY2MTU1CWZpbGU6TmV0d29yayBUb29sc18xLjAuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjAKSkhrb3R3TVhNUzJ2ZXNyZ1V3dnQxemRQcW5FekNLWnBUUFE1WUNMUmNUNC9PZVpMT0IxRVhRa1psYStGMnExL3hmeklLeTdaUmVUUEtiM1oyU1NkQ0E9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.0.0/NetworkTools_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VEFjdHB4UE8yU21EL2d5Wm1McjB6NGNObGVtbWJIT1BQUDRacms0SmxqUCs0SHlXM2FFNGd5Rk5MYlM3WUZwSzkyYVY2WmNBL04za0x4NkJFZjNjQndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY2MTU1CWZpbGU6TmV0d29yayBUb29sc18xLjAuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjAKSkhrb3R3TVhNUzJ2ZXNyZ1V3dnQxemRQcW5FekNLWnBUUFE1WUNMUmNUNC9PZVpMT0IxRVhRa1psYStGMnExL3hmeklLeTdaUmVUUEtiM1oyU1NkQ0E9PQo="
+    }
+  }
+}

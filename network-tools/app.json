@@ -1,0 +1,8 @@
+{
+  "name": "Network Tools",
+  "version": "1.0.0",
+  "date": "13/12/2026",
+  "description": "Finds the devices on your network, checks them for risky services, and shows what this device has open and plugged in.",
+  "site": "https://brainstrust-network-tools.web.app",
+  "prerelease": false
+}

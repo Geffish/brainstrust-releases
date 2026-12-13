@@ -25,6 +25,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Kestrel Mail](kestrel-mail/) 0.4.0: Kestrel Mail - secure email, news, feeds, calendar and contacts (Tauri)
 - [Konnektor](konnektor/) 1.1.0: 
 - [Loyalty Card Wallet](loyalty-card-wallet/) 0.3.0: 
+- [Network Tools](network-tools/) 1.0.0: Finds the devices on your network, checks them for risky services, and shows what this device has open and plugged in.
 - [Photo Series](photo-series/) 0.4.0: 
 - [Pool Queue Manager](pool-queue-manager/) 1.1.0: 
 - [Quiz Master](quiz-master/) 1.1.1: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
