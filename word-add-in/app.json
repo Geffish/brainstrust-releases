@@ -1,0 +1,8 @@
+{
+  "name": "BrainsTrust Word Add-In",
+  "version": "1.0.0",
+  "date": "13/12/2026",
+  "description": "Microsoft Word add-in with a BrainsTrust ribbon tab. Clean Up tidies double spaces, empty paragraphs, and spaces around tabs and at paragraph ends, in one undoable step.",
+  "site": null,
+  "prerelease": false
+}

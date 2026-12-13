@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "notes": "### Added\n- A Word add-in (`BrainsTrustWord.dotm`) with a **BrainsTrust** ribbon tab, in place of the old macro you had to paste into Word by hand.\n- **Clean Up** tidies the selected text, or the whole document if nothing is selected: double spaces, empty paragraphs, spaces around tabs, and spaces at the end or start of paragraphs.\n- Options are check boxes on the ribbon and are remembered; **Reset options** puts them back.\n- One **Ctrl+Z** undoes a whole clean-up, and a message says how many characters were removed.\n- Install.cmd installs it for the current user (no administrator rights), and `-Uninstall` removes it.\n\n### Changed\n- Spaces before and after paragraph marks are now ribbon options instead of two questions on every run.\n- It only tidies inside the selection when there is one, and stops safely on a protected document.\n- Renamed the source from `WordClaenup.vba` (typo) to the add-in's modules in `src/`.",
+  "pub_date": "2026-12-13T09:06:55+00:00",
+  "platforms": {}
+}
