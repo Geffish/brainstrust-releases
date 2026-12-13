@@ -1,0 +1,15 @@
+{
+  "version": "2.1.0",
+  "notes": "### Added\n- Evidence: each matching page is saved exactly as received, with a JSON record of URL, title, matched terms, time found (UTC) and SHA-256 hash, in the app's data folder. Open folder / Delete all evidence under the status line. Only text and HTML pages, at most 10 MB each.\n- Scheduled scans: repeat the scan every 1, 3, 6, 12 or 24 hours while the app is open. Pages that match a term for the first time get a \"New\" badge; scheduled scans that find new matches show a system notification.\n- Data handling dialog listing what stays on the device and what is sent where, with Forget known matches.\n- Update checks (asked once): signed in-app updates on Windows, a notice with the download page on Android.\n\n### Changed\n- First-start agreement 1.1 spells out the authorised-use rules and data handling (asked again once).\n- Results show when each page was found; exports include `found_at` and `evidence`.\n- Downloads moved to https://github.com/Geffish/brainstrust-releases/tree/main/darkweb-scraper.\n- Privacy Policy 1.1.\n- Footer shows the real version (it said 2.0.0).",
+  "pub_date": "2026-12-13T08:57:52+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/darkweb-scraper-v2.1.0/DarkWebIntelligenceScraper_2.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2NiUHZuZUtzY0JaVis2aFlrZTdBL29SYUZQWjRlaDQvVkt5alJFWGlzellJYmFIMGx6RUhCcUpTR3Z5VkMwSkwvMWZoOGZyOVhkU1dqaE5SU0lpWmVaRVQ1RU9PZ2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUxNjEzCWZpbGU6RGFyayBXZWIgSW50ZWxsaWdlbmNlIFNjcmFwZXJfMi4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMS4wCmRvY0RXZ2M3aExQSEYzWHhEeDEzdUlZQTVjbkVzbVZvaXVUKzk3MjY0bmxVSG1zaGtpcHpGcGYwdWV5UjRTck9WR0NzdEYvM0RRTnd0MnF6MXpmdEFRPT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/darkweb-scraper-v2.1.0/DarkWebIntelligenceScraper_2.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2NiUHZuZUtzY0JaVis2aFlrZTdBL29SYUZQWjRlaDQvVkt5alJFWGlzellJYmFIMGx6RUhCcUpTR3Z5VkMwSkwvMWZoOGZyOVhkU1dqaE5SU0lpWmVaRVQ1RU9PZ2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUxNjEzCWZpbGU6RGFyayBXZWIgSW50ZWxsaWdlbmNlIFNjcmFwZXJfMi4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMS4wCmRvY0RXZ2M3aExQSEYzWHhEeDEzdUlZQTVjbkVzbVZvaXVUKzk3MjY0bmxVSG1zaGtpcHpGcGYwdWV5UjRTck9WR0NzdEYvM0RRTnd0MnF6MXpmdEFRPT0K"
+    }
+  }
+}
