@@ -1,0 +1,15 @@
+{
+  "version": "0.3.0",
+  "notes": "### Added\n- Skills on employees (e.g. RSA, First aid) and an optional required skill per shift; the roster checks warn when the person rostered doesn't have it.\n- Suggestions for open shifts: people who are set up for the venue, senior enough, skilled, not on leave, available, not already rostered and under their weekly limit, cheapest first and then fewest hours this week, with one-click Assign.\n- Weekly wage budget per venue, with a roster warning when a week goes over it.\n- Junior rates: a percentage of the configured adult rate per employee.\n- Import public holidays from an .ics calendar file (Pay rates \u203a Public holidays).\n- Update checks (asked once): signed updates from https://github.com/Geffish/brainstrust-releases/tree/main/shift-scheduler.\n- BrainsTrust start-up screens.\n\n### Changed\n- Windows only, MSI installer only. 0.1.0's NSIS installer, macOS and Linux files are withdrawn.\n- 0.1.0 installs need one manual update to 0.3.0 (0.1.0 had no update check).",
+  "pub_date": "2026-12-13T10:56:28+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shift-scheduler-v0.3.0/ShiftScheduler_0.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSazVHQU04NWRiR3dmUlE3Mmw4anpaQ3dsdjU2TkgxeGtzNk5tOUhKU2lOa25vc3F1WDRpWDE4N2pqdGVoSm03RitISHZvaVhMKzFLZnZtdGNaSkE4MWEyWFlMTVphQXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU5Mzg3CWZpbGU6U2hpZnQgU2NoZWR1bGVyXzAuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjMuMAoxQzVzR1hmaG5CbWsxemdyckkzNk1nMVVmbEhqWTBpNjJKWTBYRkRWdk95Zm13anN6N3hGVzNYb2tzVlFHQ0h3TUtTSXRHVTRZN0IwdWRselpaT05CQT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shift-scheduler-v0.3.0/ShiftScheduler_0.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSazVHQU04NWRiR3dmUlE3Mmw4anpaQ3dsdjU2TkgxeGtzNk5tOUhKU2lOa25vc3F1WDRpWDE4N2pqdGVoSm03RitISHZvaVhMKzFLZnZtdGNaSkE4MWEyWFlMTVphQXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU5Mzg3CWZpbGU6U2hpZnQgU2NoZWR1bGVyXzAuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjMuMAoxQzVzR1hmaG5CbWsxemdyckkzNk1nMVVmbEhqWTBpNjJKWTBYRkRWdk95Zm13anN6N3hGVzNYb2tzVlFHQ0h3TUtTSXRHVTRZN0IwdWRselpaT05CQT09Cg=="
+    }
+  }
+}

@@ -28,6 +28,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Raster to Vector](raster-to-vector/) 1.1.0: Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.
 - [Remind Me](remind-me/) 0.5.0: 
 - [SecureWipe Pro](securewipe-pro/) 1.1.1: Overwrites a drive's free space so deleted files can't be recovered, without touching the files still on it.
+- [Shift Scheduler](shift-scheduler/) 0.3.0: Desktop employee shift scheduler with multi-venue rosters and configurable pay rates
 - [Shot Clock](shot-clock/) 1.2.0: A shot clock and two-player scoreboard for pool competitions.
 - [Steganography](steganography/) 1.2.0: Hides a text file inside a picture, encrypted with a password, and gets it back out.
 - [Subnet Calculator](subnet-calculator/) 1.2.0: Plans IPv4 and IPv6 networks: subnets, VLSM and address details.
