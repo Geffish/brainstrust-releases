@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "### Added\n\n- **Channel charts** for 2.4, 5 and 6 GHz, with your channel highlighted and the least crowded of channels 1, 6 and 11 suggested.\n- A **signal-over-time** line for the network you're connected to.\n- **Scan again** automatically every 15, 30 or 60 seconds; networks new since the last scan are marked, and gone ones counted.\n- **Export** nearby networks or devices to CSV or JSON.\n- **Known devices:** mark your own devices (with a name), and any you haven't marked are flagged.\n\n### Changed\n\n- Revealing a saved password asks for confirmation the first time, and a revealed password hides again after 30 seconds.\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub.\n- If the app's website can't be reached, update checks use the public BrainsTrust releases page on GitHub instead.",
+  "pub_date": "2026-12-13T00:45:06+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.2.0/WiFiSnoop_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelE1c1JjWURsdmE3VUN0ajU4ejVsK2NMbE9xQ25UYU5ueWlGVWVQaC9sYitNbVdkb09tSjRhQ3J4MkNHY0RSK2tFbDZFVkFCS0F4VEdpdkRHdGNXaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyNDMyCWZpbGU6V2lGaSBTbm9vcF8wLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjAKZjQ3ZFA3bnE0MkFXNlA3VTAycVFOS1dncS8zem9aZXg3akNCeFdkUitNSTAzU3loZ1RLNHdEVlVLQXMrYnFGL2gzcFBHWDB0UGhsbHpuNXhmYzVuQWc9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.2.0/WiFiSnoop_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelE1c1JjWURsdmE3VUN0ajU4ejVsK2NMbE9xQ25UYU5ueWlGVWVQaC9sYitNbVdkb09tSjRhQ3J4MkNHY0RSK2tFbDZFVkFCS0F4VEdpdkRHdGNXaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyNDMyCWZpbGU6V2lGaSBTbm9vcF8wLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjAKZjQ3ZFA3bnE0MkFXNlA3VTAycVFOS1dncS8zem9aZXg3akNCeFdkUitNSTAzU3loZ1RLNHdEVlVLQXMrYnFGL2gzcFBHWDB0UGhsbHpuNXhmYzVuQWc9PQo="
+    }
+  }
+}
