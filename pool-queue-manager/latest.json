@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "### Added\n\n- Any number of tables from 1 to 6, each with its own name and colour (type `settings` as a name). Players on tables that are kept stay where they are.\n- A chime when a table comes free, and an optional voice announcement of who is up next. With nobody waiting for that table, the next name on the first-available list is called.\n- Today's players (type `stats`): games played and average and longest waiting time for each name, kept on the device for the day.\n- The web app is hosted at https://brainstrust-pool-queue-manager.web.app.\n- Updates: the installed Windows app checks for a new version at start-up and every 6 hours and installs it when you agree; the Android app tells you and opens the download page. Asked once at first start; change it in Settings.\n\n### Changed\n\n- Privacy Policy 1.1: player stats, voice announcements, update checks and the hosted web app.",
+  "pub_date": "2026-12-13T07:51:32+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-queue-manager-v1.1.0/PoolQueueManager_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK05na2dQd2lqMGg0MkZaRXdpQ044N1FLYWNlUGtTcEZBYytLNkNwZHhRYklpRmZVTTZXZEZScVlCVktuYlMyZisrUTBXTTMwL1AwaXVjbVhUU3ZmcU5wL1pVRDM0VEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ3NjEyCWZpbGU6UG9vbCBRdWV1ZSBNYW5hZ2VyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApVUU5kYXhVMzZ3c2RGUjBud0dPZnd1OWQ2dUFXT2lQcklyVjAyeURnL3B5TCtSMVJha28zWDRobm9Gdjdvdk5LM1AwVDQ4R3RwK1VSbWNGM3B4NDhDQT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-queue-manager-v1.1.0/PoolQueueManager_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK05na2dQd2lqMGg0MkZaRXdpQ044N1FLYWNlUGtTcEZBYytLNkNwZHhRYklpRmZVTTZXZEZScVlCVktuYlMyZisrUTBXTTMwL1AwaXVjbVhUU3ZmcU5wL1pVRDM0VEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ3NjEyCWZpbGU6UG9vbCBRdWV1ZSBNYW5hZ2VyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApVUU5kYXhVMzZ3c2RGUjBud0dPZnd1OWQ2dUFXT2lQcklyVjAyeURnL3B5TCtSMVJha28zWDRobm9Gdjdvdk5LM1AwVDQ4R3RwK1VSbWNGM3B4NDhDQT09Cg=="
+    }
+  }
+}
