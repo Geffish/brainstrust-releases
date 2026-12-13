@@ -12,6 +12,6 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 
 - [Dork Builder](dork-builder/) 1.1.0: Builds advanced search queries that show what a website exposes by mistake, for checking sites you're responsible for.
 - [Quiz Master](quiz-master/) 1.1.0: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
-- [SecureWipe Pro](securewipe-pro/) 1.1.0: Overwrites a drive's free space so deleted files can't be recovered, without touching the files still on it.
+- [SecureWipe Pro](securewipe-pro/) 1.1.1: Overwrites a drive's free space so deleted files can't be recovered, without touching the files still on it.
 - [Steganography](steganography/) 1.2.0: Hides a text file inside a picture, encrypted with a password, and gets it back out.
 - [Subnet Calculator](subnet-calculator/) 1.2.0: Plans IPv4 and IPv6 networks: subnets, VLSM and address details.
