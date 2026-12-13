@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "### Added\n- Update checks: the app asks once whether to check for updates at start-up, and installs signed updates from the BrainsTrust releases repository only when you choose to. Settings \u203a Updates has **Check now** and an on/off switch.\n\n### Changed\n- Windows-only: the Android edition is withdrawn. Android cannot defragment or TRIM drives, so it offered only the interface and an app-cache cleaner. The web edition stays.\n- Downloads now come from https://github.com/Geffish/brainstrust-releases/tree/main/hard-drive-defragmenter.\n- Privacy Policy updated to describe the update check.\n\n### Notes\n- Scheduled maintenance (suggested in the apps report) was already available in Settings \u203a Scheduled maintenance.",
+  "pub_date": "2026-12-13T08:31:56+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/hard-drive-defragmenter-v0.2.0/HardDriveDefragmenter_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM3YvdXptTitoWElZbm5id0IyTWh4MTF2M2pQK2x2ejVoMzhPbXQyemVBd1lqYm8rZnkwNEd0Zk0rZG1jZVI4VnFFV1RrcUZVWmxFZXliODRvNWhWMGhTaE83SENDa1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUwNzEzCWZpbGU6SGFyZCBEcml2ZSBEZWZyYWdtZW50ZXJfMC4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi4wCmVHK2lXbnlZcDl1NmJFdUwwVy9LeXhYQnRVTklyRzF4M2UyeE91REhLcVNuMEZuNDhobzg5dEc3Q1JtUHIrNVhRVDcwb0VoTWtNcUNBS1Z6eUdXWUNRPT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/hard-drive-defragmenter-v0.2.0/HardDriveDefragmenter_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUM3YvdXptTitoWElZbm5id0IyTWh4MTF2M2pQK2x2ejVoMzhPbXQyemVBd1lqYm8rZnkwNEd0Zk0rZG1jZVI4VnFFV1RrcUZVWmxFZXliODRvNWhWMGhTaE83SENDa1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUwNzEzCWZpbGU6SGFyZCBEcml2ZSBEZWZyYWdtZW50ZXJfMC4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi4wCmVHK2lXbnlZcDl1NmJFdUwwVy9LeXhYQnRVTklyRzF4M2UyeE91REhLcVNuMEZuNDhobzg5dEc3Q1JtUHIrNVhRVDcwb0VoTWtNcUNBS1Z6eUdXWUNRPT0K"
+    }
+  }
+}

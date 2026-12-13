@@ -16,6 +16,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Debloater for Windows](debloater-for-windows/) 1.1.0: Cleans up a Windows PC: removes trialware and unwanted preinstalled apps, reviews privacy settings, and turns off unneeded startup items and services.
 - [Dork Builder](dork-builder/) 1.1.0: Builds advanced search queries that show what a website exposes by mistake, for checking sites you're responsible for.
 - [FontVault](font-vault/) 0.4.0: FontVault — catalogue, preview and inspect fonts
+- [Hard Drive Defragmenter](hard-drive-defragmenter/) 0.2.0: 
 - [Household Inventory Manager](household-inventory-manager/) 1.2.0: Keeps a list of your household's belongings: what each item is, where it is, where it's going when you move, how many there are, what they're worth, and a photo.
 - [Pool Queue Manager](pool-queue-manager/) 1.1.0: 
 - [Quiz Master](quiz-master/) 1.1.0: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
