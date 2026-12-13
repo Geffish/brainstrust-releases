@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "### Added\n\n- Import a WireGuard `.conf` file on the VPN page. CyberShield reports anything it had to skip (IPv6 addresses, DNS search domains, PostUp/PostDown scripts, extra peers).\n- The VPN page explains that CyberShield is a WireGuard client and needs a server from a provider or your own.\n- A Help page with ten topics (F1).\n- Signed in-app updates from the BrainsTrust releases repository, with a Settings \u2192 Updates card.\n- A banner with **Restart as administrator** when a change needs administrator rights, and an Administrator rights card in Settings.\n\n### Changed\n\n- CyberShield now starts as you, with no UAC prompt. Only firewall changes, blocking an address and connecting a VPN tunnel need administrator rights.\n- Start with Windows uses your account's Run key instead of an elevated scheduled task, so it never prompts. The old task is removed when possible.\n- Tunnel names are checked so they are always safe file names.\n- The copyright holder is now BrainsTrust Software Development. The EULA and Privacy Policy (version 1.1) describe the optional update check.\n- New README, brief and roadmap.",
+  "pub_date": "2026-12-13T12:45:54+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.2.0/CyberShield_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNTQxL2JzTytjRThLRERXSGRRZWF0UGxpeWtNYW5FRXdSNjA3SlByU0cySk5SZjQ2aW9YTTQ0ZVNCblk2YmdLd09VcktHUHVsaEVCV2gxWjdOTDlrMWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY1OTUyCWZpbGU6Q3liZXJTaGllbGRfMC4yLjBfeDY0X2VuLVVTLm1zaQo0T2ZnSmFWTmtBV3U3TFR0T0JCb0pxRlFjSWUvajlWcFQwYUVzRTRxTGxkVkVuNXdnOFhQVjRLdi9Pd2lHWTJ1YjNZdU5iWjl3bzBOam1sOWROaTdDZz09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.2.0/CyberShield_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNTQxL2JzTytjRThLRERXSGRRZWF0UGxpeWtNYW5FRXdSNjA3SlByU0cySk5SZjQ2aW9YTTQ0ZVNCblk2YmdLd09VcktHUHVsaEVCV2gxWjdOTDlrMWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY1OTUyCWZpbGU6Q3liZXJTaGllbGRfMC4yLjBfeDY0X2VuLVVTLm1zaQo0T2ZnSmFWTmtBV3U3TFR0T0JCb0pxRlFjSWUvajlWcFQwYUVzRTRxTGxkVkVuNXdnOFhQVjRLdi9Pd2lHWTJ1YjNZdU5iWjl3bzBOam1sOWROaTdDZz09Cg=="
+    }
+  }
+}
