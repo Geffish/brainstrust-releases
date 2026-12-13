@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "### Added\n\n- **Batch conversion:** choose **Batch** to trace many pictures, or every picture in a folder, with the current trace settings, and save the drawings in one zip file.\n- SVG and DXF files have **one layer for each colour**, so a cutting machine or laser can do one colour at a time (Settings \u2192 Tracing to turn it off).\n- **Node counts:** the line under the drawing and each palette swatch show how many nodes there are.\n\n### Changed\n\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub.\n- If the app's website can't be reached, update checks use the public BrainsTrust releases page on GitHub instead.",
+  "pub_date": "2026-12-13T01:12:11+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/raster-to-vector-v1.1.0/RasterToVector_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL0VsVTVjbzNnNzFxMmZpejdSd2lxK1VZOFBWQk1vR2lIY0crQkZUbW1EbWFUcXB5Z2ZHQXVuTnpuczczUmdDbkhHTlg4RnY4QVVuTVQzMkJwNnhKeGV2a20yWXl2MEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIzMzM2CWZpbGU6UmFzdGVyIHRvIFZlY3Rvcl8xLjEuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4xLjAKTnpLNTlyWXh3TFVYYjY2ci95ditmSDRURlZwUHByKy9PNnFFRElNcDA2MTl3eHNSS0ZybSszVGRVY1hvbWJmUTgzeHVHL2hyaWJIdndieFZiYVdkQ1E9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/raster-to-vector-v1.1.0/RasterToVector_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL0VsVTVjbzNnNzFxMmZpejdSd2lxK1VZOFBWQk1vR2lIY0crQkZUbW1EbWFUcXB5Z2ZHQXVuTnpuczczUmdDbkhHTlg4RnY4QVVuTVQzMkJwNnhKeGV2a20yWXl2MEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIzMzM2CWZpbGU6UmFzdGVyIHRvIFZlY3Rvcl8xLjEuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4xLjAKTnpLNTlyWXh3TFVYYjY2ci95ditmSDRURlZwUHByKy9PNnFFRElNcDA2MTl3eHNSS0ZybSszVGRVY1hvbWJmUTgzeHVHL2hyaWJIdndieFZiYVdkQ1E9PQo="
+    }
+  }
+}
