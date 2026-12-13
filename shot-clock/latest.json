@@ -1,6 +1,15 @@
 {
   "version": "1.2.0",
   "notes": "### Added\n\n- **Frames and races:** choose **Won frame** under the winner to count frames (the points go with the frame and the squares reset), set **Race to** for a first-to-N match, and **Undo frame** to take one back. The scoreboard shows the winner when the race is won.\n- **Match history:** **New match** saves the match; **History** lists your matches with every frame's points, and exports them as a CSV file.\n- **Tables:** a board for each table in a venue, with names and frames, up to 12 tables.\n- **Extra-large digits** for big screens and projectors (Settings).\n\n### Changed\n\n- **Reset scores** in the scoreboard settings is now **Reset points**.\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub, and update checks use it when the app's website can't be reached.",
-  "pub_date": "2026-12-13T02:57:48+00:00",
-  "platforms": {}
+  "pub_date": "2026-12-13T03:17:14+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.2.0/ShotClock_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWXpNd2cwOVA1ZHBINC9DYWZuKzBjSEtJTW1UMDcvbkdTMEpIMmsxRjNOZ3M1OG5RbkllRlhvck1xZHRPZXpmek5xbmlmZUwybkVDcjVjL1VSOTkrOVA4TnlNZkYyNkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI5NTc2CWZpbGU6U2hvdCBDbG9ja18xLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjAKRG9TL3RJelBWMGdDdUZYZE1vbXZNUXRhVWwxWUdXOHFwblFvbzJZWjJpRUdwaFpHbzRtNzdPaVBneU5yb250ZFZlVTFDY3poMVlreTI2NGNrUG44RGc9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.2.0/ShotClock_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWXpNd2cwOVA1ZHBINC9DYWZuKzBjSEtJTW1UMDcvbkdTMEpIMmsxRjNOZ3M1OG5RbkllRlhvck1xZHRPZXpmek5xbmlmZUwybkVDcjVjL1VSOTkrOVA4TnlNZkYyNkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI5NTc2CWZpbGU6U2hvdCBDbG9ja18xLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjAKRG9TL3RJelBWMGdDdUZYZE1vbXZNUXRhVWwxWUdXOHFwblFvbzJZWjJpRUdwaFpHbzRtNzdPaVBneU5yb250ZFZlVTFDY3poMVlreTI2NGNrUG44RGc9PQo="
+    }
+  }
 }

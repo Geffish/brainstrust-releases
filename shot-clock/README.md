@@ -11,6 +11,7 @@ Website, help guide and web app: <https://brainstrust-shot-clock.web.app>
 | Android | [ShotClock_1.2.0.apk](https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.2.0/ShotClock_1.2.0.apk) | 20.4 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
 | Web app | [ShotClock_1.2.0_web.zip](https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.2.0/ShotClock_1.2.0_web.zip) | 0.4 MB | The web app, for hosting on your own web server. |
 | Windows portable | [ShotClock_1.2.0_x64.portable.exe](https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.2.0/ShotClock_1.2.0_x64.portable.exe) | 3.8 MB | Runs without installing, from any folder or USB stick. Keeps its data in a data folder beside it. |
+| Windows installer | [ShotClock_1.2.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.2.0/ShotClock_1.2.0_x64.setup.msi) | 3.8 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
 
 Windows files need Microsoft Edge WebView2, which is built into Windows 10 and 11. They aren't code-signed yet, so Windows SmartScreen may warn first: choose **More info**, then **Run anyway**.
 
