@@ -1,0 +1,15 @@
+{
+  "version": "0.4.0",
+  "notes": "### Added\n- **Automatic updates** for the Windows app. FontVault asks once whether to check for updates at start-up, checks then and every 6 hours, and installs the signed update with **Install and restart**. The new \u27f3 button in the top bar changes the setting, checks now or opens the download page: https://github.com/Geffish/brainstrust-releases/tree/main/font-vault\n- This changelog.\n\n### Changed\n- The Privacy Policy (version 1.1) describes the update check.\n- 0.3.2 had no updater, so install 0.4.0 once by hand from the download page; later versions install themselves.",
+  "pub_date": "2026-12-13T05:15:15+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/font-vault-v0.4.0/FontVault_0.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMHZiUG5xZzJQclN3Z3RuVDFSbHA0bEZHN1p0cXhqL1dPY0h5VHFmaFlXQ0dPM3hLUkcyUTlsWUlFbnhZVTROV1JJZG1iL0VHencrYUpYOUtzdE43U3lmU1Z6dVBxc1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM4OTE0CWZpbGU6Rm9udFZhdWx0XzAuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMApxamRUQWQ4NVQ0YlNTTmZ0WEtGZjFyWEFwaHU2NERLZUVtZS9kejBZSnJ5Z2pVNHh2cUJrYnNIZ2Jzc1ZUc3hJd28zWmJaK1lZa3p1ZlNvZ0JWaEpEQT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/font-vault-v0.4.0/FontVault_0.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMHZiUG5xZzJQclN3Z3RuVDFSbHA0bEZHN1p0cXhqL1dPY0h5VHFmaFlXQ0dPM3hLUkcyUTlsWUlFbnhZVTROV1JJZG1iL0VHencrYUpYOUtzdE43U3lmU1Z6dVBxc1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM4OTE0CWZpbGU6Rm9udFZhdWx0XzAuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMApxamRUQWQ4NVQ0YlNTTmZ0WEtGZjFyWEFwaHU2NERLZUVtZS9kejBZSnJ5Z2pVNHh2cUJrYnNIZ2Jzc1ZUc3hJd28zWmJaK1lZa3p1ZlNvZ0JWaEpEQT09Cg=="
+    }
+  }
+}
