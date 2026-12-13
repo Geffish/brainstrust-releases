@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Added\n\n- **Route summary (supernet)** on the Network tools tab: enter two or more IPv4 networks to get the one network that holds them all, how many extra addresses it takes in, and the fewest networks that cover exactly what you entered.\n- **Export to CSV** for IPv6 subnets and VLSM allocations, as the IPv4 table already had.\n- The app remembers the networks and numbers you last entered on each tab.\n\n### Changed\n\n- Downloads and updates now come from the public BrainsTrust releases page on GitHub, so update checks work again.",
-  "pub_date": "2026-12-12T15:05:33+00:00",
+  "version": "1.2.1",
+  "notes": "### Fixed\n\n- Update checks fall back to the GitHub copy of the update feed when the website can't be reached.\n- Security: a newer JSON library (serde_json 1.0.157) fixes three reported flaws in reading JSON.\n\n### Changed\n\n- The route summary shows the extra addresses as a short \"x of y\" figure.",
+  "pub_date": "2026-12-13T11:53:28+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.2.0/SubnetCalculator_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWxIT1NGR3A0djgvU056RlRyL2d4SHNRSFFXcWo3eS9nVGxNRWhzSlNScXliWlZSKy9vNzRDcmVkT21USFUvOTRSclRtYUtiVldxQUZUMVcxN2FKaVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg3NDM1CWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wCnZEYTJpdU5aNjZDZWNoQUwzcmFnY2tOS2EvekQ3SUdUc2FsL0dhc09IODRaUHhnNndmUW9CQ3BTenViRkd4Sm9ockdhTmpXRCtZejhMYnBKWk5aUENnPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.2.1/SubnetCalculator_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWo5cGkyWlRwQ3FrOXNxVURMNUExUGM4a2twd0RrVGt1VnVLRERpdCtxQUpIRGtRRURzYy8yV2lTbHVmSzVjZDF4UmRSbVp3NHdRSlNMZnVIRzY1MGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyMzQ4CWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4xCkFPR0pvUEhVeHdFT3VuQ0Q4NlBrdXVxb2x5VU5CaGVacS9IeHBVK055Sm9pVXdxaWJpbGtzNnBrVmhzY0VQUXVlMnBGVEt2bXVoaFJmM0RlbHNPc0NBPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.2.0/SubnetCalculator_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWxIT1NGR3A0djgvU056RlRyL2d4SHNRSFFXcWo3eS9nVGxNRWhzSlNScXliWlZSKy9vNzRDcmVkT21USFUvOTRSclRtYUtiVldxQUZUMVcxN2FKaVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg3NDM1CWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wCnZEYTJpdU5aNjZDZWNoQUwzcmFnY2tOS2EvekQ3SUdUc2FsL0dhc09IODRaUHhnNndmUW9CQ3BTenViRkd4Sm9ockdhTmpXRCtZejhMYnBKWk5aUENnPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.2.1/SubnetCalculator_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWo5cGkyWlRwQ3FrOXNxVURMNUExUGM4a2twd0RrVGt1VnVLRERpdCtxQUpIRGtRRURzYy8yV2lTbHVmSzVjZDF4UmRSbVp3NHdRSlNMZnVIRzY1MGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyMzQ4CWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4xCkFPR0pvUEhVeHdFT3VuQ0Q4NlBrdXVxb2x5VU5CaGVacS9IeHBVK055Sm9pVXdxaWJpbGtzNnBrVmhzY0VQUXVlMnBGVEt2bXVoaFJmM0RlbHNPc0NBPT0K"
     }
   }
 }
