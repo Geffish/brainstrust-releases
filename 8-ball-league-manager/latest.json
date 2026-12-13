@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "### Added\n\n- Offline banner: says when the device has lost its connection (scores and changes are kept and sent when it comes back, while the app stays open) and when it's back online.\n- Updates for the installed apps: the Windows app checks the signed release feed at start-up and every 6 hours and installs a new version when you agree; the Android app tells you and opens the download page. Asked once; change it in About \u2192 Updates.\n\n### Security\n\n- Database rules: a league's venues, teams, players, officials, competitions, documents, match report templates and matches can be read only by that league's members and share-link viewers (and app managers). Before, any signed-in account, including an anonymous one, could read them. All 288 rules tests pass.\n\n### Changed\n\n- Privacy Policy 1.1.\n- README: offline behaviour, updates, the security rules and Firebase costs.\n\n### Not done\n\n- Push notifications for fixtures and posted results: they need Firebase Cloud Messaging set up for Android and the Windows app (a native plugin and server keys). The in-app notification bell already shows them while the app is open.",
+  "pub_date": "2026-12-13T08:24:52+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/8-ball-league-manager-v0.2.0/8BallLeagueManager_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZWZ1cGNKSW95NlQyVzhpWUVyTTNiR3I3MWQ5Nk5oQndLZ2RESzlWTWVhaEV5bGF6ZGZJOUdzNjJ6MEwyTUJlUUNsMEdwdnV6S3BrZUtWKzFvUzE4UXJ0QWptVnhVOFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ5NTgxCWZpbGU6OC1CYWxsIExlYWd1ZSBNYW5hZ2VyXzAuMi4wX3g2NF9lbi1VUy5tc2kKM1N3OVo2T0t0T2JoU2pBV2dJQW8wL0NmenZBOU12Mk1XUE5wRWpGaFRocTZweGI1SXFaSGRaWmJLaGhqZHRBd2cvc09GQTRpZzdWOUhjc0gyWU5yQmc9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/8-ball-league-manager-v0.2.0/8BallLeagueManager_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZWZ1cGNKSW95NlQyVzhpWUVyTTNiR3I3MWQ5Nk5oQndLZ2RESzlWTWVhaEV5bGF6ZGZJOUdzNjJ6MEwyTUJlUUNsMEdwdnV6S3BrZUtWKzFvUzE4UXJ0QWptVnhVOFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ5NTgxCWZpbGU6OC1CYWxsIExlYWd1ZSBNYW5hZ2VyXzAuMi4wX3g2NF9lbi1VUy5tc2kKM1N3OVo2T0t0T2JoU2pBV2dJQW8wL0NmenZBOU12Mk1XUE5wRWpGaFRocTZweGI1SXFaSGRaWmJLaGhqZHRBd2cvc09GQTRpZzdWOUhjc0gyWU5yQmc9PQo="
+    }
+  }
+}
