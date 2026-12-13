@@ -1,0 +1,6 @@
+{
+  "version": "0.3.0",
+  "notes": "### Added\n- **Full brightness while a code is shown.** The screen turns up to full brightness on a card and its full-screen code, so checkout scanners read it first time, and goes back to normal when you close the card. Turn it off in Settings \u2192 Showing codes.\n- **New-version notice.** The app asks once whether to tell you about new versions. If you say Yes, it checks when it opens and shows a link to the download page when a new version is out. **Settings \u2192 Updates** has the same choice and a **Check for updates** button.\n- A README describing the app.\n\n### Changed\n- The Privacy Policy (version 1.1) describes the optional new-version check.\n- Downloads are on the public BrainsTrust releases page: https://github.com/Geffish/brainstrust-releases/tree/main/loyalty-card-wallet\n\n### Note\n- Version 0.2.1 was the first release signed with the release key. If you have a version older than 0.2.1, export a backup, uninstall it once, then install this version and import the backup.",
+  "pub_date": "2026-12-13T11:25:32+00:00",
+  "platforms": {}
+}
