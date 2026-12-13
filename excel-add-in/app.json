@@ -1,0 +1,8 @@
+{
+  "name": "BrainsTrust Excel Add-In",
+  "version": "2.1.0",
+  "date": "13/12/2026",
+  "description": "Toolbox add-in for Microsoft Excel for Windows: a BrainsTrust ribbon tab with 40 tools for drop-downs, text, clean-up, ranges, formulas and workbooks. Changes can be undone with Ctrl+Z.",
+  "site": null,
+  "prerelease": false
+}
