@@ -6,6 +6,7 @@
 
 | Download | File | Size | Notes |
 |---|---|---|---|
+| Android | [RemindMe_0.5.0.apk](https://github.com/Geffish/brainstrust-releases/releases/download/remind-me-v0.5.0/RemindMe_0.5.0.apk) | 52.2 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
 | Windows portable | [RemindMe_0.5.0_x64.portable.zip](https://github.com/Geffish/brainstrust-releases/releases/download/remind-me-v0.5.0/RemindMe_0.5.0_x64.portable.zip) | 6.1 MB | Unzip it anywhere (a folder or USB stick) and run the app inside. Keeps its data in a data folder beside it. |
 | Windows installer | [RemindMe_0.5.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/remind-me-v0.5.0/RemindMe_0.5.0_x64.setup.msi) | 6.9 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
 
