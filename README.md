@@ -15,6 +15,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Household Inventory Manager](household-inventory-manager/) 1.2.0: Keeps a list of your household's belongings: what each item is, where it is, where it's going when you move, how many there are, what they're worth, and a photo.
 - [Quiz Master](quiz-master/) 1.1.0: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
 - [Raster to Vector](raster-to-vector/) 1.1.0: Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.
+- [Remind Me](remind-me/) 0.5.0: 
 - [SecureWipe Pro](securewipe-pro/) 1.1.1: Overwrites a drive's free space so deleted files can't be recovered, without touching the files still on it.
 - [Shot Clock](shot-clock/) 1.2.0: A shot clock and two-player scoreboard for pool competitions.
 - [Steganography](steganography/) 1.2.0: Hides a text file inside a picture, encrypted with a password, and gets it back out.
