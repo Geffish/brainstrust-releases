@@ -1,0 +1,6 @@
+{
+  "version": "1.2.0",
+  "notes": "### Added\n\n- **Frames and races:** choose **Won frame** under the winner to count frames (the points go with the frame and the squares reset), set **Race to** for a first-to-N match, and **Undo frame** to take one back. The scoreboard shows the winner when the race is won.\n- **Match history:** **New match** saves the match; **History** lists your matches with every frame's points, and exports them as a CSV file.\n- **Tables:** a board for each table in a venue, with names and frames, up to 12 tables.\n- **Extra-large digits** for big screens and projectors (Settings).\n\n### Changed\n\n- **Reset scores** in the scoreboard settings is now **Reset points**.\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub, and update checks use it when the app's website can't be reached.",
+  "pub_date": "2026-12-13T02:57:48+00:00",
+  "platforms": {}
+}

@@ -16,6 +16,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Quiz Master](quiz-master/) 1.1.0: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
 - [Raster to Vector](raster-to-vector/) 1.1.0: Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.
 - [SecureWipe Pro](securewipe-pro/) 1.1.1: Overwrites a drive's free space so deleted files can't be recovered, without touching the files still on it.
+- [Shot Clock](shot-clock/) 1.2.0: A shot clock and two-player scoreboard for pool competitions.
 - [Steganography](steganography/) 1.2.0: Hides a text file inside a picture, encrypted with a password, and gets it back out.
 - [Subnet Calculator](subnet-calculator/) 1.2.0: Plans IPv4 and IPv6 networks: subnets, VLSM and address details.
 - [WiFi Snoop](wifi-snoop/) 0.2.0: Scans nearby WiFi networks and inspects the network you are on: signal and channel maps, saved passwords for this PC, and connected devices.
