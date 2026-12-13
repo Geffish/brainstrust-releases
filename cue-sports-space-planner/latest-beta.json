@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "### Added\n\n- Cue length presets (36\u2033 junior to 60\u2033 long cue) that set the clearance.\n- Walkway between tables: extra space when tables snap together, shown in the measurements, the PDF and the picture, and kept in layout files.\n- Save as PNG picture, with the title, date and summary.\n- Updates: the installed Windows app checks for a new version at start-up and every 6 hours and installs it when you agree; the Android app tells you and opens the download page. Asked once at first start; change it in the Updates panel.\n\n### Changed\n\n- README describes the app and its features.\n- Privacy Policy 1.1: optional update checks.",
+  "pub_date": "2026-12-13T06:21:54+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.1.0/CueSportsSpacePlanner_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHNLNHhBWVI2R1hqWXVyK3IwZGVMbUpCek9GSm5FWVpaRHk5dVhGb0FLR1ZLSG5YTU1KUGJPUVFraXdhbjRtRmFUdTJXc0pzQmh2cXNaamdSeDRrMkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQyMDg4CWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApxdWVZbitNd2p6dDltVUQ1aFpwSDUrQnJQQmx3dXhaaGljay9INWFwREJwbFI0b2Y3ZGJFVTlzYW81OG0xV0NYQ1NRMTR5YkIvUm1iUHBZcDlWVEZBQT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.1.0/CueSportsSpacePlanner_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHNLNHhBWVI2R1hqWXVyK3IwZGVMbUpCek9GSm5FWVpaRHk5dVhGb0FLR1ZLSG5YTU1KUGJPUVFraXdhbjRtRmFUdTJXc0pzQmh2cXNaamdSeDRrMkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQyMDg4CWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApxdWVZbitNd2p6dDltVUQ1aFpwSDUrQnJQQmx3dXhaaGljay9INWFwREJwbFI0b2Y3ZGJFVTlzYW81OG0xV0NYQ1NRMTR5YkIvUm1iUHBZcDlWVEZBQT09Cg=="
+    }
+  }
+}

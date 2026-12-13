@@ -11,6 +11,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 ## Apps
 
 - [BrainsTrust Media Player](brainstrust-media-player/) 1.1.0: Cross-platform multimedia player, image viewer and file converter built with Tauri.
+- [Cue Sports Space Planner](cue-sports-space-planner/) 1.1.0: 
 - [Debloater for Windows](debloater-for-windows/) 1.1.0: Cleans up a Windows PC: removes trialware and unwanted preinstalled apps, reviews privacy settings, and turns off unneeded startup items and services.
 - [Dork Builder](dork-builder/) 1.1.0: Builds advanced search queries that show what a website exposes by mistake, for checking sites you're responsible for.
 - [FontVault](font-vault/) 0.4.0: FontVault — catalogue, preview and inspect fonts
