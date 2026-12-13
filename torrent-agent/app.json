@@ -1,0 +1,8 @@
+{
+  "name": "Torrent Agent",
+  "version": "0.6.0",
+  "date": "13/12/2026",
+  "description": "Downloads and manages torrents and magnet links, with built-in search, RSS automatic downloads and a speed schedule. Windows desktop app, portable app and a headless server with a web interface.",
+  "site": null,
+  "prerelease": false
+}

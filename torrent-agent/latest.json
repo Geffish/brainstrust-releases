@@ -1,0 +1,15 @@
+{
+  "version": "0.6.0",
+  "notes": "### Added\n\n- **RSS feeds with automatic downloads:** add a site's RSS feed under **RSS**, then rules that say what to download (words a title must have, words it mustn't, either-or words and phrases). Each rule can be limited to one feed, choose a category and add paused. Feeds are checked every 30 minutes (you can change this) or on demand; the item list shows which rule matches each item, and any item can be downloaded by hand. Works in the desktop app, the web app and the server.\n- **Speed schedule:** different download and upload limits at set times on chosen days, such as full speed overnight. The status bar shows when the schedule's limits apply.\n- **Watch while downloading:** a file's **download in order** button (Files tab) makes it download from start to end, so a video can be played in a player while the rest arrives.\n\n### Changed\n\n- **The standalone server needs a password by default.** The first time it starts it creates one and prints it once; change it with `--set-password`, or start it with `--no-password` to use it on this PC only without one.\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub ([Geffish/brainstrust-releases](https://github.com/Geffish/brainstrust-releases/tree/main/torrent-agent)). The old feed pointed at a private repository, so copies of 0.5.0 and earlier can't see this update: install 0.6.0 once by hand and later updates arrive automatically.",
+  "pub_date": "2026-12-13T03:23:17+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/torrent-agent-v0.6.0/TorrentAgent_0.6.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUlhkV1RLTStqcDFya01ObGpDU2c5d2tRVHZsazk5N0xpOVRkRFNQVkE3VVVjSTRhaHBPanF6d0xjNVBBcysyNlVZWXR2ZGg3T2s4UWE4ZzBQWWtwWEh5SjFYR25scGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMyMTIyCWZpbGU6VG9ycmVudCBBZ2VudF8wLjYuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC42LjAKMDJpWEtzaEYzZ2JCTnBSd3NwYXlRWkFWcGttTVNSQnF5NCtoVm9qUFNhUTd6bitESUtEWkk5OG9HZ0x2b0VFNjdvdkFBZWtmdEp1clg4c0NRUFVGQmc9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/torrent-agent-v0.6.0/TorrentAgent_0.6.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUlhkV1RLTStqcDFya01ObGpDU2c5d2tRVHZsazk5N0xpOVRkRFNQVkE3VVVjSTRhaHBPanF6d0xjNVBBcysyNlVZWXR2ZGg3T2s4UWE4ZzBQWWtwWEh5SjFYR25scGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTMyMTIyCWZpbGU6VG9ycmVudCBBZ2VudF8wLjYuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC42LjAKMDJpWEtzaEYzZ2JCTnBSd3NwYXlRWkFWcGttTVNSQnF5NCtoVm9qUFNhUTd6bitESUtEWkk5OG9HZ0x2b0VFNjdvdkFBZWtmdEp1clg4c0NRUFVGQmc9PQo="
+    }
+  }
+}

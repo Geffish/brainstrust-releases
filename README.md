@@ -19,4 +19,5 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Shot Clock](shot-clock/) 1.2.0: A shot clock and two-player scoreboard for pool competitions.
 - [Steganography](steganography/) 1.2.0: Hides a text file inside a picture, encrypted with a password, and gets it back out.
 - [Subnet Calculator](subnet-calculator/) 1.2.0: Plans IPv4 and IPv6 networks: subnets, VLSM and address details.
+- [Torrent Agent](torrent-agent/) 0.6.0: Downloads and manages torrents and magnet links, with built-in search, RSS automatic downloads and a speed schedule. Windows desktop app, portable app and a headless server with a web interface.
 - [WiFi Snoop](wifi-snoop/) 0.2.0: Scans nearby WiFi networks and inspects the network you are on: signal and channel maps, saved passwords for this PC, and connected devices.
