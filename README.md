@@ -22,6 +22,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Hard Drive Defragmenter](hard-drive-defragmenter/) 0.2.0: 
 - [Household Inventory Manager](household-inventory-manager/) 1.2.0: Keeps a list of your household's belongings: what each item is, where it is, where it's going when you move, how many there are, what they're worth, and a photo.
 - [Kestrel Mail](kestrel-mail/) 0.4.0: Kestrel Mail - secure email, news, feeds, calendar and contacts (Tauri)
+- [Konnektor](konnektor/) 1.1.0: 
 - [Loyalty Card Wallet](loyalty-card-wallet/) 0.3.0: 
 - [Photo Series](photo-series/) 0.4.0: 
 - [Pool Queue Manager](pool-queue-manager/) 1.1.0: 

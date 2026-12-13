@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "### Added\n\n- Clipboard sharing: Send clipboard and Get clipboard buttons on the viewing toolbar copy text either way.\n- File transfer: Send file on the viewing toolbar saves a file (up to 4 GB) in Downloads\\Konnektor on the host. Existing files are never overwritten.\n- Host options: choose which screen to share on a computer with several monitors, pick a picture size, and allow or refuse clipboard and file requests.\n- Automatic updates: Konnektor asks once whether to check for updates at start-up, checks every 6 hours, and installs a signed update and restarts when you agree. Updates come from the BrainsTrust releases feed on GitHub.\n- Help: Host options, Updates and the new toolbar buttons.\n\n### Fixed\n\n- The main screen now scrolls with the mouse wheel. Before, it only moved when you tabbed between fields.\n\n### Added\n\n- Click an empty area of the main screen or Help and drag to scroll.\n- The Session Code line is always shown in the Share box and says what it is waiting for, such as \"Needs a Relay server\".\n- Help: a \"Getting a Session Code\" section.\n\n### Changed\n\n- Konnektor opens maximised, with the Share and Connect boxes side by side, so every field fits on one screen without scrolling (checked at 1366 \u00d7 768 and 1920 \u00d7 1080).",
+  "pub_date": "2026-12-13T11:32:44+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/konnektor-v1.1.0/Konnektor_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNjh0ZXNXdU91ZU5YelY2TmtBd25EaHJyYWoxc0VSaUpWUnc3VHVGU2FSMW4zRzY0TnhQOGpMNWE2TURxZU1ZVHZ0ekhlOVVUYXlxeDNjL0xMOE9wN054MXJXdEJnT0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYxNTYzCWZpbGU6S29ubmVrdG9yXzEuMS4wX3g2NF9lbi1VUy5tc2kKU0tZaE94OEZzM25BTWU3U0NCWlhUVlFkUFhZMUZTL2trMThzZy82c0pOcVRtWXZqU01Zd0dUU2lISmZ1a05WVXNKdGQ0MGFxTjVDazBVcXdqWDRUQ2c9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/konnektor-v1.1.0/Konnektor_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNjh0ZXNXdU91ZU5YelY2TmtBd25EaHJyYWoxc0VSaUpWUnc3VHVGU2FSMW4zRzY0TnhQOGpMNWE2TURxZU1ZVHZ0ekhlOVVUYXlxeDNjL0xMOE9wN054MXJXdEJnT0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYxNTYzCWZpbGU6S29ubmVrdG9yXzEuMS4wX3g2NF9lbi1VUy5tc2kKU0tZaE94OEZzM25BTWU3U0NCWlhUVlFkUFhZMUZTL2trMThzZy82c0pOcVRtWXZqU01Zd0dUU2lISmZ1a05WVXNKdGQ0MGFxTjVDazBVcXdqWDRUQ2c9PQo="
+    }
+  }
+}
