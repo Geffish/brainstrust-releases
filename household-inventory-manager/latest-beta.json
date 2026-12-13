@@ -1,0 +1,15 @@
+{
+  "version": "1.2.0",
+  "notes": "### Added\n\n- **Insurance report:** a new print layout with the number of items and their total value, then every item with its photo, value, quantity, purchase date, serial number and location.\n- **Box labels** for moving: two to a page, one for each destination (or location), with the name in big letters, the items going there, and a QR code a phone can read.\n- **Bought** (purchase date) and **Serial or model number** for each item, in the item window, the details, printouts, and CSV export and import. Files without them stay exactly as 1.0 wrote them.\n- Help on taking photos with a phone through the web app.\n\n### Changed\n\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub, so update checks work for everyone.\n- If the app's website can't be reached, update checks use the public BrainsTrust releases page on GitHub instead.",
+  "pub_date": "2026-12-13T00:37:32+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.2.0/HouseholdInventoryManager_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGlLSjREQ1R5SUZzcFN4b2U3VzQwU1pwcjFOOXZhQ1JqRlpQUTczSS92U2crWUs4MGlDUmJIMnFNSHFmWmZEaHh1RUNKcjJhQm5OeHorN1pHOXFaK2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyMTU1CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApqdjhVTzU4c3FaRUdZZVNNNzhwbVFCQ09URUlRekFyaWNWaTE1M1N4SXl0a044WWwvelB1aCs0NlBoMHJJREJxK2o0Nm5GVnpIL3JkRjlaMFRmNURCZz09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.2.0/HouseholdInventoryManager_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGlLSjREQ1R5SUZzcFN4b2U3VzQwU1pwcjFOOXZhQ1JqRlpQUTczSS92U2crWUs4MGlDUmJIMnFNSHFmWmZEaHh1RUNKcjJhQm5OeHorN1pHOXFaK2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyMTU1CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApqdjhVTzU4c3FaRUdZZVNNNzhwbVFCQ09URUlRekFyaWNWaTE1M1N4SXl0a044WWwvelB1aCs0NlBoMHJJREJxK2o0Nm5GVnpIL3JkRjlaMFRmNURCZz09Cg=="
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Household Inventory Manager",
+  "version": "1.2.0",
+  "date": "13/12/2026",
+  "description": "Keeps a list of your household's belongings: what each item is, where it is, where it's going when you move, how many there are, what they're worth, and a photo.",
+  "site": "https://brainstrust-household-inventory-manager.web.app",
+  "prerelease": false
+}
