@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "notes": "### Added\n\n- Shuffle into order: puts every item on a custom list in a random, numbered order, for example the draw for a pool competition. Copy copies it one per line, and it is saved in History.\n- Updates: the installed Windows app checks for a new version at start-up and every 6 hours and installs it when you agree; the Android app tells you and opens the download page. Asked once at first start; change it in Help \u2192 Updates.\n- Help: Shuffling into a draw order and Updates sections.\n\n### Changed\n\n- Privacy Policy 1.1: optional update checks.\n- README describes every feature and the release feed.",
+  "pub_date": "2026-12-13T05:33:46+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/random-value-generator-v0.2.0/RandomValueGenerator_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMmpJajNyeEhGWnd5R1lWL0N1S1RpSnJVRTN0VGNMMXpvbnVJdVp4YThkSWJ6NlVERG1yeW9DVEoyUW9QcWVKY3pUNlRjUzllekNMWS9haEpkeXQvSVRFaUFsdWRTaHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM5MTg3CWZpbGU6UmFuZG9tIFZhbHVlIEdlbmVyYXRvcl8wLjIuMF94NjRfZW4tVVMubXNpCnNxRzd4ZWV5Z1NWdFBVMkQ2eUJzRk9wSTNKQm5hNEdXRzJXYVRxSldPRUY1U2JlK1N3MkxYTUxsVTB6dGRjMlVPcnRTYzlIY3YyODkzZjUyd1BhVURRPT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/random-value-generator-v0.2.0/RandomValueGenerator_0.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMmpJajNyeEhGWnd5R1lWL0N1S1RpSnJVRTN0VGNMMXpvbnVJdVp4YThkSWJ6NlVERG1yeW9DVEoyUW9QcWVKY3pUNlRjUzllekNMWS9haEpkeXQvSVRFaUFsdWRTaHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM5MTg3CWZpbGU6UmFuZG9tIFZhbHVlIEdlbmVyYXRvcl8wLjIuMF94NjRfZW4tVVMubXNpCnNxRzd4ZWV5Z1NWdFBVMkQ2eUJzRk9wSTNKQm5hNEdXRzJXYVRxSldPRUY1U2JlK1N3MkxYTUxsVTB6dGRjMlVPcnRTYzlIY3YyODkzZjUyd1BhVURRPT0K"
+    }
+  }
+}
