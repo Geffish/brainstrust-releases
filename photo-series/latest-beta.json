@@ -1,0 +1,15 @@
+{
+  "version": "0.4.0",
+  "notes": "### Added\n\n- Map: a new Map tab shows every geotagged photo as a dot; click one for its\n  thumbnail and Open. The OpenStreetMap street map behind the dots is loaded\n  only when you switch it on.\n- Duplicates: a new Duplicates tab finds exact copies (same file content) and\n  similar photos (resized, re-saved or edited copies, near-identical shots)\n  across the whole library, best copy first, with the space the extra copies\n  use. It only reads; nothing is moved or deleted. RAW+JPEG pairs are not\n  counted.\n- Update checks: the app asks once whether to check for new versions; Windows\n  installs signed updates when you agree, Android opens the download page.\n  Settings \u203a Updates has Check now.\n\n### Changed\n\n- The Android APK is built for 64-bit ARM phones only (almost every phone\n  from the last eight years) and release builds strip debug symbols, so it is\n  a fraction of 0.3.0's 173 MB. The Google Play bundle (AAB) still covers\n  every CPU type.\n- Downloads moved to https://github.com/Geffish/brainstrust-releases/tree/main/photo-series.\n- Privacy Policy 1.1 (map background, update checks).\n\n### Notes\n\n- Android: 0.3.0 was the first release signed with the real key. If you\n  installed an earlier version, uninstall it once before installing 0.4.0.",
+  "pub_date": "2026-12-13T10:48:28+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/photo-series-v0.4.0/PhotoSeries_0.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHNLamlNQkQ0U2RuV3NCZW5PQ1BQNm93RkhDOTlmbVhHbVBwZ1AvSnB1YUp0eHpXampvWFA4OUtvaEZwblB6VkhianExTlVWZ0d2dXhhRWtHWXJBNXhlWDhCcjJaMUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU2MDc5CWZpbGU6UGhvdG8gU2VyaWVzXzAuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMAo4bFdFSi9iQ2pBVVpCdlBZUU5lQXR0Vm1sL3FNTGhQM0lUTzM0WlhXOEEzYjFRUy9HUzRIR05ZaEZDVTJWYUk3eHZ2TUI1S1hoSVplTDNnTXd4ZEJEUT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/photo-series-v0.4.0/PhotoSeries_0.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHNLamlNQkQ0U2RuV3NCZW5PQ1BQNm93RkhDOTlmbVhHbVBwZ1AvSnB1YUp0eHpXampvWFA4OUtvaEZwblB6VkhianExTlVWZ0d2dXhhRWtHWXJBNXhlWDhCcjJaMUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTU2MDc5CWZpbGU6UGhvdG8gU2VyaWVzXzAuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMAo4bFdFSi9iQ2pBVVpCdlBZUU5lQXR0Vm1sL3FNTGhQM0lUTzM0WlhXOEEzYjFRUy9HUzRIR05ZaEZDVTJWYUk3eHZ2TUI1S1hoSVplTDNnTXd4ZEJEUT09Cg=="
+    }
+  }
+}
