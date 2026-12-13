@@ -1,0 +1,15 @@
+{
+  "version": "2.1.0",
+  "notes": "### Added\n- **Automatic updates.** The app checks for a new version at start-up and every 6 hours, shows what's new, and installs the signed update with **Install and restart**. Turn it off, choose the Beta channel or check now in Settings \u2192 Updates. Downloads: https://github.com/Geffish/brainstrust-releases/tree/main/bittorrent-search-engine\n- **Search filters:** size, file type, when a torrent was first seen and how many files it has.\n- **Open in Torrent Agent:** send a result's magnet link straight to Torrent Agent.\n- **Crawler limits:** a disk-space cap for the index, and how many torrent details are downloaded at once (less bandwidth and processor time). The status bar shows how much space the index takes.\n- **Blocked words:** torrents whose name contains one are never indexed, and **Remove matching torrents from the index** deletes ones already there.\n\n### Changed\n- The Privacy Policy (version 1.2) describes the update check.\n- 2.0.0 had no updater, so install 2.1.0 once by hand from the download page; later versions install themselves.",
+  "pub_date": "2026-12-13T11:12:20+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.1.0/BitTorrentSearchEngine_2.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV1ZUUHduL2U5YUJEbkpuS3BzSVJMOTJlNGxkWFV5bWR5K3pRYkpRZG5UWmEyYzVBMFVRcDZ2ck83dVN3OVRuRllwWU9sbjJOa2tDamR3ZnNkTG15b1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwMzM4CWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjEuMApKYXVCS21ocjA5WUhSd2NuNitQUmRzN2tHa2V5cXdpYWVKRFhSY1BnUXBEa0crbVlIVnFtaENKbmVQYVMxZk54dHljelF1VXBBRFRuL1ZHLy9yakRCZz09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.1.0/BitTorrentSearchEngine_2.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV1ZUUHduL2U5YUJEbkpuS3BzSVJMOTJlNGxkWFV5bWR5K3pRYkpRZG5UWmEyYzVBMFVRcDZ2ck83dVN3OVRuRllwWU9sbjJOa2tDamR3ZnNkTG15b1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwMzM4CWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjEuMApKYXVCS21ocjA5WUhSd2NuNitQUmRzN2tHa2V5cXdpYWVKRFhSY1BnUXBEa0crbVlIVnFtaENKbmVQYVMxZk54dHljelF1VXBBRFRuL1ZHLy9yakRCZz09Cg=="
+    }
+  }
+}

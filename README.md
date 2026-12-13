@@ -11,6 +11,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 ## Apps
 
 - [8-Ball League Manager](8-ball-league-manager/) 0.2.0: 
+- [BitTorrent Search Engine](bittorrent-search-engine/) 2.1.0: 
 - [BrainsTrust Media Player](brainstrust-media-player/) 1.1.0: Cross-platform multimedia player, image viewer and file converter built with Tauri.
 - [Cue Sports Space Planner](cue-sports-space-planner/) 1.1.0: 
 - [Dark Web Intelligence Scraper](darkweb-scraper/) 2.1.0: 
