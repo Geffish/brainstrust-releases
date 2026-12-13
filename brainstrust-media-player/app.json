@@ -1,0 +1,8 @@
+{
+  "name": "BrainsTrust Media Player",
+  "version": "1.1.0",
+  "date": "13/12/2026",
+  "description": "Cross-platform multimedia player, image viewer and file converter built with Tauri.",
+  "site": null,
+  "prerelease": false
+}
