@@ -1,0 +1,8 @@
+{
+  "name": "Debloater for Windows",
+  "version": "1.1.0",
+  "date": "13/12/2026",
+  "description": "Cleans up a Windows PC: removes trialware and unwanted preinstalled apps, reviews privacy settings, and turns off unneeded startup items and services.",
+  "site": "https://brainstrust-debloater.web.app",
+  "prerelease": false
+}
