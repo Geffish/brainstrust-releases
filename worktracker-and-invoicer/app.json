@@ -1,0 +1,8 @@
+{
+  "name": "WorkTracker and Invoicer",
+  "version": "1.1.0",
+  "date": "13/12/2026",
+  "description": "Tracks your billable time against clients and tasks, and turns it into GST invoices you can save as PDF, print or email.",
+  "site": "https://brainstrust-worktracker-invoicer.web.app",
+  "prerelease": false
+}

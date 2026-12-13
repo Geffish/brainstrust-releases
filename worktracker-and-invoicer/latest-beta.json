@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "### Added\n\n- **Getting paid:** record the date an invoice was paid (its sessions are marked paid too), filter invoices by **Unpaid**, **Overdue** or **Paid**, and see how much you're owed and how many days each invoice is overdue.\n- **Payment reminders:** **Send reminder** emails the client a polite reminder with the invoice attached, from the invoice's menu or the new overdue list on the Dashboard. The invoice shows when the last reminder was sent.\n- **Tags on sessions:** choose tags in the session editor, see them on each session, and filter Sessions by tag.\n- **Billing increment per task:** an hourly task can have its own block length, used when you choose it.\n- **Export settings** now includes your business details and billing defaults.\n\n### Changed\n\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub, and update checks use it when the app's website can't be reached.\n- The database moves to version 7 (three new columns). A copy is kept before the upgrade; version 1.0.0 can't open the upgraded database.",
+  "pub_date": "2026-12-13T04:43:34+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.1.0/WorkTrackerAndInvoicer_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelUxdGpBM2hOa2sxOVRCY0x2aWlmSW84dS9qWHNkVDZ1UnNkdG45UytRb1U0RWFZNFgzRU1qSlNmTkdBbGZCWXNIdy9PNUM1UHNjdGl0Mmc4b0RjSVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM2MTg2CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApsaWdhMTFXSGRiM2JqRkdmV2VsbFNOWExMUXl2eGF4dDJMNGVwSkt0anBrNkd2MmlXcExNOU1BQm5PdUVCbElLdTRTMldzR0h6amZhUlh4MVVoU0RDUT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.1.0/WorkTrackerAndInvoicer_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelUxdGpBM2hOa2sxOVRCY0x2aWlmSW84dS9qWHNkVDZ1UnNkdG45UytRb1U0RWFZNFgzRU1qSlNmTkdBbGZCWXNIdy9PNUM1UHNjdGl0Mmc4b0RjSVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM2MTg2CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApsaWdhMTFXSGRiM2JqRkdmV2VsbFNOWExMUXl2eGF4dDJMNGVwSkt0anBrNkd2MmlXcExNOU1BQm5PdUVCbElLdTRTMldzR0h6amZhUlh4MVVoU0RDUT09Cg=="
+    }
+  }
+}
