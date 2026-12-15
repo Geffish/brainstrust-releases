@@ -1,0 +1,8 @@
+{
+  "name": "Hide My ID",
+  "version": "0.1.0",
+  "date": "15/12/2026",
+  "description": "Hides your phone's identity from the apps on it: switch the IMEI, IMSI and advertising ID that apps see, using saved profiles or random values, by hand or automatically when you arrive at a place.",
+  "site": "https://brainstrust-hide-my-id.web.app",
+  "prerelease": false
+}
