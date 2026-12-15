@@ -26,6 +26,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Kestrel Mail](kestrel-mail/) 0.4.0: Kestrel Mail - secure email, news, feeds, calendar and contacts (Tauri)
 - [Konnektor](konnektor/) 1.1.0: 
 - [Loyalty Card Wallet](loyalty-card-wallet/) 0.3.0: 
+- [Mahjong Aid](mahjong-aid/) 0.1.0: Helps you learn mahjong: photograph your rack and Mahjong Aid reads your tiles on your phone, shows the best way to group them, which tile to throw out and which scoring hands to aim for, with each combination explained, for Hong Kong, Riichi, Chinese Official, Taiwanese and Western rules.
 - [Network Tools](network-tools/) 1.0.0: Finds the devices on your network, checks them for risky services, and shows what this device has open and plugged in.
 - [NFC Spy](nfc-spy/) 0.1.0: Reads NFC tags and cards with your phone, showing their ID, chip type and every record stored on them, and writes text, links, email addresses, phone numbers and map locations to tags.
 - [Photo Series](photo-series/) 0.4.0: 
