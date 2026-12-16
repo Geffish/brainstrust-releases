@@ -1,15 +1,15 @@
 {
-  "version": "1.1.1",
-  "notes": "### Fixed\n\n- The website, help and update links use the app's new web address, brainstrust-disk-wiper.web.app. In 1.1.0 they pointed to an address that couldn't be set up, so 1.1.0 can't find this update by itself: download 1.1.1 from the releases page once.\n- If the app's website can't be reached, update checks use the public BrainsTrust releases page on GitHub instead.",
-  "pub_date": "2026-12-13T00:29:32+00:00",
+  "version": "1.1.2",
+  "notes": "### Fixed\n\n- In a small or short window the bottom of the app was cut off and couldn't be scrolled to. The page now scrolls, so every control can be reached.\n\n### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.",
+  "pub_date": "2026-12-16T01:46:18+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.1.1/SecureWipePro_1.1.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlZqR3pDS0UrRG52SnZYWFlmTmFqZ2s1dUh6dDhoRVBrOFVFd25oSXA1eXhnUURZSTZ4c295VmdjaHdOdEF2NlNBWHM0Y2pFSnprVU9mZmtkSjE0clFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIxNjMyCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4xLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4xCkFqSGsxZVpqWkRmUDlOQUZQK1F5MEoreHZEZTc4ZnJXU0lIZHZCM2JRWVordG5MQUNTMDZyYjhVckwyR0prTzZ2cXJTOFl1WHdTRE5uQ3BFRzVwZkFBPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.1.2/SecureWipePro_1.1.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYmQrQ21NTnpmdGR4QklmL2RiL1M1TE84RVVWZ1pkK2lkcGJReUpEV0g1RUkrcE8wQkZjQU5Bblp5YTBRRlZjd0JTSGZ0NDBXYWEyZkRIdWFVRXBtcVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg1NDQ0CWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4xLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4yCmFWTjhIb2VFTTE2bmFhNkxsaEJ6Qk0rVExhZ09GVGs3SkdxdklMdGVCMHZuQVZrZWVhT20rcEJkeklwOENMOVV4SUk4NTBPaTUrWGh3SkxFOEo5UkNRPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.1.1/SecureWipePro_1.1.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlZqR3pDS0UrRG52SnZYWFlmTmFqZ2s1dUh6dDhoRVBrOFVFd25oSXA1eXhnUURZSTZ4c295VmdjaHdOdEF2NlNBWHM0Y2pFSnprVU9mZmtkSjE0clFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIxNjMyCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4xLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4xCkFqSGsxZVpqWkRmUDlOQUZQK1F5MEoreHZEZTc4ZnJXU0lIZHZCM2JRWVordG5MQUNTMDZyYjhVckwyR0prTzZ2cXJTOFl1WHdTRE5uQ3BFRzVwZkFBPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.1.2/SecureWipePro_1.1.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYmQrQ21NTnpmdGR4QklmL2RiL1M1TE84RVVWZ1pkK2lkcGJReUpEV0g1RUkrcE8wQkZjQU5Bblp5YTBRRlZjd0JTSGZ0NDBXYWEyZkRIdWFVRXBtcVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg1NDQ0CWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4xLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4yCmFWTjhIb2VFTTE2bmFhNkxsaEJ6Qk0rVExhZ09GVGs3SkdxdklMdGVCMHZuQVZrZWVhT20rcEJkeklwOENMOVV4SUk4NTBPaTUrWGh3SkxFOEo5UkNRPT0K"
     }
   }
 }
