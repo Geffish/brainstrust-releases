@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
-  "notes": "### Added\n\n- First release, replacing the GoFlex Browser script: opens older network drives that only speak SMB1, such as the Seagate GoFlex Home, without turning SMB1 back on in Windows.\n- Connect with the drive's address, user name and password. The app tries port 445 and then port 139, with NTLMv2 and then NTLMv1, and explains what to check if none works. The password is never saved.\n- Browse shares and folders, sort by name, size, date or type, and show or hide hidden files.\n- Download files and folders (Android saves them to Download/NAS Storage Access), upload files and folders (drag and drop on Windows), make folders, rename and delete, and open a file in its usual app.\n- Progress with Cancel for every copy and delete; nothing half-copied is left behind.\n- Reconnects by itself when the drive drops an idle connection, and shows the drive's free space.",
-  "pub_date": "2026-12-19T09:57:02+00:00",
+  "version": "1.1.0",
+  "notes": "### Added\n\n- **Find drives on your network:** choose Find beside the address box to search your local network. Each device that shares files is listed with its name and whether this app can open it (SMB1). Choose one to fill in its address. VPN and mobile-data links are skipped.\n- **Saved drives:** every drive you connect to is kept in a list with its name, address, user name and the share and folder you were in. Choose one to fill in the form, then type the password. Rename or remove drives from the list. The password is still never saved.\n\n### Changed\n\n- The address and user name remembered by version 1.0 become your first saved drive.\n- Settings \u2192 Drive: \"Save drives I connect to\" replaces \"Remember the address and user name\", and Forget all clears the saved drives.",
+  "pub_date": "2026-12-19T13:46:07+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.0.0/NASStorageAccess_1.0.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4UlJLbU5NdXo4NGtpaGkrZTFyV0N5L3p6d2lTaXVmSDIvWnY1K1QyWExwV21WRU5YazJkTnUzYTZyTU5weFFmK2t5WFlUektpbWVhUU83d0paVnM2bXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjczNTQ1CWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjAuMApiN1pCbVNCdm5xbFI2NXdFWXg0cXMrSHJYQTEwY1FuK2RONzk4VVROU3Q1UHZrUDllUjBHeFFBendnU01vd05WdThUK2t3YTdPS0xSTUk3dVJGOFhEdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.1.0/NASStorageAccess_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4Ulc2bHlwU042OXNNQWd6TzhXL1RhdEtuVnZPYmJ0Y05BaExIekpqU2h3R0RxMm9USTJYVjBRZG5sYkJqc1NBdXhtaXJjT3RNL2gxbFpsbytyZU95dFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg3Mzk0CWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMAo5WC90L3JMc1VMZ3FJeEJPRkNHaGg1VkY2ekhuQWMzazJRYmtSYUR1VXNhN0F5T3J1OCtscEhjVGlXZXZSOXJtQnhBajZjMXdYNldEZyszOXNPbFBBdz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.0.0/NASStorageAccess_1.0.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4UlJLbU5NdXo4NGtpaGkrZTFyV0N5L3p6d2lTaXVmSDIvWnY1K1QyWExwV21WRU5YazJkTnUzYTZyTU5weFFmK2t5WFlUektpbWVhUU83d0paVnM2bXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjczNTQ1CWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjAuMApiN1pCbVNCdm5xbFI2NXdFWXg0cXMrSHJYQTEwY1FuK2RONzk4VVROU3Q1UHZrUDllUjBHeFFBendnU01vd05WdThUK2t3YTdPS0xSTUk3dVJGOFhEdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.1.0/NASStorageAccess_1.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4Ulc2bHlwU042OXNNQWd6TzhXL1RhdEtuVnZPYmJ0Y05BaExIekpqU2h3R0RxMm9USTJYVjBRZG5sYkJqc1NBdXhtaXJjT3RNL2gxbFpsbytyZU95dFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg3Mzk0CWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMAo5WC90L3JMc1VMZ3FJeEJPRkNHaGg1VkY2ekhuQWMzazJRYmtSYUR1VXNhN0F5T3J1OCtscEhjVGlXZXZSOXJtQnhBajZjMXdYNldEZyszOXNPbFBBdz09Cg=="
     }
   }
 }
