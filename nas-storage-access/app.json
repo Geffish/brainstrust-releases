@@ -1,0 +1,8 @@
+{
+  "name": "NAS Storage Access",
+  "version": "1.0.0",
+  "date": "19/12/2026",
+  "description": "Opens older network drives such as the Seagate GoFlex Home that only speak SMB1, without Flash and without turning SMB1 back on in Windows: browse, download, upload, rename, delete and open files.",
+  "site": "https://brainstrust-nas-storage-access.web.app",
+  "prerelease": false
+}
