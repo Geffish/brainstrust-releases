@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "### Added\n\n- Draw networks with 23 kinds of device: routers, switches, firewalls, access points, modems, servers, PCs, phones and more.\n- Join them with copper, fibre, serial, coaxial, phone, radio, console and Wi-Fi links. Port types, cable length and Wi-Fi range all count.\n- Set IP and MAC addresses, DHCP, VLANs, routing, access lists, NAT, Wi-Fi and services with forms.\n- Configure routers, switches and firewalls on an IOS-style command line with short forms, Tab completion and ? help. End devices have a command prompt and web browser.\n- Simulated switching, spanning tree, EtherChannel, RIP, OSPF, EIGRP, BGP, HSRP, tunnels, IPv6, DHCP, DNS, web, Telnet, SSH and syslog.\n- Watch packets move one link at a time and see what each device did with them.\n- Test with quick pings, a ping matrix of every device, and a packet builder.\n- See likely mistakes in a design, with a way to fix each one.\n- Start from five example networks.\n- Save designs, and export pictures, device lists, address plans, cable schedules and configurations.",
+  "pub_date": "2026-12-28T22:42:03+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.0.0/NetworkPlanner_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmFWSzBWekJuNkxocVp6bm8wY0Y0MzZjVW5XZlJXSlhZcThrR2tWVkJJS2hxZEVEbFNORE4yZ3lZZkVTckcyL0lLT2lRdmQrQk5aRTF4TVlRSWJ4c0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwMjEyCWZpbGU6TmV0d29yayBQbGFubmVyXzEuMC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjAuMAo0RlhKbG5xdWV0Q2ZYUVU5TU5SUzJiYWRFR2U3MFZZKzY2RTlnRmVKMHVKQ2RkTGh4L1NOV3BlWWJjc0d0Z0NuaXFETmE5WU0vVlNZSm1YSk9IM1BCUT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.0.0/NetworkPlanner_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmFWSzBWekJuNkxocVp6bm8wY0Y0MzZjVW5XZlJXSlhZcThrR2tWVkJJS2hxZEVEbFNORE4yZ3lZZkVTckcyL0lLT2lRdmQrQk5aRTF4TVlRSWJ4c0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDcwMjEyCWZpbGU6TmV0d29yayBQbGFubmVyXzEuMC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjAuMAo0RlhKbG5xdWV0Q2ZYUVU5TU5SUzJiYWRFR2U3MFZZKzY2RTlnRmVKMHVKQ2RkTGh4L1NOV3BlWWJjc0d0Z0NuaXFETmE5WU0vVlNZSm1YSk9IM1BCUT09Cg=="
+    }
+  }
+}
