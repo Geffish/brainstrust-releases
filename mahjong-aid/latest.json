@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "notes": "### Added\n\n- Mahjong Aid now recognises tiles from the first photo: it comes with pictures of every tile in two common styles (Chinese and Japanese sets). Tiles you name or correct are still learned, and count for more.\n- Photos can be taken from any angle: the rack is found at any tilt, sideways or upside down, and turned level.\n- Tiles placed upside down or lying sideways in the rack are read the right way up.\n- The check screen shows the row as it was read, with each tile outlined, and the app's next guesses for any tile you tap, so most corrections take one tap.\n- The rules button at the top of the screen: press it to choose the rules you're playing.\n- Mahjong Aid notices Western sets (small corner numbers) and Japanese sets (red fives) and offers to switch to their rules.\n\n### Changed\n\n- Splitting the row into tiles now copes with spaces between groups and tiles of different widths.\n- **Rotate photo** is now **Turn round** (the app turns photos level by itself).\n- Tiles learned by version 0.1 are read differently now and are forgotten once; the built-in pictures cover them.\n\n### Fixed\n\n- **Take photo** opened the file picker instead of the camera on Android 11 and later.\n- Photos taken with the camera are no longer left in the app's storage.",
-  "pub_date": "2026-12-16T02:04:06+00:00",
+  "version": "0.3.0",
+  "notes": "### Added\n\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.",
+  "pub_date": "2026-12-29T08:11:50+00:00",
   "platforms": {}
 }
