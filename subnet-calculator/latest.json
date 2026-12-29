@@ -1,15 +1,15 @@
 {
-  "version": "1.2.1",
-  "notes": "### Fixed\n\n- Update checks fall back to the GitHub copy of the update feed when the website can't be reached.\n- Security: a newer JSON library (serde_json 1.0.157) fixes three reported flaws in reading JSON.\n\n### Changed\n\n- The route summary shows the extra addresses as a short \"x of y\" figure.",
-  "pub_date": "2026-12-13T11:53:28+00:00",
+  "version": "1.3.0",
+  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.",
+  "pub_date": "2026-12-29T10:36:01+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.2.1/SubnetCalculator_1.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWo5cGkyWlRwQ3FrOXNxVURMNUExUGM4a2twd0RrVGt1VnVLRERpdCtxQUpIRGtRRURzYy8yV2lTbHVmSzVjZDF4UmRSbVp3NHdRSlNMZnVIRzY1MGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyMzQ4CWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4xCkFPR0pvUEhVeHdFT3VuQ0Q4NlBrdXVxb2x5VU5CaGVacS9IeHBVK055Sm9pVXdxaWJpbGtzNnBrVmhzY0VQUXVlMnBGVEt2bXVoaFJmM0RlbHNPc0NBPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.3.0/SubnetCalculator_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWlYYWhSM2FJRkRYQXg1aE1oSXBRM0hKRFZYYkhlcG5tbVhUVUQ4dVlGengrNllRNDQ5RERkWS9uNFBzVjUxbUtXMGYzd2pXR0hNenZRRDRwODVhNlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5NzIwCWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4zLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4wCkdqdmxRbm10a1VyRlpKTWVSa3d5RExtejV4RnZPVU03aVlrU1hMM08zYzdlL3lxZkthRStaZWxxdDJWRHF0QjhVeG00cnNWNVo2QjJmdW91ekwyS0R3PT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.2.1/SubnetCalculator_1.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWo5cGkyWlRwQ3FrOXNxVURMNUExUGM4a2twd0RrVGt1VnVLRERpdCtxQUpIRGtRRURzYy8yV2lTbHVmSzVjZDF4UmRSbVp3NHdRSlNMZnVIRzY1MGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyMzQ4CWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4xCkFPR0pvUEhVeHdFT3VuQ0Q4NlBrdXVxb2x5VU5CaGVacS9IeHBVK055Sm9pVXdxaWJpbGtzNnBrVmhzY0VQUXVlMnBGVEt2bXVoaFJmM0RlbHNPc0NBPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.3.0/SubnetCalculator_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWlYYWhSM2FJRkRYQXg1aE1oSXBRM0hKRFZYYkhlcG5tbVhUVUQ4dVlGengrNllRNDQ5RERkWS9uNFBzVjUxbUtXMGYzd2pXR0hNenZRRDRwODVhNlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5NzIwCWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS4zLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4wCkdqdmxRbm10a1VyRlpKTWVSa3d5RExtejV4RnZPVU03aVlrU1hMM08zYzdlL3lxZkthRStaZWxxdDJWRHF0QjhVeG00cnNWNVo2QjJmdW91ekwyS0R3PT0K"
     }
   }
 }
