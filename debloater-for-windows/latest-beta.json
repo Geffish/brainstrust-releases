@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "notes": "### Added\n\n- **Scheduled tasks** that collect data or show suggestions (12 from Windows and Office, such as the Customer Experience Improvement Program and the Office telemetry agent) can be turned off, and on again.\n- **Turn on again** for services: a service comes back with the start type it had before Debloater turned it off.\n- **Save choices** and **Load choices** on the Dashboard, to tick the same items on several PCs.\n- A **System Restore point** is made before the first change each time you open the app (Settings \u203a Restore point before changes).\n\n### Changed\n\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub.\n- If the app's website can't be reached, update checks use the public BrainsTrust releases page on GitHub instead.",
-  "pub_date": "2026-12-13T00:51:31+00:00",
+  "version": "1.2.0",
+  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.",
+  "pub_date": "2026-12-29T06:44:29+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.1.0/DebloaterForWindows_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaWgwWm4yWUdGbDl2TE4rSDVYbEdEMHRFZVNIdWdQL3l4OWJOa3dOOXZmOTE2UUM0KytiOEVLQ0VpMHV0SzdJY0VuMlk2ZmgreFJNbUpUZmdzK2dSNHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyOTUwCWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApENlVYdGFlZ2xJSmtaOE9obnNmYnJOcG51ZkgyRHhoWG00NUVqUlQ3SmpXQS84aU5IZWJpNEF2RnhWcnBCT2xUajAxbFh4ZUM2a2prU1BqNllONi9Bdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.2.0/DebloaterForWindows_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaWxWbUhWa0RjaTRTMHE5azFLZ3A3aFl0czkwdngwWVI1UHpVeGx2K1NPaXFodlZuaURDSG05UTlTUmtzQnA5V0ptUGdBdFgzeUJ5MXpOUjFQYmFQOVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI2NDEyCWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAprUTIzRkp1NUpSMVlYeEE5Ykl1Z29SUE9yb3lsWGJxZEEzNlFxcnJudFBaNkVWSWFnR0x6Q0lWczhlRXBQVFlmR1ZJVzZuUTNxYWkwKzRtRm5sRkJCZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.1.0/DebloaterForWindows_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaWgwWm4yWUdGbDl2TE4rSDVYbEdEMHRFZVNIdWdQL3l4OWJOa3dOOXZmOTE2UUM0KytiOEVLQ0VpMHV0SzdJY0VuMlk2ZmgreFJNbUpUZmdzK2dSNHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyOTUwCWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApENlVYdGFlZ2xJSmtaOE9obnNmYnJOcG51ZkgyRHhoWG00NUVqUlQ3SmpXQS84aU5IZWJpNEF2RnhWcnBCT2xUajAxbFh4ZUM2a2prU1BqNllONi9Bdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.2.0/DebloaterForWindows_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaWxWbUhWa0RjaTRTMHE5azFLZ3A3aFl0czkwdngwWVI1UHpVeGx2K1NPaXFodlZuaURDSG05UTlTUmtzQnA5V0ptUGdBdFgzeUJ5MXpOUjFQYmFQOVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI2NDEyCWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAprUTIzRkp1NUpSMVlYeEE5Ykl1Z29SUE9yb3lsWGJxZEEzNlFxcnJudFBaNkVWSWFnR0x6Q0lWczhlRXBQVFlmR1ZJVzZuUTNxYWkwKzRtRm5sRkJCZz09Cg=="
     }
   }
 }
