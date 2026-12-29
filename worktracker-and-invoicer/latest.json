@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "notes": "### Added\n\n- **Getting paid:** record the date an invoice was paid (its sessions are marked paid too), filter invoices by **Unpaid**, **Overdue** or **Paid**, and see how much you're owed and how many days each invoice is overdue.\n- **Payment reminders:** **Send reminder** emails the client a polite reminder with the invoice attached, from the invoice's menu or the new overdue list on the Dashboard. The invoice shows when the last reminder was sent.\n- **Tags on sessions:** choose tags in the session editor, see them on each session, and filter Sessions by tag.\n- **Billing increment per task:** an hourly task can have its own block length, used when you choose it.\n- **Export settings** now includes your business details and billing defaults.\n\n### Changed\n\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub, and update checks use it when the app's website can't be reached.\n- The database moves to version 7 (three new columns). A copy is kept before the upgrade; version 1.0.0 can't open the upgraded database.",
-  "pub_date": "2026-12-13T04:43:34+00:00",
+  "version": "1.2.0",
+  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.\n- The sidebar scrolls on short windows.",
+  "pub_date": "2026-12-29T11:30:02+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.1.0/WorkTrackerAndInvoicer_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelUxdGpBM2hOa2sxOVRCY0x2aWlmSW84dS9qWHNkVDZ1UnNkdG45UytRb1U0RWFZNFgzRU1qSlNmTkdBbGZCWXNIdy9PNUM1UHNjdGl0Mmc4b0RjSVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM2MTg2CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApsaWdhMTFXSGRiM2JqRkdmV2VsbFNOWExMUXl2eGF4dDJMNGVwSkt0anBrNkd2MmlXcExNOU1BQm5PdUVCbElLdTRTMldzR0h6amZhUlh4MVVoU0RDUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.2.0/WorkTrackerAndInvoicer_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkeldHaEp2MXNHMlZ1Ui9xQ3NuZm03eUJIb1F6UFIwMTZNdHZGT213d3VXSGFrZHkvS2ZqUFV0czJvZ3F3S2pvam40TjdEdVZKMDc3VlY5dHA2Unc3eFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyODY2CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAp6dHgwV1hEaWlJVHF6a3NkeUptdXl1d2JGTjFWdzZCZGdBRi9zSVZLZFdmZkY3SGZuUXZmdFJUOS8wTFhzcjNzdTF1aTlyTDFjdGhYRGJBekRRR2dEdz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.1.0/WorkTrackerAndInvoicer_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelUxdGpBM2hOa2sxOVRCY0x2aWlmSW84dS9qWHNkVDZ1UnNkdG45UytRb1U0RWFZNFgzRU1qSlNmTkdBbGZCWXNIdy9PNUM1UHNjdGl0Mmc4b0RjSVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM2MTg2CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApsaWdhMTFXSGRiM2JqRkdmV2VsbFNOWExMUXl2eGF4dDJMNGVwSkt0anBrNkd2MmlXcExNOU1BQm5PdUVCbElLdTRTMldzR0h6amZhUlh4MVVoU0RDUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.2.0/WorkTrackerAndInvoicer_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkeldHaEp2MXNHMlZ1Ui9xQ3NuZm03eUJIb1F6UFIwMTZNdHZGT213d3VXSGFrZHkvS2ZqUFV0czJvZ3F3S2pvam40TjdEdVZKMDc3VlY5dHA2Unc3eFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyODY2CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAp6dHgwV1hEaWlJVHF6a3NkeUptdXl1d2JGTjFWdzZCZGdBRi9zSVZLZFdmZkY3SGZuUXZmdFJUOS8wTFhzcjNzdTF1aTlyTDFjdGhYRGJBekRRR2dEdz09Cg=="
     }
   }
 }
