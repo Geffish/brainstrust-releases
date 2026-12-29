@@ -1,6 +1,6 @@
 {
-  "version": "0.1.0",
-  "notes": "### Added\n\n- **Read** NFC tags and cards: hold one to the back of your phone and NFC Spy shows its ID, its probable type (NFC sticker, MIFARE Classic, contactless smart card, FeliCa, ISO 15693), the technologies it supports and every record stored on it.\n- Records are decoded: text (with language), web links, email addresses, phone numbers, text messages, map locations, smart posters, Wi-Fi networks, media types and Android app records, with the raw bytes of each.\n- Copy the tag ID, a record, its bytes or the whole tag; open web links and email addresses.\n- **Write** text, a web link, an email address, a phone number, a text message or a map location to a tag, up to 8 records at once, with the message size and which common tags it fits.\n- **Erase** a tag, leaving it blank and ready to write again.\n- **Recent** keeps the last 50 tags read on the phone, with a setting to turn it off and Clear recent scans.\n- Settings: keep recent scans, and the language written into text records.\n- Help Guide topics for reading, writing and recent scans, and NFC troubleshooting.",
-  "pub_date": "2026-12-14T11:29:14+00:00",
+  "version": "0.2.0",
+  "notes": "### Added\n\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.",
+  "pub_date": "2026-12-29T08:36:52+00:00",
   "platforms": {}
 }
