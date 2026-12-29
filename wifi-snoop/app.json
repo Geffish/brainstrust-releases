@@ -1,6 +1,6 @@
 {
   "name": "WiFi Snoop",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "date": "29/12/2026",
   "description": "Scans nearby WiFi networks and inspects the network you are on: signal and channel maps, saved passwords for this PC, and connected devices.",
   "site": "https://brainstrust-wifi-snoop.web.app",

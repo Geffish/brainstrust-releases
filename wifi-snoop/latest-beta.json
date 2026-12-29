@@ -1,15 +1,15 @@
 {
-  "version": "0.3.0",
-  "notes": "### Added\n\n- **Security grading:** each nearby network, and the one you're connected to, now shows its security as a plain protocol badge \u2014 Open, WEP, WPA, WPA2 or WPA3 (with \"Enterprise\" and the cipher, e.g. AES-CCMP) \u2014 colour-coded by how safe it is. Open, WEP and legacy WPA/TKIP networks are flagged with a hover note explaining the risk.\n\n### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.\n\n### Security\n\n- Updated or replaced third-party components with known vulnerabilities.",
-  "pub_date": "2026-12-29T04:54:30+00:00",
+  "version": "0.4.0",
+  "notes": "### Added\n\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.",
+  "pub_date": "2026-12-29T07:14:51+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.3.0/WiFiSnoop_0.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHeldqU3VEY0lFSkNnRTRmaFBBeTJUOWQxcmgyVGJWYlNMK3IxU3l3MmV4NFhmelk0K2FmcUplUkNYakRmamZUaUV6b3VzQnM0VHhPZko1ZmV5RWNPS0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE5OTE5CWZpbGU6V2lGaSBTbm9vcF8wLjMuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4zLjAKN3BLcTI4ckhVaDVId09INkQxVTA0WjlVd2xpZWtjWjNGWm9YdDMvYTF5aFNKOVR3T2VKWmlyZXFjWmlZTmhCV3lFTkdyMFBXVmFSYWtENXV4eUw4RFE9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.4.0/WiFiSnoop_0.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelF2NkFBb05uTkhzeDh0NktXbVFmTDEzRlJFYU10NWduUUZFb1pXSnllekN1NmRva2RCVWhTczlSSWZKVFMvSENVWTFWSjMyRzJCdWo2TlFoSFd6VndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI3Njc3CWZpbGU6V2lGaSBTbm9vcF8wLjQuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC40LjAKbU1QMHZZcEl4d0N6QUV2dDVuWkJtVko3Qk85amZSQlkrNHh3QXRBckNjK29VQ1VTR01GSUs3cE81UE16ckhTK1AvN3NZVnh2WVJIcENCQ0F5eGZNQnc9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.3.0/WiFiSnoop_0.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHeldqU3VEY0lFSkNnRTRmaFBBeTJUOWQxcmgyVGJWYlNMK3IxU3l3MmV4NFhmelk0K2FmcUplUkNYakRmamZUaUV6b3VzQnM0VHhPZko1ZmV5RWNPS0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE5OTE5CWZpbGU6V2lGaSBTbm9vcF8wLjMuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4zLjAKN3BLcTI4ckhVaDVId09INkQxVTA0WjlVd2xpZWtjWjNGWm9YdDMvYTF5aFNKOVR3T2VKWmlyZXFjWmlZTmhCV3lFTkdyMFBXVmFSYWtENXV4eUw4RFE9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.4.0/WiFiSnoop_0.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelF2NkFBb05uTkhzeDh0NktXbVFmTDEzRlJFYU10NWduUUZFb1pXSnllekN1NmRva2RCVWhTczlSSWZKVFMvSENVWTFWSjMyRzJCdWo2TlFoSFd6VndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI3Njc3CWZpbGU6V2lGaSBTbm9vcF8wLjQuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC40LjAKbU1QMHZZcEl4d0N6QUV2dDVuWkJtVko3Qk85amZSQlkrNHh3QXRBckNjK29VQ1VTR01GSUs3cE81UE16ckhTK1AvN3NZVnh2WVJIcENCQ0F5eGZNQnc9PQo="
     }
   }
 }
