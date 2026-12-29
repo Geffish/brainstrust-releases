@@ -31,7 +31,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Network Planner](network-planner/) 1.4.0: Design networks on screen, configure every device through forms or a built-in command line, and test them with a packet-level simulator.
 - [Network Tools](network-tools/) 1.1.0: Finds the devices on your network, checks them for risky services, and shows what this device has open and plugged in.
 - [NFC Spy](nfc-spy/) 0.2.0: Reads NFC tags and cards with your phone, showing their ID, chip type and every record stored on them, and writes text, links, email addresses, phone numbers and map locations to tags.
-- [Photo Series](photo-series/) 0.4.0: 
+- [Photo Series](photo-series/) 0.5.0: 
 - [Pool Queue Manager](pool-queue-manager/) 1.2.0: 
 - [Quiz Master](quiz-master/) 1.2.0: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
 - [Random Value Generator](random-value-generator/) 0.3.0: 
