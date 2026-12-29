@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "notes": "### Added\n\n- **Find drives on your network:** choose Find beside the address box to search your local network. Each device that shares files is listed with its name and whether this app can open it (SMB1). Choose one to fill in its address. VPN and mobile-data links are skipped.\n- **Saved drives:** every drive you connect to is kept in a list with its name, address, user name and the share and folder you were in. Choose one to fill in the form, then type the password. Rename or remove drives from the list. The password is still never saved.\n\n### Changed\n\n- The address and user name remembered by version 1.0 become your first saved drive.\n- Settings \u2192 Drive: \"Save drives I connect to\" replaces \"Remember the address and user name\", and Forget all clears the saved drives.",
-  "pub_date": "2026-12-19T13:46:07+00:00",
+  "version": "1.2.0",
+  "notes": "### Added\n\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.",
+  "pub_date": "2026-12-29T09:44:54+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.1.0/NASStorageAccess_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4Ulc2bHlwU042OXNNQWd6TzhXL1RhdEtuVnZPYmJ0Y05BaExIekpqU2h3R0RxMm9USTJYVjBRZG5sYkJqc1NBdXhtaXJjT3RNL2gxbFpsbytyZU95dFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg3Mzk0CWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMAo5WC90L3JMc1VMZ3FJeEJPRkNHaGg1VkY2ekhuQWMzazJRYmtSYUR1VXNhN0F5T3J1OCtscEhjVGlXZXZSOXJtQnhBajZjMXdYNldEZyszOXNPbFBBdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.2.0/NASStorageAccess_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4UmZZSlJoYmhsSytQaDFCV2g2UTJYckppNEZlNkQrcVJ1NmR6YitGVVdYd1BOZzY0a2NmL2ZOMVlKcXorN0VVMnk2MGxaZXNndUlTL0VpbTA3VFJJU0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM2NjAyCWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApSSVovbXRFa3E2RHBWeUNROStCS3BqY1k4dGtMNi9XbzJ3YjluRVgyb1hJTW5SSXNVbmsyT2I4TjZrQTZqUUhyQ3NVeDdYQ3VmVmZkUUR0VUtqaXlBQT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.1.0/NASStorageAccess_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4Ulc2bHlwU042OXNNQWd6TzhXL1RhdEtuVnZPYmJ0Y05BaExIekpqU2h3R0RxMm9USTJYVjBRZG5sYkJqc1NBdXhtaXJjT3RNL2gxbFpsbytyZU95dFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg3Mzk0CWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMAo5WC90L3JMc1VMZ3FJeEJPRkNHaGg1VkY2ekhuQWMzazJRYmtSYUR1VXNhN0F5T3J1OCtscEhjVGlXZXZSOXJtQnhBajZjMXdYNldEZyszOXNPbFBBdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.2.0/NASStorageAccess_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4UmZZSlJoYmhsSytQaDFCV2g2UTJYckppNEZlNkQrcVJ1NmR6YitGVVdYd1BOZzY0a2NmL2ZOMVlKcXorN0VVMnk2MGxaZXNndUlTL0VpbTA3VFJJU0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM2NjAyCWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApSSVovbXRFa3E2RHBWeUNROStCS3BqY1k4dGtMNi9XbzJ3YjluRVgyb1hJTW5SSXNVbmsyT2I4TjZrQTZqUUhyQ3NVeDdYQ3VmVmZkUUR0VUtqaXlBQT09Cg=="
     }
   }
 }
