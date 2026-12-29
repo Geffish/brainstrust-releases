@@ -9,7 +9,6 @@ Kestrel Mail - secure email, news, feeds, calendar and contacts (Tauri)
 | Android | [KestrelMail_0.4.0.apk](https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.4.0/KestrelMail_0.4.0.apk) | 87.4 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
 | Web app | [KestrelMail_0.4.0_web.zip](https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.4.0/KestrelMail_0.4.0_web.zip) | 8.1 MB | The web app, for hosting on your own web server. |
 | Windows portable | [KestrelMail_0.4.0_x64.portable.exe](https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.4.0/KestrelMail_0.4.0_x64.portable.exe) | 30.1 MB | Runs without installing, from any folder or USB stick. Keeps its data in a data folder beside it. |
-| Windows installer | [KestrelMail_0.4.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.4.0/KestrelMail_0.4.0_x64.setup.msi) | 5.0 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
 
 Windows files need Microsoft Edge WebView2, which is built into Windows 10 and 11. They aren't code-signed yet, so Windows SmartScreen may warn first: choose **More info**, then **Run anyway**.
 
