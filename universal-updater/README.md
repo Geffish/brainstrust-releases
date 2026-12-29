@@ -2,14 +2,14 @@
 
 Checks every package manager on your PC for updates in one place (winget, Microsoft Store, Chocolatey, Scoop, pip and npm, plus Windows Update), shows what would change, and updates what you choose with the output live on screen.
 
-**Version 1.0.0**, released 13/12/2026.
+**Version 1.1.0**, released 29/12/2026.
 
 Website, help guide and web app: <https://brainstrust-universal-updater.web.app>
 
 | Download | File | Size | Notes |
 |---|---|---|---|
-| Windows portable | [UniversalUpdater_1.0.0_x64.portable.exe](https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.0.0/UniversalUpdater_1.0.0_x64.portable.exe) | 3.8 MB | Runs without installing, from any folder or USB stick. Keeps its data in a data folder beside it. |
-| Windows installer | [UniversalUpdater_1.0.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.0.0/UniversalUpdater_1.0.0_x64.setup.msi) | 3.8 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
+| Windows portable | [UniversalUpdater_1.1.0_x64.portable.exe](https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.1.0/UniversalUpdater_1.1.0_x64.portable.exe) | 3.8 MB | Runs without installing, from any folder or USB stick. Keeps its data in a data folder beside it. |
+| Windows installer | [UniversalUpdater_1.1.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.1.0/UniversalUpdater_1.1.0_x64.setup.msi) | 2.9 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
 
 Windows files need Microsoft Edge WebView2, which is built into Windows 10 and 11. They aren't code-signed yet, so Windows SmartScreen may warn first: choose **More info**, then **Run anyway**.
 
@@ -17,23 +17,12 @@ All versions: [releases tagged universal-updater-v…](https://github.com/Geffis
 
 ## What's new
 
-Universal Updater is now a Windows app, in place of the PowerShell script.
+#### Changed
 
-#### Added
-
-- **One place for every package manager**: winget, Microsoft Store apps, Chocolatey, Scoop, pip (Python) and npm (Node.js) are found automatically, with a link to get the ones that aren't installed.
-- **Check for updates** lists every available update with its installed and available versions, and changes nothing.
-- **Update selected** updates only the packages you tick, one package manager at a time, with each tool's output live in the **Output log**. **Cancel** stops the tool that's running.
-- **Windows Update**: lists the updates Windows is waiting to install, and opens Windows Update to install them.
-- Administrator rights only when needed: the app runs as you, and Windows asks once when Chocolatey updates.
-- Settings: check when the app starts, include winget packages with unknown versions, update Scoop's buckets before checking.
-- The last check and the log are kept between runs; copy or save the log.
-- Windows installer and portable app, with the BrainsTrust start-up screens, Help Guide, What's New, light and dark themes, and updates.
-
-#### Removed
-
-- Ninite: the script ran Ninite installers with a switch only Ninite Pro accepts.
-- The script's restart-as-administrator button: the app asks only when a tool needs it.
+- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.
+- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.
+- Settings → General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.
+- The log keeps its scroll bar.
 
 ---
 © BrainsTrust Software Development. All rights reserved. Support: geffish67@gmail.com
