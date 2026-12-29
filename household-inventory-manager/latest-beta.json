@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Added\n\n- **Insurance report:** a new print layout with the number of items and their total value, then every item with its photo, value, quantity, purchase date, serial number and location.\n- **Box labels** for moving: two to a page, one for each destination (or location), with the name in big letters, the items going there, and a QR code a phone can read.\n- **Bought** (purchase date) and **Serial or model number** for each item, in the item window, the details, printouts, and CSV export and import. Files without them stay exactly as 1.0 wrote them.\n- Help on taking photos with a phone through the web app.\n\n### Changed\n\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub, so update checks work for everyone.\n- If the app's website can't be reached, update checks use the public BrainsTrust releases page on GitHub instead.",
-  "pub_date": "2026-12-13T00:37:32+00:00",
+  "version": "1.3.0",
+  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- In a narrow window, the Tools menu opens inside the window. Before, its left side was cut off.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.\n- Statistics: the groups in each breakdown now open one at a time.",
+  "pub_date": "2026-12-29T07:29:29+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.2.0/HouseholdInventoryManager_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGlLSjREQ1R5SUZzcFN4b2U3VzQwU1pwcjFOOXZhQ1JqRlpQUTczSS92U2crWUs4MGlDUmJIMnFNSHFmWmZEaHh1RUNKcjJhQm5OeHorN1pHOXFaK2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyMTU1CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApqdjhVTzU4c3FaRUdZZVNNNzhwbVFCQ09URUlRekFyaWNWaTE1M1N4SXl0a044WWwvelB1aCs0NlBoMHJJREJxK2o0Nm5GVnpIL3JkRjlaMFRmNURCZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.3.0/HouseholdInventoryManager_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaG5NTHIxeldMVXZwZkhyV1ZqSTg3aXI3OVJQb3pFaXZCYTN0bFhvZ0x3WWlKWU15UW45ZDZSV0Q3S0NFYk81cWdmNnB6Z2s4YWtLdjZPcGdZSVdMZkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI5MDgzCWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMApTV2hidE5TK2IwRjA3N055REtxMUhyMHlRZFFzUXFzQlRaTDlGRU1ZK1o5T1BrZXZVZllDWVZadkt1SEtrUFhKdFVCV3VqV3lZQzJSY05rRWlnM0JEZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.2.0/HouseholdInventoryManager_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGlLSjREQ1R5SUZzcFN4b2U3VzQwU1pwcjFOOXZhQ1JqRlpQUTczSS92U2crWUs4MGlDUmJIMnFNSHFmWmZEaHh1RUNKcjJhQm5OeHorN1pHOXFaK2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyMTU1CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApqdjhVTzU4c3FaRUdZZVNNNzhwbVFCQ09URUlRekFyaWNWaTE1M1N4SXl0a044WWwvelB1aCs0NlBoMHJJREJxK2o0Nm5GVnpIL3JkRjlaMFRmNURCZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.3.0/HouseholdInventoryManager_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaG5NTHIxeldMVXZwZkhyV1ZqSTg3aXI3OVJQb3pFaXZCYTN0bFhvZ0x3WWlKWU15UW45ZDZSV0Q3S0NFYk81cWdmNnB6Z2s4YWtLdjZPcGdZSVdMZkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI5MDgzCWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMApTV2hidE5TK2IwRjA3N055REtxMUhyMHlRZFFzUXFzQlRaTDlGRU1ZK1o5T1BrZXZVZllDWVZadkt1SEtrUFhKdFVCV3VqV3lZQzJSY05rRWlnM0JEZz09Cg=="
     }
   }
 }
