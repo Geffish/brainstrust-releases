@@ -1,15 +1,15 @@
 {
-  "version": "0.2.0",
-  "notes": "### Added\n\n- **Channel charts** for 2.4, 5 and 6 GHz, with your channel highlighted and the least crowded of channels 1, 6 and 11 suggested.\n- A **signal-over-time** line for the network you're connected to.\n- **Scan again** automatically every 15, 30 or 60 seconds; networks new since the last scan are marked, and gone ones counted.\n- **Export** nearby networks or devices to CSV or JSON.\n- **Known devices:** mark your own devices (with a name), and any you haven't marked are flagged.\n\n### Changed\n\n- Revealing a saved password asks for confirmation the first time, and a revealed password hides again after 30 seconds.\n- Updates and downloads now come from the public BrainsTrust releases page on GitHub.\n- If the app's website can't be reached, update checks use the public BrainsTrust releases page on GitHub instead.",
-  "pub_date": "2026-12-13T00:45:06+00:00",
+  "version": "0.3.0",
+  "notes": "### Added\n\n- **Security grading:** each nearby network, and the one you're connected to, now shows its security as a plain protocol badge \u2014 Open, WEP, WPA, WPA2 or WPA3 (with \"Enterprise\" and the cipher, e.g. AES-CCMP) \u2014 colour-coded by how safe it is. Open, WEP and legacy WPA/TKIP networks are flagged with a hover note explaining the risk.\n\n### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.\n\n### Security\n\n- Updated or replaced third-party components with known vulnerabilities.",
+  "pub_date": "2026-12-29T04:54:30+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.2.0/WiFiSnoop_0.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelE1c1JjWURsdmE3VUN0ajU4ejVsK2NMbE9xQ25UYU5ueWlGVWVQaC9sYitNbVdkb09tSjRhQ3J4MkNHY0RSK2tFbDZFVkFCS0F4VEdpdkRHdGNXaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyNDMyCWZpbGU6V2lGaSBTbm9vcF8wLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjAKZjQ3ZFA3bnE0MkFXNlA3VTAycVFOS1dncS8zem9aZXg3akNCeFdkUitNSTAzU3loZ1RLNHdEVlVLQXMrYnFGL2gzcFBHWDB0UGhsbHpuNXhmYzVuQWc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.3.0/WiFiSnoop_0.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHeldqU3VEY0lFSkNnRTRmaFBBeTJUOWQxcmgyVGJWYlNMK3IxU3l3MmV4NFhmelk0K2FmcUplUkNYakRmamZUaUV6b3VzQnM0VHhPZko1ZmV5RWNPS0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE5OTE5CWZpbGU6V2lGaSBTbm9vcF8wLjMuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4zLjAKN3BLcTI4ckhVaDVId09INkQxVTA0WjlVd2xpZWtjWjNGWm9YdDMvYTF5aFNKOVR3T2VKWmlyZXFjWmlZTmhCV3lFTkdyMFBXVmFSYWtENXV4eUw4RFE9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.2.0/WiFiSnoop_0.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelE1c1JjWURsdmE3VUN0ajU4ejVsK2NMbE9xQ25UYU5ueWlGVWVQaC9sYitNbVdkb09tSjRhQ3J4MkNHY0RSK2tFbDZFVkFCS0F4VEdpdkRHdGNXaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIyNDMyCWZpbGU6V2lGaSBTbm9vcF8wLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjAKZjQ3ZFA3bnE0MkFXNlA3VTAycVFOS1dncS8zem9aZXg3akNCeFdkUitNSTAzU3loZ1RLNHdEVlVLQXMrYnFGL2gzcFBHWDB0UGhsbHpuNXhmYzVuQWc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.3.0/WiFiSnoop_0.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHeldqU3VEY0lFSkNnRTRmaFBBeTJUOWQxcmgyVGJWYlNMK3IxU3l3MmV4NFhmelk0K2FmcUplUkNYakRmamZUaUV6b3VzQnM0VHhPZko1ZmV5RWNPS0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE5OTE5CWZpbGU6V2lGaSBTbm9vcF8wLjMuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4zLjAKN3BLcTI4ckhVaDVId09INkQxVTA0WjlVd2xpZWtjWjNGWm9YdDMvYTF5aFNKOVR3T2VKWmlyZXFjWmlZTmhCV3lFTkdyMFBXVmFSYWtENXV4eUw4RFE9PQo="
     }
   }
 }
