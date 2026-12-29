@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Added\n\n- Wireless for any computer: insert a wireless card or USB adapter in a PC, server or other device, and take it out again.\n- Join Wi-Fi in two clicks: choose Wi-Fi under Cables, then the device and the access point. A missing adapter is added for you.\n- Device catalogue: more than 100 real routers, firewalls, switches, access points, computers, phones and more, with their ports and factory settings filled in.\n- Ethernet, fibre, serial and Wi-Fi modules for routers and switches.\n- Wi-Fi bands: 2.4, 5 and 6 GHz count, and access points can offer more than one.\n- Cable faults: add delay, lost frames or a speed limit to a cable.\n- Subnet planner: splits a block of addresses into networks of the sizes you need.\n- Find a device by name, address, MAC address or model.\n- An example of a wireless office built from real devices.",
-  "pub_date": "2026-12-29T04:53:11+00:00",
+  "version": "1.3.0",
+  "notes": "### Added\n\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.",
+  "pub_date": "2026-12-29T06:04:13+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.2.0/NetworkPlanner_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmVqVHdvRTVYcS8yN0RpaTkwaHgrM1p5cm5nZ0dTUFBuRGNaQmF3dTdlaWEvN0dLaVZhbWtFVU5yTWxYbUp4eEF5cjFDMmxUby9ieG1wSjlqMnVsTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE5NzA2CWZpbGU6TmV0d29yayBQbGFubmVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAorUEhyeE9qU3RMQ3l5MmZrU09VZDN6a2tyS0ljakF4bnZnbzdHeEdDaXBnUE54enNBaXRCcG8vb1FxMjZ2NVl2UW9zMFl3MllNK0JGcXMySUFiUG9BUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.3.0/NetworkPlanner_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTlFWOHJ1K0xjNkdRTGo5cENrUzAzcEc2YjNkYVVvV3UxaUFRZFdLTUd3RG5EREpOR1NoalIvWS90TW8rc3dlT0pzSWM5UXRFb3VtdG9mT2U0KzAyN2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI0MDY3CWZpbGU6TmV0d29yayBQbGFubmVyXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMAp0V2d3ZlRCenZvbHlpNUhLWjRpRGRCbmtiU2FtOFVjajhERFVYc2xiTnd3eDNEY21hM3hYcUsxemt0R1Q5Yjg3Z2lFVlc2VUpzOVhHVEJEdFBkUlBDZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.2.0/NetworkPlanner_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmVqVHdvRTVYcS8yN0RpaTkwaHgrM1p5cm5nZ0dTUFBuRGNaQmF3dTdlaWEvN0dLaVZhbWtFVU5yTWxYbUp4eEF5cjFDMmxUby9ieG1wSjlqMnVsTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE5NzA2CWZpbGU6TmV0d29yayBQbGFubmVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAorUEhyeE9qU3RMQ3l5MmZrU09VZDN6a2tyS0ljakF4bnZnbzdHeEdDaXBnUE54enNBaXRCcG8vb1FxMjZ2NVl2UW9zMFl3MllNK0JGcXMySUFiUG9BUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.3.0/NetworkPlanner_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTlFWOHJ1K0xjNkdRTGo5cENrUzAzcEc2YjNkYVVvV3UxaUFRZFdLTUd3RG5EREpOR1NoalIvWS90TW8rc3dlT0pzSWM5UXRFb3VtdG9mT2U0KzAyN2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI0MDY3CWZpbGU6TmV0d29yayBQbGFubmVyXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMAp0V2d3ZlRCenZvbHlpNUhLWjRpRGRCbmtiU2FtOFVjajhERFVYc2xiTnd3eDNEY21hM3hYcUsxemt0R1Q5Yjg3Z2lFVlc2VUpzOVhHVEJEdFBkUlBDZz09Cg=="
     }
   }
 }
