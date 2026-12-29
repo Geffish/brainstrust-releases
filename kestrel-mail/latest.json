@@ -1,15 +1,15 @@
 {
-  "version": "0.4.1",
-  "notes": "### Fixed\n- **The Windows installer for 0.4.0 installed FontVault, another BrainsTrust app, instead of Kestrel Mail.** That installer has been withdrawn. If you ran it, uninstall FontVault if you don't want it, then install Kestrel Mail 0.4.1. Installed copies of Kestrel Mail refuse that file as an update, because it isn't signed with Kestrel's key. The portable, Android and web editions of 0.4.0 weren't affected.\n- Android: Kestrel Mail could stop opening after its first launch, when the background mail check started at the same moment as the app. Opening 0.4.1 repairs affected installations and keeps their data.\n\n### Security\n- Updated DOMPurify, which cleans the HTML in messages before they are shown, to a version without a known vulnerability.\n- Updated the library that sends mail (lettre) to a version without known vulnerabilities, including one that could allow extra commands to be sent to the mail server.",
-  "pub_date": "2026-12-29T15:10:13+00:00",
+  "version": "0.5.0",
+  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Sidebar: each account's folder list now starts closed, and opening one account closes the others.",
+  "pub_date": "2026-12-29T18:21:50+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.4.1/KestrelMail_0.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeFlXRUd3a0M4Y0pDQXFobE5uYW9YdEI4MnpRcUJMamFVdlVZY3VjZDQydmFxV0M2STJudmxkRERBNS9YQTQrVzRtMFNaNC9DRExKTXJ5QXVDQktNUmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU1NzQ0CWZpbGU6S2VzdHJlbCBNYWlsXzAuNC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMQpiTVErWEhHVEpZeWZSaFEzcHJQYzdqWXBwS2kxOE4vYnhHR3lEVHZBSnpqVlFQTUZjSmpBMlRQVHRJRWRwOSt2dUE3Zm5KT2VrMjl6WllsWCtpVzRDdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.5.0/KestrelMail_0.5.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeFU2NVRybGFKQ0doVzdyVWNROERSbU9ma3hTcDRTQm5TSEczSzRZYk5rYVdDUWozMFB4VE9lVW8vNGV4ZXFyYkVIRG1hOHNGNVZxbldpcGx0ZnhPNVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3Nzk2CWZpbGU6S2VzdHJlbCBNYWlsXzAuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMApVRVM4WDZ2VkZBUk92QlZhWnRyZ3k3aXpkZkgySVJnZVNhR1hSckl0UEVVNXVMTVNOSC96QUJrNWMrVit4VzFzNUpSTWp4MW9NbCtjZ0F3QUdUN1VEUT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.4.1/KestrelMail_0.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeFlXRUd3a0M4Y0pDQXFobE5uYW9YdEI4MnpRcUJMamFVdlVZY3VjZDQydmFxV0M2STJudmxkRERBNS9YQTQrVzRtMFNaNC9DRExKTXJ5QXVDQktNUmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU1NzQ0CWZpbGU6S2VzdHJlbCBNYWlsXzAuNC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMQpiTVErWEhHVEpZeWZSaFEzcHJQYzdqWXBwS2kxOE4vYnhHR3lEVHZBSnpqVlFQTUZjSmpBMlRQVHRJRWRwOSt2dUE3Zm5KT2VrMjl6WllsWCtpVzRDdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.5.0/KestrelMail_0.5.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeFU2NVRybGFKQ0doVzdyVWNROERSbU9ma3hTcDRTQm5TSEczSzRZYk5rYVdDUWozMFB4VE9lVW8vNGV4ZXFyYkVIRG1hOHNGNVZxbldpcGx0ZnhPNVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3Nzk2CWZpbGU6S2VzdHJlbCBNYWlsXzAuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMApVRVM4WDZ2VkZBUk92QlZhWnRyZ3k3aXpkZkgySVJnZVNhR1hSckl0UEVVNXVMTVNOSC96QUJrNWMrVit4VzFzNUpSTWp4MW9NbCtjZ0F3QUdUN1VEUT09Cg=="
     }
   }
 }
