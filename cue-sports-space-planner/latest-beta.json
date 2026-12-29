@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "notes": "### Added\n\n- Cue length presets (36\u2033 junior to 60\u2033 long cue) that set the clearance.\n- Walkway between tables: extra space when tables snap together, shown in the measurements, the PDF and the picture, and kept in layout files.\n- Save as PNG picture, with the title, date and summary.\n- Updates: the installed Windows app checks for a new version at start-up and every 6 hours and installs it when you agree; the Android app tells you and opens the download page. Asked once at first start; change it in the Updates panel.\n\n### Changed\n\n- README describes the app and its features.\n- Privacy Policy 1.1: optional update checks.",
-  "pub_date": "2026-12-13T06:21:54+00:00",
+  "version": "1.2.0",
+  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- The control panel's sections (Add a table, Minimum cue clearance, Selected table, Zoom, Layout file) are now collapsible: closed to start with, and opening one closes the others.",
+  "pub_date": "2026-12-29T12:10:44+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.1.0/CueSportsSpacePlanner_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHNLNHhBWVI2R1hqWXVyK3IwZGVMbUpCek9GSm5FWVpaRHk5dVhGb0FLR1ZLSG5YTU1KUGJPUVFraXdhbjRtRmFUdTJXc0pzQmh2cXNaamdSeDRrMkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQyMDg4CWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApxdWVZbitNd2p6dDltVUQ1aFpwSDUrQnJQQmx3dXhaaGljay9INWFwREJwbFI0b2Y3ZGJFVTlzYW81OG0xV0NYQ1NRMTR5YkIvUm1iUHBZcDlWVEZBQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.2.0/CueSportsSpacePlanner_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHVockRaaXJFM0s4TXR4b3poNzJBR3Q5L24wNkpOSUlvdGI1cVFvN283djZ0Z0hlUFpKajJHY3p1S1hFamgvTDRkVHVBcWdCQkVYL3ZiMjF5NWhXMndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ1MTczCWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApkWnMyaHpuSVBxUTE0SWNFOUhwam03T3ZaQlZlRldGbGprY3dPOVpFcXJPa0FxMHVDNnVoV3RJNVVCZmdVNEw0RGxUZG04b1JDemkwazl6T0RwZjZEdz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.1.0/CueSportsSpacePlanner_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHNLNHhBWVI2R1hqWXVyK3IwZGVMbUpCek9GSm5FWVpaRHk5dVhGb0FLR1ZLSG5YTU1KUGJPUVFraXdhbjRtRmFUdTJXc0pzQmh2cXNaamdSeDRrMkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQyMDg4CWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApxdWVZbitNd2p6dDltVUQ1aFpwSDUrQnJQQmx3dXhaaGljay9INWFwREJwbFI0b2Y3ZGJFVTlzYW81OG0xV0NYQ1NRMTR5YkIvUm1iUHBZcDlWVEZBQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.2.0/CueSportsSpacePlanner_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHVockRaaXJFM0s4TXR4b3poNzJBR3Q5L24wNkpOSUlvdGI1cVFvN283djZ0Z0hlUFpKajJHY3p1S1hFamgvTDRkVHVBcWdCQkVYL3ZiMjF5NWhXMndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ1MTczCWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApkWnMyaHpuSVBxUTE0SWNFOUhwam03T3ZaQlZlRldGbGprY3dPOVpFcXJPa0FxMHVDNnVoV3RJNVVCZmdVNEw0RGxUZG04b1JDemkwazl6T0RwZjZEdz09Cg=="
     }
   }
 }

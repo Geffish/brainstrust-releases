@@ -2,12 +2,12 @@
 
 
 
-**Version 1.1.0**, released 13/12/2026.
+**Version 1.2.0**, released 29/12/2026.
 
 | Download | File | Size | Notes |
 |---|---|---|---|
-| Android | [CueSportsSpacePlanner_1.1.0.apk](https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.1.0/CueSportsSpacePlanner_1.1.0.apk) | 46.6 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
-| Windows installer | [CueSportsSpacePlanner_1.1.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.1.0/CueSportsSpacePlanner_1.1.0_x64.setup.msi) | 6.6 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
+| Android | [CueSportsSpacePlanner_1.2.0.apk](https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.2.0/CueSportsSpacePlanner_1.2.0.apk) | 47.0 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
+| Windows installer | [CueSportsSpacePlanner_1.2.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.2.0/CueSportsSpacePlanner_1.2.0_x64.setup.msi) | 5.7 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
 
 Windows files need Microsoft Edge WebView2, which is built into Windows 10 and 11. They aren't code-signed yet, so Windows SmartScreen may warn first: choose **More info**, then **Run anyway**.
 
@@ -15,17 +15,11 @@ All versions: [releases tagged cue-sports-space-planner-v…](https://github.com
 
 ## What's new
 
-#### Added
-
-- Cue length presets (36″ junior to 60″ long cue) that set the clearance.
-- Walkway between tables: extra space when tables snap together, shown in the measurements, the PDF and the picture, and kept in layout files.
-- Save as PNG picture, with the title, date and summary.
-- Updates: the installed Windows app checks for a new version at start-up and every 6 hours and installs it when you agree; the Android app tells you and opens the download page. Asked once at first start; change it in the Updates panel.
-
 #### Changed
 
-- README describes the app and its features.
-- Privacy Policy 1.1: optional update checks.
+- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.
+- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.
+- The control panel's sections (Add a table, Minimum cue clearance, Selected table, Zoom, Layout file) are now collapsible: closed to start with, and opening one closes the others.
 
 ---
 © BrainsTrust Software Development. All rights reserved. Support: geffish67@gmail.com
