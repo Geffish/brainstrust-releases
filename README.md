@@ -25,7 +25,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Household Inventory Manager](household-inventory-manager/) 1.3.0: Keeps a list of your household's belongings: what each item is, where it is, where it's going when you move, how many there are, what they're worth, and a photo.
 - [Kestrel Mail](kestrel-mail/) 0.4.1: Kestrel Mail - secure email, news, feeds, calendar and contacts (Tauri)
 - [Konnektor](konnektor/) 1.2.0: 
-- [Loyalty Card Wallet](loyalty-card-wallet/) 0.3.0: 
+- [Loyalty Card Wallet](loyalty-card-wallet/) 0.4.0: 
 - [Mahjong Aid](mahjong-aid/) 0.3.0: Helps you learn mahjong: photograph your rack and Mahjong Aid reads your tiles on your phone, shows the best way to group them, which tile to throw out and which scoring hands to aim for, with each combination explained, for Hong Kong, Riichi, Chinese Official, Taiwanese and Western rules.
 - [NAS Storage Access](nas-storage-access/) 1.2.0: Opens older network drives such as the Seagate GoFlex Home that only speak SMB1, without Flash and without turning SMB1 back on in Windows: browse, download, upload, rename, delete and open files.
 - [Network Planner](network-planner/) 1.5.0: Design networks on screen, configure every device through forms or a built-in command line, and test them with a packet-level simulator.
