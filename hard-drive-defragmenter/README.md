@@ -2,12 +2,12 @@
 
 
 
-**Version 0.2.0**, released 13/12/2026.
+**Version 0.3.0**, released 29/12/2026.
 
 | Download | File | Size | Notes |
 |---|---|---|---|
-| Android | [HardDriveDefragmenter_0.2.0.apk](https://github.com/Geffish/brainstrust-releases/releases/download/hard-drive-defragmenter-v0.2.0/HardDriveDefragmenter_0.2.0.apk) | 24.0 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
-| Windows installer | [HardDriveDefragmenter_0.2.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/hard-drive-defragmenter-v0.2.0/HardDriveDefragmenter_0.2.0_x64.setup.msi) | 6.0 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
+| Android | [HardDriveDefragmenter_0.3.0.apk](https://github.com/Geffish/brainstrust-releases/releases/download/hard-drive-defragmenter-v0.3.0/HardDriveDefragmenter_0.3.0.apk) | 24.0 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
+| Windows installer | [HardDriveDefragmenter_0.3.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/hard-drive-defragmenter-v0.3.0/HardDriveDefragmenter_0.3.0_x64.setup.msi) | 5.1 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
 
 Windows files need Microsoft Edge WebView2, which is built into Windows 10 and 11. They aren't code-signed yet, so Windows SmartScreen may warn first: choose **More info**, then **Run anyway**.
 
@@ -15,16 +15,12 @@ All versions: [releases tagged hard-drive-defragmenter-v…](https://github.com/
 
 ## What's new
 
-#### Added
-- Update checks: the app asks once whether to check for updates at start-up, and installs signed updates from the BrainsTrust releases repository only when you choose to. Settings › Updates has **Check now** and an on/off switch.
-
 #### Changed
-- Windows-only: the Android edition is withdrawn. Android cannot defragment or TRIM drives, so it offered only the interface and an app-cache cleaner. The web edition stays.
-- Downloads now come from https://github.com/Geffish/brainstrust-releases/tree/main/hard-drive-defragmenter.
-- Privacy Policy updated to describe the update check.
 
-#### Notes
-- Scheduled maintenance (suggested in the apps report) was already available in Settings › Scheduled maintenance.
+- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.
+- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.
+- The sidebar scrolls on short windows.
+- Log sections now start closed (Output and Queue log were open), and the defrag logs open one at a time.
 
 ---
 © BrainsTrust Software Development. All rights reserved. Support: geffish67@gmail.com
