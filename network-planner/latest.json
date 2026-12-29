@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "notes": "### Added\n\n- Practice labs: 11 networks with a job to do, from first addresses to fault-finding. The app marks your work, says why a goal isn't met, offers hints and keeps your best score.\n- Make your own labs: add instructions and goals to any design.\n- Mark a whole class: check many students' files against your goals at once, and save the marks as a spreadsheet file.",
-  "pub_date": "2026-12-29T02:08:45+00:00",
+  "version": "1.2.0",
+  "notes": "### Added\n\n- Wireless for any computer: insert a wireless card or USB adapter in a PC, server or other device, and take it out again.\n- Join Wi-Fi in two clicks: choose Wi-Fi under Cables, then the device and the access point. A missing adapter is added for you.\n- Device catalogue: more than 100 real routers, firewalls, switches, access points, computers, phones and more, with their ports and factory settings filled in.\n- Ethernet, fibre, serial and Wi-Fi modules for routers and switches.\n- Wi-Fi bands: 2.4, 5 and 6 GHz count, and access points can offer more than one.\n- Cable faults: add delay, lost frames or a speed limit to a cable.\n- Subnet planner: splits a block of addresses into networks of the sizes you need.\n- Find a device by name, address, MAC address or model.\n- An example of a wireless office built from real devices.",
+  "pub_date": "2026-12-29T04:53:11+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.1.0/NetworkPlanner_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmZRZ3FsQ2o5YUphMUd1VVV6dUFXVFVncTNyQXI1ZTNMT0dZanpzUGVZaWtQaTRYUDh1ZVhSWE1ESElodW9ZbTJzelpjYVVsWExxN1duZi9JMVNIZVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA5OTA5CWZpbGU6TmV0d29yayBQbGFubmVyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApMSnltenlDbmJvLzlpbE1HdWI5Ukdtdms5T3Z4Rjl0L0dhTjVKbHBoR2RYNkJudlVyb2JmVUVmM3VGYXhzeDd3R01lTGVLd29FOFRoL0UvV0RQWS9EZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.2.0/NetworkPlanner_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmVqVHdvRTVYcS8yN0RpaTkwaHgrM1p5cm5nZ0dTUFBuRGNaQmF3dTdlaWEvN0dLaVZhbWtFVU5yTWxYbUp4eEF5cjFDMmxUby9ieG1wSjlqMnVsTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE5NzA2CWZpbGU6TmV0d29yayBQbGFubmVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAorUEhyeE9qU3RMQ3l5MmZrU09VZDN6a2tyS0ljakF4bnZnbzdHeEdDaXBnUE54enNBaXRCcG8vb1FxMjZ2NVl2UW9zMFl3MllNK0JGcXMySUFiUG9BUT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.1.0/NetworkPlanner_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmZRZ3FsQ2o5YUphMUd1VVV6dUFXVFVncTNyQXI1ZTNMT0dZanpzUGVZaWtQaTRYUDh1ZVhSWE1ESElodW9ZbTJzelpjYVVsWExxN1duZi9JMVNIZVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA5OTA5CWZpbGU6TmV0d29yayBQbGFubmVyXzEuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjEuMApMSnltenlDbmJvLzlpbE1HdWI5Ukdtdms5T3Z4Rjl0L0dhTjVKbHBoR2RYNkJudlVyb2JmVUVmM3VGYXhzeDd3R01lTGVLd29FOFRoL0UvV0RQWS9EZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.2.0/NetworkPlanner_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmVqVHdvRTVYcS8yN0RpaTkwaHgrM1p5cm5nZ0dTUFBuRGNaQmF3dTdlaWEvN0dLaVZhbWtFVU5yTWxYbUp4eEF5cjFDMmxUby9ieG1wSjlqMnVsTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE5NzA2CWZpbGU6TmV0d29yayBQbGFubmVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAorUEhyeE9qU3RMQ3l5MmZrU09VZDN6a2tyS0ljakF4bnZnbzdHeEdDaXBnUE54enNBaXRCcG8vb1FxMjZ2NVl2UW9zMFl3MllNK0JGcXMySUFiUG9BUT09Cg=="
     }
   }
 }
