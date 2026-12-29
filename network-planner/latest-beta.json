@@ -1,15 +1,15 @@
 {
-  "version": "1.4.0",
-  "notes": "### Added\n\n- VPN tunnels: IPsec between routers and firewalls, and WireGuard for sites and computers. One button sets up both ends and tests the tunnel.\n- The packet view shows encrypted packets as each device sees them: only the two ends of a tunnel can read what's inside.\n- VPN commands on the command line, and checks that explain why a tunnel won't come up.\n- My devices: add your own devices to the catalogue with a form, by copying a real one, or by saving one from the drawing with all its settings. Share them as a file.\n- An example of two offices and a home worker joined by VPNs.\n\n### Fixed\n\n- In rare cases a damaged design file could crash the app when opened.",
-  "pub_date": "2026-12-29T13:00:39+00:00",
+  "version": "1.5.0",
+  "notes": "### Added\n\n- Six VPN practice labs with automatic marking: two offices, working from home, caf\u00e9 Wi-Fi, branches through head office, encrypting an old tunnel, and repairing broken VPNs.\n- A new goal for your own labs, Private connection: the traffic has to arrive, and a device you choose must see only encrypted packets.",
+  "pub_date": "2026-12-29T15:32:15+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.4.0/NetworkPlanner_1.4.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTllxcUlRc1NXMWgvaW1DWERpQ1FLRGhJWktqcGMvQUhpRlE2TmU3S0N2clZrSHdPM0hYemJHZlVyUGFpMDYrbmI4RkZkZk91V3N5VXhFMHI3LzIrNHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ4OTY2CWZpbGU6TmV0d29yayBQbGFubmVyXzEuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMApPOGFiYStucDZ4TDJNbDVETk1ZZ3pWM2dYYWdVcjVLalVXZ1lUVW5za011Q290VjVjMVoxL2tzWk5xZXVNZzNXYU42YkFkMVFGQm8xNXMxZmE5NVJCUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.5.0/NetworkPlanner_1.5.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmNucno1YjFOT1RnNXZaaVg5MFkwRloyYlFQMm9abkdlUzVLSjdteEdoeTlBTmtSOGdBczJTZTBTY1NRaytWWkRYVm5SaWcrUE5LMTZacmE0dXpUNUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU3MjE3CWZpbGU6TmV0d29yayBQbGFubmVyXzEuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjUuMAowN3ArOVZITVhMc0xGdU9lbzBSMmk0S0ZHcGNCK3JIQ2FGdkNJYlYyaC82aTUzZ2h5b2taRzVzZ0s2R1NBVFM0NjFLN0FyL3hBYWR1YVgzaG9GcFFEQT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.4.0/NetworkPlanner_1.4.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTllxcUlRc1NXMWgvaW1DWERpQ1FLRGhJWktqcGMvQUhpRlE2TmU3S0N2clZrSHdPM0hYemJHZlVyUGFpMDYrbmI4RkZkZk91V3N5VXhFMHI3LzIrNHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ4OTY2CWZpbGU6TmV0d29yayBQbGFubmVyXzEuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMApPOGFiYStucDZ4TDJNbDVETk1ZZ3pWM2dYYWdVcjVLalVXZ1lUVW5za011Q290VjVjMVoxL2tzWk5xZXVNZzNXYU42YkFkMVFGQm8xNXMxZmE5NVJCUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.5.0/NetworkPlanner_1.5.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmNucno1YjFOT1RnNXZaaVg5MFkwRloyYlFQMm9abkdlUzVLSjdteEdoeTlBTmtSOGdBczJTZTBTY1NRaytWWkRYVm5SaWcrUE5LMTZacmE0dXpUNUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU3MjE3CWZpbGU6TmV0d29yayBQbGFubmVyXzEuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjUuMAowN3ArOVZITVhMc0xGdU9lbzBSMmk0S0ZHcGNCK3JIQ2FGdkNJYlYyaC82aTUzZ2h5b2taRzVzZ0s2R1NBVFM0NjFLN0FyL3hBYWR1YVgzaG9GcFFEQT09Cg=="
     }
   }
 }
