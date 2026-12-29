@@ -32,7 +32,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Network Tools](network-tools/) 1.1.0: Finds the devices on your network, checks them for risky services, and shows what this device has open and plugged in.
 - [NFC Spy](nfc-spy/) 0.2.0: Reads NFC tags and cards with your phone, showing their ID, chip type and every record stored on them, and writes text, links, email addresses, phone numbers and map locations to tags.
 - [Photo Series](photo-series/) 0.4.0: 
-- [Pool Queue Manager](pool-queue-manager/) 1.1.0: 
+- [Pool Queue Manager](pool-queue-manager/) 1.2.0: 
 - [Quiz Master](quiz-master/) 1.2.0: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
 - [Random Value Generator](random-value-generator/) 0.2.0: 
 - [Raster to Vector](raster-to-vector/) 1.2.0: Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.
