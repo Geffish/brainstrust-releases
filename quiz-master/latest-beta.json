@@ -1,15 +1,15 @@
 {
-  "version": "1.1.1",
-  "notes": "### Fixed\n\n- Update checks fall back to the GitHub copy of the update feed when the website can't be reached.\n- Security: a newer JSON library (serde_json 1.0.157) fixes three reported flaws in reading JSON.",
-  "pub_date": "2026-12-13T12:19:37+00:00",
+  "version": "1.2.0",
+  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.\n- Settings: the game mode, categories and offline questions groups are now collapsible sections, closed to start with and open one at a time.",
+  "pub_date": "2026-12-29T10:01:48+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.1.1/QuizMaster_1.1.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMDAycGtmTUZvR0R2QkR0U2NiejlqU1ZuQlV4NkU3cFNGTmZramNIaERlN2FISW5mZVpVRFYxUUVMT1p0R1VnM08wNDBvQlA0VlN6dWVSVEVUbDQxdlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYzOTM0CWZpbGU6UXVpeiBNYXN0ZXJfMS4xLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4xCnVHVElXSFpiZ0VWeURiaWkzL3BJVmdyM2FXWkV0RGZaOUxocjZVNEY4NUVZbWsvZXl5MWN6L0FlOTU0YWFzcEJnazhTYmJGOHdleVVNeE9RV2xNSkRBPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.2.0/QuizMaster_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMDhSMlN0ZUZjMU52TnNHWHJqSFRpTXFRWjhCcGxGZ3M1NHlPbjZTZ3NFd1BUc3E1R3R1dG5xUXZUSVUyQjlmb1RTaEt1OVhTa3YxbURDblNMbnNHNUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM3Njg4CWZpbGU6UXVpeiBNYXN0ZXJfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wClpwU0txbzArSENRdHNjY1Uxa3N3UHR0bmJwdFlkdkRRUUk2WHI3bndsdEowOFBQM2NmemdoKzZGcyt5b25QR2cvcmJOWG1Od241ejRGcW1vRys3M0RRPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.1.1/QuizMaster_1.1.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMDAycGtmTUZvR0R2QkR0U2NiejlqU1ZuQlV4NkU3cFNGTmZramNIaERlN2FISW5mZVpVRFYxUUVMT1p0R1VnM08wNDBvQlA0VlN6dWVSVEVUbDQxdlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYzOTM0CWZpbGU6UXVpeiBNYXN0ZXJfMS4xLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4xCnVHVElXSFpiZ0VWeURiaWkzL3BJVmdyM2FXWkV0RGZaOUxocjZVNEY4NUVZbWsvZXl5MWN6L0FlOTU0YWFzcEJnazhTYmJGOHdleVVNeE9RV2xNSkRBPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.2.0/QuizMaster_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMDhSMlN0ZUZjMU52TnNHWHJqSFRpTXFRWjhCcGxGZ3M1NHlPbjZTZ3NFd1BUc3E1R3R1dG5xUXZUSVUyQjlmb1RTaEt1OVhTa3YxbURDblNMbnNHNUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM3Njg4CWZpbGU6UXVpeiBNYXN0ZXJfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wClpwU0txbzArSENRdHNjY1Uxa3N3UHR0bmJwdFlkdkRRUUk2WHI3bndsdEowOFBQM2NmemdoKzZGcyt5b25QR2cvcmJOWG1Od241ejRGcW1vRys3M0RRPT0K"
     }
   }
 }
