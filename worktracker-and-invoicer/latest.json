@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.\n- The sidebar scrolls on short windows.",
-  "pub_date": "2026-12-29T11:30:02+00:00",
+  "version": "1.3.0",
+  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
+  "pub_date": "2026-12-30T05:45:12+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.2.0/WorkTrackerAndInvoicer_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkeldHaEp2MXNHMlZ1Ui9xQ3NuZm03eUJIb1F6UFIwMTZNdHZGT213d3VXSGFrZHkvS2ZqUFV0czJvZ3F3S2pvam40TjdEdVZKMDc3VlY5dHA2Unc3eFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyODY2CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAp6dHgwV1hEaWlJVHF6a3NkeUptdXl1d2JGTjFWdzZCZGdBRi9zSVZLZFdmZkY3SGZuUXZmdFJUOS8wTFhzcjNzdTF1aTlyTDFjdGhYRGJBekRRR2dEdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.3.0/WorkTrackerAndInvoicer_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelkzN09lRlFHUTZmK0ZKMHp5SlllOUhKY2dlMUFkd0hmYjkwK2hBREovdlVRSUxZN0FOTDZMZzRNUVdLR0k3eHpaN1FiVSszU3NmZlYxYjVCTzZxcFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA4MDk5CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMApMYjNPcSszU1lVUm5yV1lzSFpSS0IxRmswclpkZUpvN2MvclZRTkZ0SC9nSSt0ekFDV0tpMnFhQS9SSk0vUnVMdEZoZk1uRTlkZUxFR2R0NldkbE1Ddz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.2.0/WorkTrackerAndInvoicer_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkeldHaEp2MXNHMlZ1Ui9xQ3NuZm03eUJIb1F6UFIwMTZNdHZGT213d3VXSGFrZHkvS2ZqUFV0czJvZ3F3S2pvam40TjdEdVZKMDc3VlY5dHA2Unc3eFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQyODY2CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMAp6dHgwV1hEaWlJVHF6a3NkeUptdXl1d2JGTjFWdzZCZGdBRi9zSVZLZFdmZkY3SGZuUXZmdFJUOS8wTFhzcjNzdTF1aTlyTDFjdGhYRGJBekRRR2dEdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.3.0/WorkTrackerAndInvoicer_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelkzN09lRlFHUTZmK0ZKMHp5SlllOUhKY2dlMUFkd0hmYjkwK2hBREovdlVRSUxZN0FOTDZMZzRNUVdLR0k3eHpaN1FiVSszU3NmZlYxYjVCTzZxcFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA4MDk5CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMApMYjNPcSszU1lVUm5yV1lzSFpSS0IxRmswclpkZUpvN2MvclZRTkZ0SC9nSSt0ekFDV0tpMnFhQS9SSk0vUnVMdEZoZk1uRTlkZUxFR2R0NldkbE1Ddz09Cg=="
     }
   }
 }
