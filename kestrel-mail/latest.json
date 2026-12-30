@@ -1,15 +1,15 @@
 {
-  "version": "0.5.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Sidebar: each account's folder list now starts closed, and opening one account closes the others.",
-  "pub_date": "2026-12-29T18:21:50+00:00",
+  "version": "0.6.0",
+  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings for language and region** in Settings \u2192 General. If you already chose yours, they're kept.",
+  "pub_date": "2026-12-30T07:35:15+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.5.0/KestrelMail_0.5.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeFU2NVRybGFKQ0doVzdyVWNROERSbU9ma3hTcDRTQm5TSEczSzRZYk5rYVdDUWozMFB4VE9lVW8vNGV4ZXFyYkVIRG1hOHNGNVZxbldpcGx0ZnhPNVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3Nzk2CWZpbGU6S2VzdHJlbCBNYWlsXzAuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMApVRVM4WDZ2VkZBUk92QlZhWnRyZ3k3aXpkZkgySVJnZVNhR1hSckl0UEVVNXVMTVNOSC96QUJrNWMrVit4VzFzNUpSTWp4MW9NbCtjZ0F3QUdUN1VEUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.0/KestrelMail_0.6.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeGQzVVdoQXBhTS8zdW15dkJQWWNCSkNyZHQ5RXRVd2kxejBTNjhnenB0RXU5ZHBZVnMvTHY1aS9IN09sRXFOM0ROdTJFY2lKanlRUnJMNk4rSDFIYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEzNzgyCWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMApOZDdoYzIrQTI2Tlp6VUdOQ1pydDVSK1JMNTZpc2ljMmtWWkswQ1BwVi8rRkZHUjdYS0I0cWRmbTJLQk1yUExvNkdreWxNY2RHSTU3TWNLVnNVbEpDZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.5.0/KestrelMail_0.5.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeFU2NVRybGFKQ0doVzdyVWNROERSbU9ma3hTcDRTQm5TSEczSzRZYk5rYVdDUWozMFB4VE9lVW8vNGV4ZXFyYkVIRG1hOHNGNVZxbldpcGx0ZnhPNVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3Nzk2CWZpbGU6S2VzdHJlbCBNYWlsXzAuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMApVRVM4WDZ2VkZBUk92QlZhWnRyZ3k3aXpkZkgySVJnZVNhR1hSckl0UEVVNXVMTVNOSC96QUJrNWMrVit4VzFzNUpSTWp4MW9NbCtjZ0F3QUdUN1VEUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.0/KestrelMail_0.6.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeGQzVVdoQXBhTS8zdW15dkJQWWNCSkNyZHQ5RXRVd2kxejBTNjhnenB0RXU5ZHBZVnMvTHY1aS9IN09sRXFOM0ROdTJFY2lKanlRUnJMNk4rSDFIYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEzNzgyCWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMApOZDdoYzIrQTI2Tlp6VUdOQ1pydDVSK1JMNTZpc2ljMmtWWkswQ1BwVi8rRkZHUjdYS0I0cWRmbTJLQk1yUExvNkdreWxNY2RHSTU3TWNLVnNVbEpDZz09Cg=="
     }
   }
 }
