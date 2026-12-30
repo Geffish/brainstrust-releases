@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "notes": "### Added\n\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.",
-  "pub_date": "2026-12-29T06:35:18+00:00",
+  "version": "0.4.0",
+  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
+  "pub_date": "2026-12-30T06:18:43+00:00",
   "platforms": {}
 }
