@@ -1,15 +1,15 @@
 {
-  "version": "0.6.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings for language and region** in Settings \u2192 General. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T07:35:15+00:00",
+  "version": "0.6.1",
+  "notes": "### Fixed\n\n- On phones and in narrow windows, tick boxes beside long text, such as **Use system settings for language and region**, were squeezed to a thin strip. They now keep their full size.",
+  "pub_date": "2026-12-30T15:20:32+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.0/KestrelMail_0.6.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeGQzVVdoQXBhTS8zdW15dkJQWWNCSkNyZHQ5RXRVd2kxejBTNjhnenB0RXU5ZHBZVnMvTHY1aS9IN09sRXFOM0ROdTJFY2lKanlRUnJMNk4rSDFIYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEzNzgyCWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMApOZDdoYzIrQTI2Tlp6VUdOQ1pydDVSK1JMNTZpc2ljMmtWWkswQ1BwVi8rRkZHUjdYS0I0cWRmbTJLQk1yUExvNkdreWxNY2RHSTU3TWNLVnNVbEpDZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.1/KestrelMail_0.6.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeGVJMXR2clJ1ZXQxNzZQQnVraTFYVHpLUVVmUHdNeGp0ckV6cEVRSFYrMVM5YnBlb3dzcklpeEJaSzJBVU9JWGNVMW42Sy81SUxxanI5R3hoM0NLeHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjEyCWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMQoramRzeHA4aHJNRkhmM2hlazNvc1hKWVBtcFQyUDNYb2JzWUJ3VkhhV3d2T2swMWpFY00xS01jbzk4aXRHUHQ2c3JCbDJCcm9qa1EvNUR3YXVraEVDUT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.0/KestrelMail_0.6.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeGQzVVdoQXBhTS8zdW15dkJQWWNCSkNyZHQ5RXRVd2kxejBTNjhnenB0RXU5ZHBZVnMvTHY1aS9IN09sRXFOM0ROdTJFY2lKanlRUnJMNk4rSDFIYXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEzNzgyCWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMApOZDdoYzIrQTI2Tlp6VUdOQ1pydDVSK1JMNTZpc2ljMmtWWkswQ1BwVi8rRkZHUjdYS0I0cWRmbTJLQk1yUExvNkdreWxNY2RHSTU3TWNLVnNVbEpDZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.1/KestrelMail_0.6.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeGVJMXR2clJ1ZXQxNzZQQnVraTFYVHpLUVVmUHdNeGp0ckV6cEVRSFYrMVM5YnBlb3dzcklpeEJaSzJBVU9JWGNVMW42Sy81SUxxanI5R3hoM0NLeHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjEyCWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMQoramRzeHA4aHJNRkhmM2hlazNvc1hKWVBtcFQyUDNYb2JzWUJ3VkhhV3d2T2swMWpFY00xS01jbzk4aXRHUHQ2c3JCbDJCcm9qa1EvNUR3YXVraEVDUT09Cg=="
     }
   }
 }
