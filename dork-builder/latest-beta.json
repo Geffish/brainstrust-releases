@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.",
-  "pub_date": "2026-12-29T10:53:55+00:00",
+  "version": "1.3.0",
+  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
+  "pub_date": "2026-12-30T05:14:46+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.2.0/DorkBuilder_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueGd3cGJFMng3Ti82ZnZ6Y0lQOEtxY0FVcWEvZTVzQXFsL21JenVSU0ZJdUdCaDlzUjNxYnNtN2hhMXI1b002ZzZ0Rk9vSmJvL2w5WSs5blpoRjd2MUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQwODAyCWZpbGU6RG9yayBCdWlsZGVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApHVUdYSUtRdHczVFJHVWxGa0JnRDdGZ0NqMFo4UXFBdjg3OFY5Q3h4eVIvaTV1alRZZW10Q0dBSmR2SW1teEJSUGVod2dzN1l3RjdQY2NuUGRFK3BBUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.3.0/DorkBuilder_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueG9OMGV0UmZxNUg4RkJHajBubUNtMkJNR2t5QStFandNMjIwTjBsZHFJbWdrRHlSbkZ0Sy9nd0c2c1EwNzJ1dmJhcExNaGtGcE56NU02WmxaWGc3dWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA3MDEyCWZpbGU6RG9yayBCdWlsZGVyXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMApqcGJVNHdIdzVMSE1qMHBiaWtxdklhaXV6NEdDMU11T2ZNUk53S29VS2Z0VTRoRnNGckVUZS9nOXpsczNTZXpNWEJFcEJ6UkxUUTFuTEhZQW1yN3FBdz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.2.0/DorkBuilder_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueGd3cGJFMng3Ti82ZnZ6Y0lQOEtxY0FVcWEvZTVzQXFsL21JenVSU0ZJdUdCaDlzUjNxYnNtN2hhMXI1b002ZzZ0Rk9vSmJvL2w5WSs5blpoRjd2MUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQwODAyCWZpbGU6RG9yayBCdWlsZGVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApHVUdYSUtRdHczVFJHVWxGa0JnRDdGZ0NqMFo4UXFBdjg3OFY5Q3h4eVIvaTV1alRZZW10Q0dBSmR2SW1teEJSUGVod2dzN1l3RjdQY2NuUGRFK3BBUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.3.0/DorkBuilder_1.3.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueG9OMGV0UmZxNUg4RkJHajBubUNtMkJNR2t5QStFandNMjIwTjBsZHFJbWdrRHlSbkZ0Sy9nd0c2c1EwNzJ1dmJhcExNaGtGcE56NU02WmxaWGc3dWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA3MDEyCWZpbGU6RG9yayBCdWlsZGVyXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMApqcGJVNHdIdzVMSE1qMHBiaWtxdklhaXV6NEdDMU11T2ZNUk53S29VS2Z0VTRoRnNGckVUZS9nOXpsczNTZXpNWEJFcEJ6UkxUUTFuTEhZQW1yN3FBdz09Cg=="
     }
   }
 }
