@@ -1,15 +1,15 @@
 {
-  "version": "1.1.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Settings \u2192 General: theme, region, updates and your data are now collapsible sections. They start closed, and opening one closes the others.\n- The log keeps its scroll bar.",
-  "pub_date": "2026-12-29T07:21:48+00:00",
+  "version": "1.2.0",
+  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
+  "pub_date": "2026-12-30T04:25:13+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.1.0/UniversalUpdater_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNHpYQnhyOWhhUU1id0QrTzRleGNsTStESHFlSXlxRlB5UFdwZEMzdUJqem1iSmZxVE13cnJEOUZkRlVUV293TWxaSkFvOThaNjFHQ3E2ODZvQW8wa3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI4NzEwCWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4wClVIVEs2UTZPdloralgrb1dDTnFycENvWkJNT0tYSFhLcEJBbkRQN2JISkd4OFYwdlZTZllMS3F5dkxqWWJlT3dHWm81QWtobE1GblgySzFya0RpQUJRPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.0/UniversalUpdater_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNHplMm1vellvYTdrdkJucklBUG5VbHVTaUw4ZGpNRjdWK1k0MlpwblBFT1pXUkdmSS9LSEU0OHRXalBPblNDRERKb3ptSEJBVEJlZ3BrZU5ERXVoTmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MDU5CWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wCkhCb1VGdk5XL0l4RS8rZmtoSXZuSWl6TnFLT0pSNjhWSDduTG5vRGdJNWZVcUswS2ZmcEovVzJZb0N5NDJXSC9ieEFDZTBrSVVoNGpxK0lHYVpCOEF3PT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.1.0/UniversalUpdater_1.1.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNHpYQnhyOWhhUU1id0QrTzRleGNsTStESHFlSXlxRlB5UFdwZEMzdUJqem1iSmZxVE13cnJEOUZkRlVUV293TWxaSkFvOThaNjFHQ3E2ODZvQW8wa3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI4NzEwCWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4xLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMS4wClVIVEs2UTZPdloralgrb1dDTnFycENvWkJNT0tYSFhLcEJBbkRQN2JISkd4OFYwdlZTZllMS3F5dkxqWWJlT3dHWm81QWtobE1GblgySzFya0RpQUJRPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.0/UniversalUpdater_1.2.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNHplMm1vellvYTdrdkJucklBUG5VbHVTaUw4ZGpNRjdWK1k0MlpwblBFT1pXUkdmSS9LSEU0OHRXalBPblNDRERKb3ptSEJBVEJlZ3BrZU5ERXVoTmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MDU5CWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wCkhCb1VGdk5XL0l4RS8rZmtoSXZuSWl6TnFLT0pSNjhWSDduTG5vRGdJNWZVcUswS2ZmcEovVzJZb0N5NDJXSC9ieEFDZTBrSVVoNGpxK0lHYVpCOEF3PT0K"
     }
   }
 }
