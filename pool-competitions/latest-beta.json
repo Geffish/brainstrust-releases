@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "### Added\n\n- One app for the whole competition night. It replaces Knock-out Calculator, Comp Manager, Team Round Robin and Tournament Timing, and opens their saved files (Menu \u2192 Import).\n- Knock-out: unseeded, top-and-bottom and three-group seeding, paid marks, byes, a bracket you tap (or hold Enter) to record results, a third-place play-off, buy-backs, a PDF of the draw, past draws and player statistics with a CSV export.\n- Singles: round robins with standings and a knock-out ladder for the top players.\n- Teams: two-team round robins with reserves, race-to or total-points scoring, a decider, a printable score sheet (filled or blank), a match summary, a season ladder and a time estimate that learns from your own frame times.\n- Timing: tournament time estimates for knock-out, double-elimination and round-robin formats.\n- Light and dark themes, a Help Guide with a topic for each section, automatic updates, and backups of your data.\n- Uses your device's regional settings (dates, times, units and currency), and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region.\n- Every screen scrolls by mouse wheel, touchpad, swipe or keyboard, or by clicking and dragging with the mouse.",
+  "pub_date": "2026-12-30T06:57:41+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-competitions-v1.0.0/PoolCompetitions_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbFNCNVFjeTZxTUJFaTdYeXhnNmxUNkxpbWtTT3BxZzBSYjlhVjdZMTFBOUVmeHF6bi9KeVNoeDdDZjJPWUlBOUVWQ0tRWHg4c0ZkeTAzOW1kcUdJRGh2ZkRPRnZlTEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEwMjc4CWZpbGU6UG9vbCBDb21wZXRpdGlvbnNfMS4wLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4wCjVRR293enNjUk1naElkMm1QaEE2d09FSnlqTTRZazVMMVBGWVdGTitzSmtXejUvK0IwNDhnam9HQ2wrWUR2azVCZVlDMlZ2c3VnM0M3K3JXaXM5aENnPT0K"
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-competitions-v1.0.0/PoolCompetitions_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbFNCNVFjeTZxTUJFaTdYeXhnNmxUNkxpbWtTT3BxZzBSYjlhVjdZMTFBOUVmeHF6bi9KeVNoeDdDZjJPWUlBOUVWQ0tRWHg4c0ZkeTAzOW1kcUdJRGh2ZkRPRnZlTEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEwMjc4CWZpbGU6UG9vbCBDb21wZXRpdGlvbnNfMS4wLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4wCjVRR293enNjUk1naElkMm1QaEE2d09FSnlqTTRZazVMMVBGWVdGTitzSmtXejUvK0IwNDhnam9HQ2wrWUR2azVCZVlDMlZ2c3VnM0M3K3JXaXM5aENnPT0K"
+    }
+  }
+}
