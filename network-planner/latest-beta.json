@@ -1,15 +1,15 @@
 {
-  "version": "1.6.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T04:24:15+00:00",
+  "version": "1.6.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T06:49:35+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.6.0/NetworkPlanner_1.6.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmZHUkQvUVViajN3MkczYXZnSVErSjRqOUxadHIrTkQ0dGpmd2hjZkpKMXhYUDBQK05Kb3dMR0s3OHRBakJ4MnZ3TWNkTjF2MTJDdFNwMGdaU2lIOFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAzNjUyCWZpbGU6TmV0d29yayBQbGFubmVyXzEuNi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjYuMApOYUlyK1Y0Y2IrM0lPeE1pWUhUQ1dreWRDakd0bm5tY1JwOHFNRkJROEdZMUJqRWdiNUNiK0YwWHprWVVNeTRhaGJGeXhnTHJ3YjVHYWh3QVg1S2hEZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.6.1/NetworkPlanner_1.6.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTlc1enpIVklORVdiVnZXc0tpUDE5ZktpSjhrUGFFVWxyUFFxM3NyK3FZcjVGSFA0dU1RUU51a1JJeGNXY21mNWdpYmNTTlhGSVZGNjNpTFpRZ2hiaFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4MzA4CWZpbGU6TmV0d29yayBQbGFubmVyXzEuNi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjYuMQpVKzUvWWpSQmV3Qk9aK3J6ZGRoaEgxalJuaDVzemJiQ256LzVVeDNtZHcyUEpRUEhJclJDOCtBb1dJVm9yUWJYdG9RaHlWM0xNMEh4SkgxUEdOVzNDZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.6.0/NetworkPlanner_1.6.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTmZHUkQvUVViajN3MkczYXZnSVErSjRqOUxadHIrTkQ0dGpmd2hjZkpKMXhYUDBQK05Kb3dMR0s3OHRBakJ4MnZ3TWNkTjF2MTJDdFNwMGdaU2lIOFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAzNjUyCWZpbGU6TmV0d29yayBQbGFubmVyXzEuNi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjYuMApOYUlyK1Y0Y2IrM0lPeE1pWUhUQ1dreWRDakd0bm5tY1JwOHFNRkJROEdZMUJqRWdiNUNiK0YwWHprWVVNeTRhaGJGeXhnTHJ3YjVHYWh3QVg1S2hEZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-planner-v1.6.1/NetworkPlanner_1.6.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTOHBkbkRtdmZnTlc1enpIVklORVdiVnZXc0tpUDE5ZktpSjhrUGFFVWxyUFFxM3NyK3FZcjVGSFA0dU1RUU51a1JJeGNXY21mNWdpYmNTTlhGSVZGNjNpTFpRZ2hiaFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4MzA4CWZpbGU6TmV0d29yayBQbGFubmVyXzEuNi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjYuMQpVKzUvWWpSQmV3Qk9aK3J6ZGRoaEgxalJuaDVzemJiQ256LzVVeDNtZHcyUEpRUEhJclJDOCtBb1dJVm9yUWJYdG9RaHlWM0xNMEh4SkgxUEdOVzNDZz09Cg=="
     }
   }
 }
