@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T04:25:13+00:00",
+  "version": "1.2.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T06:50:29+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.0/UniversalUpdater_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNHplMm1vellvYTdrdkJucklBUG5VbHVTaUw4ZGpNRjdWK1k0MlpwblBFT1pXUkdmSS9LSEU0OHRXalBPblNDRERKb3ptSEJBVEJlZ3BrZU5ERXVoTmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MDU5CWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wCkhCb1VGdk5XL0l4RS8rZmtoSXZuSWl6TnFLT0pSNjhWSDduTG5vRGdJNWZVcUswS2ZmcEovVzJZb0N5NDJXSC9ieEFDZTBrSVVoNGpxK0lHYVpCOEF3PT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.1/UniversalUpdater_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNDd0RW02c3pZajNma253Zjk5b1VsWCsweHV6dXlmNXUzOWFoOXNjZTQ3WUhaalZzNFF5bUdMZnhocSszR1VsWG1Rc0RhYkFRQ1B5T04zdXJzZGcyTUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4ODEwCWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4xCmtqVVhFWWpMWUxLTVFkZGV5K2VydUlMcDFxRUpoY1pDbXNRSk1iSmIycEwza3E3bW8xZXgrRDVNanNucVA0MEdHK3ZvWGFiTnpndG9QbTRqZlZNMENRPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.0/UniversalUpdater_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNHplMm1vellvYTdrdkJucklBUG5VbHVTaUw4ZGpNRjdWK1k0MlpwblBFT1pXUkdmSS9LSEU0OHRXalBPblNDRERKb3ptSEJBVEJlZ3BrZU5ERXVoTmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MDU5CWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4wCkhCb1VGdk5XL0l4RS8rZmtoSXZuSWl6TnFLT0pSNjhWSDduTG5vRGdJNWZVcUswS2ZmcEovVzJZb0N5NDJXSC9ieEFDZTBrSVVoNGpxK0lHYVpCOEF3PT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.1/UniversalUpdater_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNDd0RW02c3pZajNma253Zjk5b1VsWCsweHV6dXlmNXUzOWFoOXNjZTQ3WUhaalZzNFF5bUdMZnhocSszR1VsWG1Rc0RhYkFRQ1B5T04zdXJzZGcyTUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4ODEwCWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4xCmtqVVhFWWpMWUxLTVFkZGV5K2VydUlMcDFxRUpoY1pDbXNRSk1iSmIycEwza3E3bW8xZXgrRDVNanNucVA0MEdHK3ZvWGFiTnpndG9QbTRqZlZNMENRPT0K"
     }
   }
 }
