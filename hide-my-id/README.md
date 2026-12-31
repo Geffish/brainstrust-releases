@@ -2,13 +2,13 @@
 
 Hides your phone's identity from the apps on it: switch the IDs, SIM details and location that apps see, with fixed, random or per-app profiles, by hand or automatically by place, Wi-Fi network or schedule; hide apps from each other and block ads.
 
-**Version 0.4.0**, released 30/12/2026.
+**Version 0.4.1**, released 31/12/2026.
 
 Website, help guide and web app: <https://brainstrust-hide-my-id.web.app>
 
 | Download | File | Size | Notes |
 |---|---|---|---|
-| Android | [HideMyID_0.4.0.apk](https://github.com/Geffish/brainstrust-releases/releases/download/hide-my-id-v0.4.0/HideMyID_0.4.0.apk) | 20.4 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
+| Android | [HideMyID_0.4.1.apk](https://github.com/Geffish/brainstrust-releases/releases/download/hide-my-id-v0.4.1/HideMyID_0.4.1.apk) | 20.4 MB | For Android 7.0 and later. Allow installs from your browser or file manager when asked. |
 
 All versions: [releases tagged hide-my-id-v…](https://github.com/Geffish/brainstrust-releases/releases?q=hide-my-id-v&expanded=true)
 
@@ -16,7 +16,7 @@ All versions: [releases tagged hide-my-id-v…](https://github.com/Geffish/brain
 
 #### Changed
 
-- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings → General → Language and region. If you already chose yours, they're kept.
+- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.
 
 ---
 © BrainsTrust Software Development. All rights reserved. Support: geffish67@gmail.com
