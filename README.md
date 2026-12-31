@@ -11,6 +11,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 ## Apps
 
 - [8-Ball League Manager](8-ball-league-manager/) 0.3.0: 
+- [Baseball Cap Mockup Generator](baseball-cap-mockup-generator/) 1.0.0: Put your team name, tagline and monogram on 30 baseball cap designs, see them on a 3D cap you can spin, and copy a production sheet for your decorator.
 - [BitTorrent Search Engine](bittorrent-search-engine/) 2.2.0: 
 - [BrainsTrust Media Player](brainstrust-media-player/) 1.1.0: Cross-platform multimedia player, image viewer and file converter built with Tauri.
 - [Cue Sports Space Planner](cue-sports-space-planner/) 1.2.0: 
