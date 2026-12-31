@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T04:26:16+00:00",
+  "version": "1.3.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T06:51:19+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.3.0/DebloaterForWindows_1.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaWsyZko2cUU0aXRRTVhKQkVFcDFLMnNodkc2ampMR0RpTGxaTWpzQUQwbWhENnBkUCtQcTZmZGc5d3RTTytZNFQ2YzJ5cFRVNWg5S3VFelIrNkV4N1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0NDY3CWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMAo4ODRZcEZKVmsyeWVidEQ2VUNsODQ1b0dYdUtTbEhQTWQxNTcrc0ZyMjRNR3VsRDJESG0yTS9nQStXVGtxY3drbUpGajhqVGdVblpZZElCTk85cWVBQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.3.1/DebloaterForWindows_1.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaXJVb0wrbzNETHUrRUVsZkxMS3U2bUJuOUMrdS9LSGFxRmZwM3hwM3lQUDJYdlpheDlva0ptVzBHaHltMkNZZWJsR2gyWGRCMmpVSjYydU9WQnVwZUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5Mzg0CWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMQpGSjBUK0NqbjZYRFRFY3FxUnlUMFB0eEdsL1RxNE83Qk5WVktudkFSczRpSnA3WXFmOUhTSzNxa2haM1RjbS8wRHJPbnZ4Rk0yMDRsUXR5T1BITkFDZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.3.0/DebloaterForWindows_1.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaWsyZko2cUU0aXRRTVhKQkVFcDFLMnNodkc2ampMR0RpTGxaTWpzQUQwbWhENnBkUCtQcTZmZGc5d3RTTytZNFQ2YzJ5cFRVNWg5S3VFelIrNkV4N1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0NDY3CWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMAo4ODRZcEZKVmsyeWVidEQ2VUNsODQ1b0dYdUtTbEhQTWQxNTcrc0ZyMjRNR3VsRDJESG0yTS9nQStXVGtxY3drbUpGajhqVGdVblpZZElCTk85cWVBQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.3.1/DebloaterForWindows_1.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaXJVb0wrbzNETHUrRUVsZkxMS3U2bUJuOUMrdS9LSGFxRmZwM3hwM3lQUDJYdlpheDlva0ptVzBHaHltMkNZZWJsR2gyWGRCMmpVSjYydU9WQnVwZUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5Mzg0CWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMQpGSjBUK0NqbjZYRFRFY3FxUnlUMFB0eEdsL1RxNE83Qk5WVktudkFSczRpSnA3WXFmOUhTSzNxa2haM1RjbS8wRHJPbnZ4Rk0yMDRsUXR5T1BITkFDZz09Cg=="
     }
   }
 }
