@@ -39,7 +39,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Pool Queue Manager](pool-queue-manager/) 1.2.0: 
 - [Quiz Master](quiz-master/) 1.3.1: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
 - [Random Value Generator](random-value-generator/) 0.3.0: 
-- [Raster to Vector](raster-to-vector/) 1.3.0: Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.
+- [Raster to Vector](raster-to-vector/) 1.3.1: Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.
 - [Remind Me](remind-me/) 0.5.0: 
 - [SecureWipe Pro](securewipe-pro/) 1.3.1: Overwrites a drive's free space so deleted files can't be recovered, without touching the files still on it.
 - [Shift Scheduler](shift-scheduler/) 0.4.0: Desktop employee shift scheduler with multi-venue rosters and configurable pay rates

@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T05:44:08+00:00",
+  "version": "1.3.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T08:45:12+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/raster-to-vector-v1.3.0/RasterToVector_1.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL0VsVTVjbzNnN3hRSWt1eXhUVGRZZTFOMTJhTU1QTjlmMnZ6cG9zQlJrZHNPNlN6cUJxc1pTeGVNNiswN25IODBrakhiQW1sL2xBa1pnNlVqaXIwQlgxL213c1RQQVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA3NTQyCWZpbGU6UmFzdGVyIHRvIFZlY3Rvcl8xLjMuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4zLjAKbnNuTjVkQ1NNbGdod08veXFOTlk4bnRGMktyN2JoRFVKb1d3aVdVZVRXNitGZ2lKVGR6QXpOU3VBSjFNRTJDY21meTJmMDIxWnVsS2RVWEd6eTNpRHc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/raster-to-vector-v1.3.1/RasterToVector_1.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL0VsVTVjbzNnNytXcVo1eDdSQzlNOS83QzBGZW1TSVJvVUlzZDVCSzQvdWNBRUtOYmR1a0lUV0RkT2ZZNTA2QVcyazZRU1hCaERIZWM0eUlyWEpacXlWbGRubnlaUkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA1MDkyCWZpbGU6UmFzdGVyIHRvIFZlY3Rvcl8xLjMuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4zLjEKMEZsUkd5Q1ZsWVdKbEx2OUduQjVUMURRK3piV04vRm8vYTJndUZ5WWFscndkWUx2TDBrQzB6ZTcvQlhHQ2VrYXBCSUNJZGU1WTRDMnVHcjNFVlp4QlE9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/raster-to-vector-v1.3.0/RasterToVector_1.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL0VsVTVjbzNnN3hRSWt1eXhUVGRZZTFOMTJhTU1QTjlmMnZ6cG9zQlJrZHNPNlN6cUJxc1pTeGVNNiswN25IODBrakhiQW1sL2xBa1pnNlVqaXIwQlgxL213c1RQQVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA3NTQyCWZpbGU6UmFzdGVyIHRvIFZlY3Rvcl8xLjMuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4zLjAKbnNuTjVkQ1NNbGdod08veXFOTlk4bnRGMktyN2JoRFVKb1d3aVdVZVRXNitGZ2lKVGR6QXpOU3VBSjFNRTJDY21meTJmMDIxWnVsS2RVWEd6eTNpRHc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/raster-to-vector-v1.3.1/RasterToVector_1.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUL0VsVTVjbzNnNytXcVo1eDdSQzlNOS83QzBGZW1TSVJvVUlzZDVCSzQvdWNBRUtOYmR1a0lUV0RkT2ZZNTA2QVcyazZRU1hCaERIZWM0eUlyWEpacXlWbGRubnlaUkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA1MDkyCWZpbGU6UmFzdGVyIHRvIFZlY3Rvcl8xLjMuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4zLjEKMEZsUkd5Q1ZsWVdKbEx2OUduQjVUMURRK3piV04vRm8vYTJndUZ5WWFscndkWUx2TDBrQzB6ZTcvQlhHQ2VrYXBCSUNJZGU1WTRDMnVHcjNFVlp4QlE9PQo="
     }
   }
 }
