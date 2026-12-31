@@ -1,15 +1,15 @@
 {
-  "version": "1.5.1",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T07:56:20+00:00",
+  "version": "1.5.2",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T09:32:33+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/password-manager-v1.5.1/PasswordManager_1.5.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSFlVdURIQWozL0J6VytwMGVqeTB3TU5XSnJUdWEvS0prUmsxc01hdGpqLzJFY2c1RU1OZm9SSWMyVEtmeFhoY3MxNldPby81UHQyMnRpZUhPTllzYkxNWTd0bWFNWkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEzMjkwCWZpbGU6UGFzc3dvcmQgTWFuYWdlcl8xLjUuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS41LjEKdXdCSzg5MkVUeGJjWkNJSmlpQ2kxN0w1L3I3Z21vZ3MzS1B3Mi9iQ1FEajJLRVRGYTl2WWx4MmhubXdybmo3MU1LTlNsZVJ0endQT014S0ZYaW14QkE9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/password-manager-v1.5.2/PasswordManager_1.5.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSFlVdURIQWozL0lLbHQ2SERSb2dtd0lHNUo3VlZVSjBZdUpsRG5sendobzEvTU8xYXRlVTN2UkxLdnk1Nk03ZUZMSU9IaEFtaXdvMTFFdEEwWjRDS1BXckhlTXVHelFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NjU3CWZpbGU6UGFzc3dvcmQgTWFuYWdlcl8xLjUuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS41LjIKMEM3U0grZXRnSDBRSVZWY0tqWlVubUFyQlVrQVBWNmp2a0NnaUF3WUlYMGd0NU8xNytQWTZQT0lGeGZzRG1FUWJENUR4QTdmTEpYejdaVnAwUTlrQ2c9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/password-manager-v1.5.1/PasswordManager_1.5.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSFlVdURIQWozL0J6VytwMGVqeTB3TU5XSnJUdWEvS0prUmsxc01hdGpqLzJFY2c1RU1OZm9SSWMyVEtmeFhoY3MxNldPby81UHQyMnRpZUhPTllzYkxNWTd0bWFNWkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEzMjkwCWZpbGU6UGFzc3dvcmQgTWFuYWdlcl8xLjUuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS41LjEKdXdCSzg5MkVUeGJjWkNJSmlpQ2kxN0w1L3I3Z21vZ3MzS1B3Mi9iQ1FEajJLRVRGYTl2WWx4MmhubXdybmo3MU1LTlNsZVJ0endQT014S0ZYaW14QkE9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/password-manager-v1.5.2/PasswordManager_1.5.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSFlVdURIQWozL0lLbHQ2SERSb2dtd0lHNUo3VlZVSjBZdUpsRG5sendobzEvTU8xYXRlVTN2UkxLdnk1Nk03ZUZMSU9IaEFtaXdvMTFFdEEwWjRDS1BXckhlTXVHelFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NjU3CWZpbGU6UGFzc3dvcmQgTWFuYWdlcl8xLjUuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS41LjIKMEM3U0grZXRnSDBRSVZWY0tqWlVubUFyQlVrQVBWNmp2a0NnaUF3WUlYMGd0NU8xNytQWTZQT0lGeGZzRG1FUWJENUR4QTdmTEpYejdaVnAwUTlrQ2c9PQo="
     }
   }
 }
