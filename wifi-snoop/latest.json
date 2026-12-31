@@ -1,15 +1,15 @@
 {
-  "version": "0.5.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T04:25:36+00:00",
+  "version": "0.5.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T06:50:57+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.5.0/WiFiSnoop_0.5.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelVHMk9Dam4wOE1tRis1bFVabG9PbVdnTTlzWmZoVFp0VmVRaDA1Ly91QjUrS1poQ3BlQnpxRzNmUHRiQzlGdnZQTFpuNDExci8yMHdaQW85UWthTkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MjY0CWZpbGU6V2lGaSBTbm9vcF8wLjUuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC41LjAKazRFblloMk54L2o2M1ZBNlR6NFJ4bnNjSHYybzdEam16VDVjNThsRStmZ3RtQzFhNGx0dVpkTUdmRWNyWXRWai9CV2hUbWFDaEh4aGJVWktPaUo1Q0E9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.5.1/WiFiSnoop_0.5.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelRTUkJoaDQwU013NEprekd1Rm90TVhLNG54aFRDakYvMUsvekJ6YzZDdXlwT2pEOWNzVGc3RHFSSm9uaDRaNXZCckh2d2pKUStCRys5aVNhbGlQMmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MDI3CWZpbGU6V2lGaSBTbm9vcF8wLjUuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MC41LjEKOWxFYmFZUWJNeUIrQjR5c3J3NzlhT3E2b3U1TENmVys0bXpXclQ1Zi9DYnZHbGlTZlcvU1U1NGpmUmwxSlV1ck1wYTRHcFFyM0tZcndOTjhzbXB4Q1E9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.5.0/WiFiSnoop_0.5.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelVHMk9Dam4wOE1tRis1bFVabG9PbVdnTTlzWmZoVFp0VmVRaDA1Ly91QjUrS1poQ3BlQnpxRzNmUHRiQzlGdnZQTFpuNDExci8yMHdaQW85UWthTkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MjY0CWZpbGU6V2lGaSBTbm9vcF8wLjUuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MC41LjAKazRFblloMk54L2o2M1ZBNlR6NFJ4bnNjSHYybzdEam16VDVjNThsRStmZ3RtQzFhNGx0dVpkTUdmRWNyWXRWai9CV2hUbWFDaEh4aGJVWktPaUo1Q0E9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.5.1/WiFiSnoop_0.5.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelRTUkJoaDQwU013NEprekd1Rm90TVhLNG54aFRDakYvMUsvekJ6YzZDdXlwT2pEOWNzVGc3RHFSSm9uaDRaNXZCckh2d2pKUStCRys5aVNhbGlQMmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MDI3CWZpbGU6V2lGaSBTbm9vcF8wLjUuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MC41LjEKOWxFYmFZUWJNeUIrQjR5c3J3NzlhT3E2b3U1TENmVys0bXpXclQ1Zi9DYnZHbGlTZlcvU1U1NGpmUmwxSlV1ck1wYTRHcFFyM0tZcndOTjhzbXB4Q1E9PQo="
     }
   }
 }
