@@ -51,4 +51,4 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Universal Updater](universal-updater/) 1.2.1: Checks every package manager on your PC for updates in one place (winget, Microsoft Store, Chocolatey, Scoop, pip and npm, plus Windows Update), shows what would change, and updates what you choose with the output live on screen.
 - [WiFi Snoop](wifi-snoop/) 0.5.1: Scans nearby WiFi networks and inspects the network you are on: signal and channel maps, saved passwords for this PC, and connected devices.
 - [BrainsTrust Word Add-In](word-add-in/) 1.0.0: Microsoft Word add-in with a BrainsTrust ribbon tab. Clean Up tidies double spaces, empty paragraphs, and spaces around tabs and at paragraph ends, in one undoable step.
-- [WorkTracker and Invoicer](worktracker-and-invoicer/) 1.3.0: Tracks your billable time against clients and tasks, and turns it into GST invoices you can save as PDF, print or email.
+- [WorkTracker and Invoicer](worktracker-and-invoicer/) 1.3.1: Tracks your billable time against clients and tasks, and turns it into GST invoices you can save as PDF, print or email.
