@@ -1,15 +1,15 @@
 {
-  "version": "1.4.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T04:24:42+00:00",
+  "version": "1.4.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T06:49:57+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.4.0/HouseholdInventoryManager_1.4.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaHFpMG5mRnVJeEhyVm1oL3M5dTIwcEpUTzlidXhUYkxlQ1MrVTVYS01jemR4UzVNVTBSbVlSOWJiTUw3WUJma3Z0ZElTTWZDdStUWlRxUUI5VzlSbEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAzODUxCWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMApTaE9kb0FCby83TVdsTGQwK0dUNjljamQ2WXdqMnJSWnJPVitJQzlmZU1wdFF1c2MxQmd5bjhmSXJ6ZllpdTZQdzhWNEFNc3JOQlowUVU3ZStJQk1BZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.4.1/HouseholdInventoryManager_1.4.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGk2WFJYK1g0bkFMbi9OdlVlTUZ2TGU2cVJFY1FvTUh4TDFPdFBHYXNqSjZUUGVTa0tVbW1pZ0hsMmszOHVuVW13U2F2RXd0MDczSE5UVGpRZEpQZ3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4NTc1CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuNC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMQo4ZGdmaW5xdnByREt6bENJRzRSanZRZFRSQ21mWDd1ZVRZVE1GSHdmM0Rtdm9saGFiYlRtNVUyU2JPR2ZSZlRpcXMyUTM2TWFmYVZPZm9scE1PUnpCdz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.4.0/HouseholdInventoryManager_1.4.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaHFpMG5mRnVJeEhyVm1oL3M5dTIwcEpUTzlidXhUYkxlQ1MrVTVYS01jemR4UzVNVTBSbVlSOWJiTUw3WUJma3Z0ZElTTWZDdStUWlRxUUI5VzlSbEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAzODUxCWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMApTaE9kb0FCby83TVdsTGQwK0dUNjljamQ2WXdqMnJSWnJPVitJQzlmZU1wdFF1c2MxQmd5bjhmSXJ6ZllpdTZQdzhWNEFNc3JOQlowUVU3ZStJQk1BZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.4.1/HouseholdInventoryManager_1.4.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGk2WFJYK1g0bkFMbi9OdlVlTUZ2TGU2cVJFY1FvTUh4TDFPdFBHYXNqSjZUUGVTa0tVbW1pZ0hsMmszOHVuVW13U2F2RXd0MDczSE5UVGpRZEpQZ3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4NTc1CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuNC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMQo4ZGdmaW5xdnByREt6bENJRzRSanZRZFRSQ21mWDd1ZVRZVE1GSHdmM0Rtdm9saGFiYlRtNVUyU2JPR2ZSZlRpcXMyUTM2TWFmYVZPZm9scE1PUnpCdz09Cg=="
     }
   }
 }
