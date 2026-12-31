@@ -35,7 +35,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [NFC Spy](nfc-spy/) 0.3.1: Reads NFC tags and cards with your phone, showing their ID, chip type and every record stored on them, and writes text, links, email addresses, phone numbers and map locations to tags.
 - [Password Manager](password-manager/) 1.5.1: A password manager that generates strong passwords and keeps them in an encrypted file you control.
 - [Photo Series](photo-series/) 0.5.0: 
-- [Pool Competitions](pool-competitions/) 1.0.0: Runs pool competitions from the first draw to the final: knock-out draws, singles round robins with a knock-out ladder, team round robins and tournament timing.
+- [Pool Competitions](pool-competitions/) 1.0.1: Runs pool competitions from the first draw to the final: knock-out draws, singles round robins with a knock-out ladder, team round robins and tournament timing.
 - [Pool Queue Manager](pool-queue-manager/) 1.2.0: 
 - [Quiz Master](quiz-master/) 1.3.1: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
 - [Random Value Generator](random-value-generator/) 0.3.0: 

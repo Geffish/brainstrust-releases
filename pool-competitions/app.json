@@ -1,7 +1,7 @@
 {
   "name": "Pool Competitions",
-  "version": "1.0.0",
-  "date": "30/12/2026",
+  "version": "1.0.1",
+  "date": "31/12/2026",
   "description": "Runs pool competitions from the first draw to the final: knock-out draws, singles round robins with a knock-out ladder, team round robins and tournament timing.",
   "site": "https://brainstrust-pool-competitions.web.app",
   "prerelease": false
