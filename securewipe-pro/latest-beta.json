@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T04:23:44+00:00",
+  "version": "1.3.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T06:49:01+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.3.0/SecureWipePro_1.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlVaZmRONXZaalRWeGZocmNzYU93NzNMSXVpdlZSaGFDTGREZXAvV29vSUtrVEFJL1lzV0Zlb2V2NG5BQzVyTjBDRXBybVRlNC9nU2FsdXk3NkQ3d1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAzNDM3CWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4zLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4wClJNbzUyVG1DTm13RG5aZGliQkY3dm93eGVUVlhOcVphYk9QN2I1aDFkRm1NUDUrbEZzUzZpRkxhK0VlVm1TMlRyS0Y2QnJ0YzkwSjVPWDg0Ry9hc0JBPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.3.1/SecureWipePro_1.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlg3MkY1dEo5T3VEWVpPSlFQRmNpTGh5Mk1sbkpZaHpUZ1JBaHUvcjJVdmlsY2d3MFA0eXJjNTlvTjFPSzRmWWp6S1k3NEt0UE9RSndmS2dwNGRzWUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4MDYwCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4xCmxOWEVhUkZIazFsS01Bc0FBSmFMMTArdXV5OFFVNmIrc0IyclEwa0ZybHBCNTRXaEFEU2NGYWptdkNrYy9leVVoeGJxNktYa3N6bmY2NEs2ZllDRUJnPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.3.0/SecureWipePro_1.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlVaZmRONXZaalRWeGZocmNzYU93NzNMSXVpdlZSaGFDTGREZXAvV29vSUtrVEFJL1lzV0Zlb2V2NG5BQzVyTjBDRXBybVRlNC9nU2FsdXk3NkQ3d1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAzNDM3CWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4zLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4wClJNbzUyVG1DTm13RG5aZGliQkY3dm93eGVUVlhOcVphYk9QN2I1aDFkRm1NUDUrbEZzUzZpRkxhK0VlVm1TMlRyS0Y2QnJ0YzkwSjVPWDg0Ry9hc0JBPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.3.1/SecureWipePro_1.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlg3MkY1dEo5T3VEWVpPSlFQRmNpTGh5Mk1sbkpZaHpUZ1JBaHUvcjJVdmlsY2d3MFA0eXJjNTlvTjFPSzRmWWp6S1k3NEt0UE9RSndmS2dwNGRzWUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4MDYwCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4xCmxOWEVhUkZIazFsS01Bc0FBSmFMMTArdXV5OFFVNmIrc0IyclEwa0ZybHBCNTRXaEFEU2NGYWptdkNrYy9leVVoeGJxNktYa3N6bmY2NEs2ZllDRUJnPT0K"
     }
   }
 }
