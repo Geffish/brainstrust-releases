@@ -1,7 +1,7 @@
 {
   "name": "Shot Clock",
-  "version": "1.4.0",
-  "date": "30/12/2026",
+  "version": "1.4.1",
+  "date": "31/12/2026",
   "description": "A shot clock and two-player scoreboard for pool competitions.",
   "site": "https://brainstrust-shot-clock.web.app",
   "prerelease": false
