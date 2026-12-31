@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "### Added\n\n- T-shirts, polos and hoodies on a 3D garment, in men's and women's cuts, with sleeve, collar, opening, pocket and trim choices.\n- One design around the whole garment, from your own artwork or ten sample patterns in your colours.\n- Artwork on single panels: move, size, rotate, repeat, copy and mirror it.\n- Flat templates as layered Photoshop files, PNG guides or SVG cut lines, matched back to their panels by file name.\n- Print-ready panels up to 300 dpi with 1 cm bleed.\n- Mockup pictures from one or four sides, and a spinning video.\n- Undo and redo, automatic saving, project files, and backups that include your design.\n- Light and dark themes, an offline Help Guide, and update checks.",
+  "pub_date": "2026-12-31T08:18:00+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shirt-mockup-v1.0.0/ShirtMockupStudio_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1F5T3N2NFZwTXNWRHNlNS8xVW9tOE1ka291VkUrZk12RGphWmtsNnZhTGpHc2hlOUlkdmF2WXlNelZ1Qk1hdmhuR0x5VDFtc05VdkZ0c3VtcGN1eTZUZERDZnNXZXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAyNjg4CWZpbGU6U2hpcnQgTW9ja3VwIFN0dWRpb18xLjAuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjAKWVRvd2V6UEc3U05DT09vOHNHbEQ1ellSR1hscDEraC9tOEZTcTFjQ3h0UVI4K2hYdzh4VlhqTmViTmdvcXd2Mk5aS1M1aXAvNCtObzRuaUc4ZTVpQWc9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shirt-mockup-v1.0.0/ShirtMockupStudio_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1F5T3N2NFZwTXNWRHNlNS8xVW9tOE1ka291VkUrZk12RGphWmtsNnZhTGpHc2hlOUlkdmF2WXlNelZ1Qk1hdmhuR0x5VDFtc05VdkZ0c3VtcGN1eTZUZERDZnNXZXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAyNjg4CWZpbGU6U2hpcnQgTW9ja3VwIFN0dWRpb18xLjAuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjAKWVRvd2V6UEc3U05DT09vOHNHbEQ1ellSR1hscDEraC9tOEZTcTFjQ3h0UVI4K2hYdzh4VlhqTmViTmdvcXd2Mk5aS1M1aXAvNCtObzRuaUc4ZTVpQWc9PQo="
+    }
+  }
+}
