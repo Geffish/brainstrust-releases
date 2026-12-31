@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T05:56:31+00:00",
+  "version": "1.2.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T08:47:24+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.2.0/NetworkTools_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VENwOTJEcmVWK0M1WHg4eFk2TlhaMW1UakVpVFZQTDZRc21UR0M4eCtPS3dQa2txRE8zZ2ErVkJ2RW5xNTc0ZzdURktVQWtqdkkyVjRsZkUzRnVyRXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA4NzA3CWZpbGU6TmV0d29yayBUb29sc18xLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjAKUGRZUEVBK0U1UldxUzRoVFJWWFNZdXI0QUVuMktLMTBRVFFiVmdYU05qZndaQ2UzOEVMV3lob1VmV3V4MmZJVXVxWFBteklDa2VsVzlRVS9ra0V4RHc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.2.1/NetworkTools_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VEdRUmZpMVc0NWtlNTBYdUxtbUdrMWc4T0NoaFVjNzlvSjgvV3dwYXRCQ1FERndqZUIzTjVXUU5xVTIzVHpCbjZwRTV6c3V2dEJwV2R3T0k5bnlndXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA2MTk1CWZpbGU6TmV0d29yayBUb29sc18xLjIuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjEKOGpBY0VwWkdNNjNOTUhKSHdLdi9VSzdmekt4SkhwcjloNno0RnB5UjJWZFQrSERGZmg3T3pzMnhHNDFDSi9oZWd1RjE1WWd6OWdYQ3hiblNTTDZOQ2c9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.2.0/NetworkTools_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VENwOTJEcmVWK0M1WHg4eFk2TlhaMW1UakVpVFZQTDZRc21UR0M4eCtPS3dQa2txRE8zZ2ErVkJ2RW5xNTc0ZzdURktVQWtqdkkyVjRsZkUzRnVyRXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA4NzA3CWZpbGU6TmV0d29yayBUb29sc18xLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjAKUGRZUEVBK0U1UldxUzRoVFJWWFNZdXI0QUVuMktLMTBRVFFiVmdYU05qZndaQ2UzOEVMV3lob1VmV3V4MmZJVXVxWFBteklDa2VsVzlRVS9ra0V4RHc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.2.1/NetworkTools_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VEdRUmZpMVc0NWtlNTBYdUxtbUdrMWc4T0NoaFVjNzlvSjgvV3dwYXRCQ1FERndqZUIzTjVXUU5xVTIzVHpCbjZwRTV6c3V2dEJwV2R3T0k5bnlndXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA2MTk1CWZpbGU6TmV0d29yayBUb29sc18xLjIuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjEKOGpBY0VwWkdNNjNOTUhKSHdLdi9VSzdmekt4SkhwcjloNno0RnB5UjJWZFQrSERGZmg3T3pzMnhHNDFDSi9oZWd1RjE1WWd6OWdYQ3hiblNTTDZOQ2c9PQo="
     }
   }
 }
