@@ -1,15 +1,15 @@
 {
-  "version": "1.4.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T05:12:41+00:00",
+  "version": "1.4.1",
+  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
+  "pub_date": "2026-12-31T08:02:10+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.4.0/SubnetCalculator_1.4.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRXErQmFrT3JLWW9IdXB3a2dFN1RUOXBSSmxkM1pWQlBubG45emJBcmFnMXhYbDQ5UUhOVXE1Y0pOWUdlQUhWbFpyOGR0VkRsRnMxV3hxZkJWQ3Y1WHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1OTAxCWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS40LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNC4wCjEvS0dQYUxSTE5Da1AzNDhNM09nRUlTeWpubWFiOVBaSVhYazA3ZDJ4N000ODhXbXFpSnEraW84KytWSlJrdHhZcDIva1M0a0xJbHJ6Z3F4RzFlNEFRPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.4.1/SubnetCalculator_1.4.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWgzSll2eEJSSXdVNGs1TVI5MXRxQk91anh1ckhMZGh3WnR3OEhnNjh0RUw5ZUViRVhkRFBNUWlneWVQVC9GUzBRQ2dLNk9jZmJCS2ZHZjdrRjlYRkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAwNzkyCWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS40LjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNC4xCmkzWm9vMkxKamFkWmkxVWNqMzRkaGNVeHR0bmFERHZLSnZiMGVxWm5rdi9DckxCeFIxdjFrNUllQWg0aDBGanI5ZGpOOWNmWFI0UkN6bnpCTXIwSURRPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.4.0/SubnetCalculator_1.4.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRXErQmFrT3JLWW9IdXB3a2dFN1RUOXBSSmxkM1pWQlBubG45emJBcmFnMXhYbDQ5UUhOVXE1Y0pOWUdlQUhWbFpyOGR0VkRsRnMxV3hxZkJWQ3Y1WHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1OTAxCWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS40LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNC4wCjEvS0dQYUxSTE5Da1AzNDhNM09nRUlTeWpubWFiOVBaSVhYazA3ZDJ4N000ODhXbXFpSnEraW84KytWSlJrdHhZcDIva1M0a0xJbHJ6Z3F4RzFlNEFRPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/subnet-calculator-v1.4.1/SubnetCalculator_1.4.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaWRuekVLMm5qRWgzSll2eEJSSXdVNGs1TVI5MXRxQk91anh1ckhMZGh3WnR3OEhnNjh0RUw5ZUViRVhkRFBNUWlneWVQVC9GUzBRQ2dLNk9jZmJCS2ZHZjdrRjlYRkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAwNzkyCWZpbGU6U3VibmV0IENhbGN1bGF0b3JfMS40LjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNC4xCmkzWm9vMkxKamFkWmkxVWNqMzRkaGNVeHR0bmFERHZLSnZiMGVxWm5rdi9DckxCeFIxdjFrNUllQWg0aDBGanI5ZGpOOWNmWFI0UkN6bnpCTXIwSURRPT0K"
     }
   }
 }
