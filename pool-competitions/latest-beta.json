@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T09:31:21+00:00",
+  "version": "1.0.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T13:51:00+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-competitions-v1.0.1/PoolCompetitions_1.0.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbFNCNVFjeTZxTVBXSnNLOEh2THZxajZCcDhoL2ZRcGZYQWJUSnkxbVVpQ1BtM09VMGl5VFI3NzZ2TnZqNm1ybmtiMWtleXJ2M2ZINWZVUFlqMXhTaGVHRk9QaHd4N3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4MDUwCWZpbGU6UG9vbCBDb21wZXRpdGlvbnNfMS4wLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xClNuMUFFQ1F3R1pHT2hvM0FzaUx2UjdlVXhDR2kvTTRIS2VhdEdQb296RmwvTDJ3eEFkTHlra3RqNFQ0M0NWZTdzb2c5dHNhcjRlSE5BeTVqVFFQZkR3PT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-competitions-v1.0.2/PoolCompetitions_1.0.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbFNCNVFjeTZxTU0yclJtbWVNWGgxL0wrbkdPREt1OHFyTU1SNGt3cEFYNFRIQkw4d0ZyendZdWExRnV0RkZxclVhVnhraUZjVDhlbjBzcy92RXZlWU43dHc3TGVVc0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk5OTkwCWZpbGU6UG9vbCBDb21wZXRpdGlvbnNfMS4wLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4yCngydzZmaGtkWE9PWCtlY2x3S0JZc1NyZDlKM2lwdkpBdlUzLzg0dmo4OW5oZjJTWmVQQVVhR3JZSldLcWFhQUFSVU96SS94RE43T3MveTlNa1R6VERRPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-competitions-v1.0.1/PoolCompetitions_1.0.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbFNCNVFjeTZxTVBXSnNLOEh2THZxajZCcDhoL2ZRcGZYQWJUSnkxbVVpQ1BtM09VMGl5VFI3NzZ2TnZqNm1ybmtiMWtleXJ2M2ZINWZVUFlqMXhTaGVHRk9QaHd4N3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4MDUwCWZpbGU6UG9vbCBDb21wZXRpdGlvbnNfMS4wLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xClNuMUFFQ1F3R1pHT2hvM0FzaUx2UjdlVXhDR2kvTTRIS2VhdEdQb296RmwvTDJ3eEFkTHlra3RqNFQ0M0NWZTdzb2c5dHNhcjRlSE5BeTVqVFFQZkR3PT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-competitions-v1.0.2/PoolCompetitions_1.0.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbFNCNVFjeTZxTU0yclJtbWVNWGgxL0wrbkdPREt1OHFyTU1SNGt3cEFYNFRIQkw4d0ZyendZdWExRnV0RkZxclVhVnhraUZjVDhlbjBzcy92RXZlWU43dHc3TGVVc0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk5OTkwCWZpbGU6UG9vbCBDb21wZXRpdGlvbnNfMS4wLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4yCngydzZmaGtkWE9PWCtlY2x3S0JZc1NyZDlKM2lwdkpBdlUzLzg0dmo4OW5oZjJTWmVQQVVhR3JZSldLcWFhQUFSVU96SS94RE43T3MveTlNa1R6VERRPT0K"
     }
   }
 }
