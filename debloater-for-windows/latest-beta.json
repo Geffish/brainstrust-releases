@@ -1,15 +1,15 @@
 {
-  "version": "1.3.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T06:51:19+00:00",
+  "version": "1.3.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T12:43:09+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.3.1/DebloaterForWindows_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaXJVb0wrbzNETHUrRUVsZkxMS3U2bUJuOUMrdS9LSGFxRmZwM3hwM3lQUDJYdlpheDlva0ptVzBHaHltMkNZZWJsR2gyWGRCMmpVSjYydU9WQnVwZUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5Mzg0CWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMQpGSjBUK0NqbjZYRFRFY3FxUnlUMFB0eEdsL1RxNE83Qk5WVktudkFSczRpSnA3WXFmOUhTSzNxa2haM1RjbS8wRHJPbnZ4Rk0yMDRsUXR5T1BITkFDZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.3.2/DebloaterForWindows_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaXJPV3R0aHZNQVh1RnVRcGN4OUlZaXNHY09ibGl3T3p4ZUpnb0xiWFBVOUVYZzd4RmhCV29Gd0g5QTN0Q2tTWVIra3ZrMFBBMjlwcmoxNStscWNneGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA3MzI4CWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMy4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMgpKMDgzNlJmQ1ZjVDk1L2lxUDFLcTAyRUF3d1FBSlNidlJ3L2dkeklta2llYWlCYUYvVmcxVlVERkd2eUdVb20zdHd6U3ExeDlzOGdEckNtL21hSmFEUT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.3.1/DebloaterForWindows_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaXJVb0wrbzNETHUrRUVsZkxMS3U2bUJuOUMrdS9LSGFxRmZwM3hwM3lQUDJYdlpheDlva0ptVzBHaHltMkNZZWJsR2gyWGRCMmpVSjYydU9WQnVwZUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5Mzg0CWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMQpGSjBUK0NqbjZYRFRFY3FxUnlUMFB0eEdsL1RxNE83Qk5WVktudkFSczRpSnA3WXFmOUhTSzNxa2haM1RjbS8wRHJPbnZ4Rk0yMDRsUXR5T1BITkFDZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/debloater-for-windows-v1.3.2/DebloaterForWindows_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSQzhwZzRaNm1xaXJPV3R0aHZNQVh1RnVRcGN4OUlZaXNHY09ibGl3T3p4ZUpnb0xiWFBVOUVYZzd4RmhCV29Gd0g5QTN0Q2tTWVIra3ZrMFBBMjlwcmoxNStscWNneGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA3MzI4CWZpbGU6RGVibG9hdGVyIGZvciBXaW5kb3dzXzEuMy4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMgpKMDgzNlJmQ1ZjVDk1L2lxUDFLcTAyRUF3d1FBSlNidlJ3L2dkeklta2llYWlCYUYvVmcxVlVERkd2eUdVb20zdHd6U3ExeDlzOGdEckNtL21hSmFEUT09Cg=="
     }
   }
 }
