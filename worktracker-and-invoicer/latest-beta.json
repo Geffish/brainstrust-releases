@@ -1,15 +1,15 @@
 {
-  "version": "1.3.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T08:46:19+00:00",
+  "version": "1.3.2",
+  "notes": "### Fixed\n\n- Android: restoring a backup works again. The app refused its own backup files and said the file wasn't valid. Your backups are fine, and ones you've already made can be restored.",
+  "pub_date": "2027-01-01T02:20:20+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.3.1/WorkTrackerAndInvoicer_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelZTMFowNm8zakpFS3M0ZlpFeUtWais5SE8zNExuTUVhbExtQzFnOCtTY1Z4ZjcvQitjejBsTnBwVlIvWnhUQmloSFg5UUM3NUxpZGF2bXArM3lsY2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA1Njg0CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMQpCNHdlcUxxTURUMjVYNEpNMFdHY2t0cGduUGZ2Sll0R0xCZ2FiTUVpNE9uOG9TVlRqTWFWNnV3RjU3aXFtaXhvQUZac3JSbTNSZmxCVnN2eWdwSlpBZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.3.2/WorkTrackerAndInvoicer_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelFiSURxSDNaZXZyQWZxMmRFUkFDWFVOYWdwM2JsMm9maGx3YzBsdUxjckZTN1ZpYjZIUXIzYVZIVmFLQXJNQzZ2OHliZkxyMGh3Q0o2ZkhvUGtFbHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY4ODg4CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMy4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMgpYQVJwQkFVWjkzdkF6RXJTamYwNmp0cmYrOUw1ZCsvL2dLdHhnU3l6SEcySlFCVnljNS9kam1CWUtkQVpRaTVMbFBwcmhUT29TTVNSL095TXlZY2lDdz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.3.1/WorkTrackerAndInvoicer_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelZTMFowNm8zakpFS3M0ZlpFeUtWais5SE8zNExuTUVhbExtQzFnOCtTY1Z4ZjcvQitjejBsTnBwVlIvWnhUQmloSFg5UUM3NUxpZGF2bXArM3lsY2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA1Njg0CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMQpCNHdlcUxxTURUMjVYNEpNMFdHY2t0cGduUGZ2Sll0R0xCZ2FiTUVpNE9uOG9TVlRqTWFWNnV3RjU3aXFtaXhvQUZac3JSbTNSZmxCVnN2eWdwSlpBZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/worktracker-and-invoicer-v1.3.2/WorkTrackerAndInvoicer_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0FLVndKdlBkelFiSURxSDNaZXZyQWZxMmRFUkFDWFVOYWdwM2JsMm9maGx3YzBsdUxjckZTN1ZpYjZIUXIzYVZIVmFLQXJNQzZ2OHliZkxyMGh3Q0o2ZkhvUGtFbHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY4ODg4CWZpbGU6V29ya1RyYWNrZXIgYW5kIEludm9pY2VyXzEuMy4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMgpYQVJwQkFVWjkzdkF6RXJTamYwNmp0cmYrOUw1ZCsvL2dLdHhnU3l6SEcySlFCVnljNS9kam1CWUtkQVpRaTVMbFBwcmhUT29TTVNSL095TXlZY2lDdz09Cg=="
     }
   }
 }
