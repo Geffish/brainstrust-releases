@@ -18,7 +18,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [CyberShield](cybershield/) 0.3.1: 
 - [Dark Web Intelligence Scraper](darkweb-scraper/) 2.2.1: 
 - [Debloater for Windows](debloater-for-windows/) 1.3.1: Cleans up a Windows PC: removes trialware and unwanted preinstalled apps, reviews privacy settings, and turns off unneeded startup items and services.
-- [Dork Builder](dork-builder/) 1.3.1: Builds advanced search queries that show what a website exposes by mistake, for checking sites you're responsible for.
+- [Dork Builder](dork-builder/) 1.3.2: Builds advanced search queries that show what a website exposes by mistake, for checking sites you're responsible for.
 - [BrainsTrust Excel Add-In](excel-add-in/) 2.1.0: Toolbox add-in for Microsoft Excel for Windows: a BrainsTrust ribbon tab with 40 tools for drop-downs, text, clean-up, ranges, formulas and workbooks. Changes can be undone with Ctrl+Z.
 - [FontVault](font-vault/) 0.5.1: FontVault — catalogue, preview and inspect fonts
 - [Geo Route Planner](geo-route-planner/) 2.0.2: Plans a route between two places, or to the nearest pharmacy, petrol station or anything else, and shows the distance, travel time and directions on a Google map.

@@ -1,15 +1,15 @@
 {
-  "version": "1.3.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T08:44:11+00:00",
+  "version": "1.3.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T09:26:26+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.3.1/DorkBuilder_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueG1SSi83SkIyK3JIVDBHdG4wZkJMLzAybDIwUHQvaklxMlQvWG9qbFY5Z2hpSEpoSjg3allMbGd5aGZsOEZnTWo4dlhLWnJhN3JPbkxsaE56SnBSSVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAzOTU5CWZpbGU6RG9yayBCdWlsZGVyXzEuMy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMQpnM3NzZDVGbmN1SU5uUUFSVS9OWW1jaWNnSHhhRUVPNXdSaWlsU2xCdFZ6Uy84R21vdEwyRTFPQ010NmFwVW1SS1FZNWUrVTUyTThMS0FvWlJoczRCZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.3.2/DorkBuilder_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueHNTNEpNYS9kQXlTTnVqdHEwUldZSWZOQVdocTBVcnBFL3JyT09yUUFTenVUMlRGNWFTanExNGNVckR0aDgyYU5GNlBMTmpTYkI1dHhrN3Q0QUQwYlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkzODA5CWZpbGU6RG9yayBCdWlsZGVyXzEuMy4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMgpsOUovN21nQ3g0L1ZqcVRKMGxsL3orUTdINFp6TWZrQXkyYkt6bVlUaTl1WkNEdEJIZnhqL2l1bTRQc3lQQ04xUjdBQ00rUkp5LzJibTdVOGlWbThEZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.3.1/DorkBuilder_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueG1SSi83SkIyK3JIVDBHdG4wZkJMLzAybDIwUHQvaklxMlQvWG9qbFY5Z2hpSEpoSjg3allMbGd5aGZsOEZnTWo4dlhLWnJhN3JPbkxsaE56SnBSSVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAzOTU5CWZpbGU6RG9yayBCdWlsZGVyXzEuMy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMQpnM3NzZDVGbmN1SU5uUUFSVS9OWW1jaWNnSHhhRUVPNXdSaWlsU2xCdFZ6Uy84R21vdEwyRTFPQ010NmFwVW1SS1FZNWUrVTUyTThMS0FvWlJoczRCZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/dork-builder-v1.3.2/DorkBuilder_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbzVkeS83YldueHNTNEpNYS9kQXlTTnVqdHEwUldZSWZOQVdocTBVcnBFL3JyT09yUUFTenVUMlRGNWFTanExNGNVckR0aDgyYU5GNlBMTmpTYkI1dHhrN3Q0QUQwYlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkzODA5CWZpbGU6RG9yayBCdWlsZGVyXzEuMy4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMgpsOUovN21nQ3g0L1ZqcVRKMGxsL3orUTdINFp6TWZrQXkyYkt6bVlUaTl1WkNEdEJIZnhqL2l1bTRQc3lQQ04xUjdBQ00rUkp5LzJibTdVOGlWbThEZz09Cg=="
     }
   }
 }
