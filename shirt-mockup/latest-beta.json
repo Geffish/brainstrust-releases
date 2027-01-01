@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Added\n\n- **Text:** put names, numbers and slogans on any panel, in 11 fonts, with colours, outlines, curves and letter spacing. Finish them as print, embroidery or raised letters. One button adds a name and number to the back.\n- **Fabrics:** choose from 15, including cotton jersey, piqu\u00e9, fleece, mesh, linen, denim, corduroy and satin, for the whole shirt or one panel.\n- **Creases:** the shirt now has soft, realistic creases that leave your artwork easy to see. Set the amount, or turn them off.\n- **Drop shadow:** put a shadow behind the shirt and set its intensity and spread. It shows in pictures, video and shared copies.\n\n### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n- On a slow device, a change made while the app was still opening your last design could replace it. The app now loads your design before it saves anything.",
-  "pub_date": "2027-01-01T11:21:23+00:00",
+  "version": "1.2.1",
+  "notes": "### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T14:33:59+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shirt-mockup-v1.2.0/ShirtMockupStudio_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1F5T3N2NFZwTXV1dWtQa1VBbnRhdlVhSE9wMUtEeHBueEtDQmJ1bGU2dXZZTEw4aTVvcS9jYVZ6R3pZTEtuTHZNWWpuUld3VnpNOTFQc3pqelJoUXhBcGh4eGdnTWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAwNzQ5CWZpbGU6U2hpcnQgTW9ja3VwIFN0dWRpb18xLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjAKNTg3eXMrTzlsR0paTk1OanorcThmS2pkMStMZFlONXV3SWxaVXE4OEg2eHprNGMrbGlGb3NQS01ta2FKMlZ0NjdlY2RjSE5DM2N5N0ZkWFZONnJ6Qmc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shirt-mockup-v1.2.1/ShirtMockupStudio_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1F5T3N2NFZwTW5CMml5UU5sS2hiTGhySW5SK2ZGN2p0d0cwb25EcjhuWCtTYmNac293NGJhaE5YNGVTZFdZbDRyLzFTbmlzZFpvRHhKK3FuNm1CV1NOQ0M4WkpPbUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA5MjUzCWZpbGU6U2hpcnQgTW9ja3VwIFN0dWRpb18xLjIuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjEKWm1WVzZOdW9BcHVWQ2FVUmNnV2wrUTJhVWhpMTZ5ZklZQlU0d29IeWJqTnFpTDJtUkZqak1VNEEyQWVqZWgvU0JFcmlsclB1VE1OaWluRk5YczdZQ0E9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shirt-mockup-v1.2.0/ShirtMockupStudio_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1F5T3N2NFZwTXV1dWtQa1VBbnRhdlVhSE9wMUtEeHBueEtDQmJ1bGU2dXZZTEw4aTVvcS9jYVZ6R3pZTEtuTHZNWWpuUld3VnpNOTFQc3pqelJoUXhBcGh4eGdnTWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAwNzQ5CWZpbGU6U2hpcnQgTW9ja3VwIFN0dWRpb18xLjIuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjAKNTg3eXMrTzlsR0paTk1OanorcThmS2pkMStMZFlONXV3SWxaVXE4OEg2eHprNGMrbGlGb3NQS01ta2FKMlZ0NjdlY2RjSE5DM2N5N0ZkWFZONnJ6Qmc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shirt-mockup-v1.2.1/ShirtMockupStudio_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTa1F5T3N2NFZwTW5CMml5UU5sS2hiTGhySW5SK2ZGN2p0d0cwb25EcjhuWCtTYmNac293NGJhaE5YNGVTZFdZbDRyLzFTbmlzZFpvRHhKK3FuNm1CV1NOQ0M4WkpPbUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA5MjUzCWZpbGU6U2hpcnQgTW9ja3VwIFN0dWRpb18xLjIuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjEKWm1WVzZOdW9BcHVWQ2FVUmNnV2wrUTJhVWhpMTZ5ZklZQlU0d29IeWJqTnFpTDJtUkZqak1VNEEyQWVqZWgvU0JFcmlsclB1VE1OaWluRk5YczdZQ0E9PQo="
     }
   }
 }
