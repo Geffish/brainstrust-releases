@@ -24,7 +24,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Geo Route Planner](geo-route-planner/) 2.0.2: Plans a route between two places, or to the nearest pharmacy, petrol station or anything else, and shows the distance, travel time and directions on a Google map.
 - [Hard Drive Defragmenter](hard-drive-defragmenter/) 0.3.0: 
 - [Hide My ID](hide-my-id/) 0.4.1: Hides your phone's identity from the apps on it: switch the IDs, SIM details and location that apps see, with fixed, random or per-app profiles, by hand or automatically by place, Wi-Fi network or schedule; hide apps from each other and block ads.
-- [Household Inventory Manager](household-inventory-manager/) 1.4.1: Keeps a list of your household's belongings: what each item is, where it is, where it's going when you move, how many there are, what they're worth, and a photo.
+- [Household Inventory Manager](household-inventory-manager/) 1.4.2: Keeps a list of your household's belongings: what each item is, where it is, where it's going when you move, how many there are, what they're worth, and a photo.
 - [Kestrel Mail](kestrel-mail/) 0.6.2: Kestrel Mail - secure email, news, feeds, calendar and contacts (Tauri)
 - [Konnektor](konnektor/) 1.2.0: 
 - [Loyalty Card Wallet](loyalty-card-wallet/) 0.4.0: 

@@ -1,15 +1,15 @@
 {
-  "version": "1.4.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T06:49:57+00:00",
+  "version": "1.4.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n- Double-clicking a word in a table field selects it, instead of opening the item and closing the field.\n\n### Security\n\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T10:22:37+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.4.1/HouseholdInventoryManager_1.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGk2WFJYK1g0bkFMbi9OdlVlTUZ2TGU2cVJFY1FvTUh4TDFPdFBHYXNqSjZUUGVTa0tVbW1pZ0hsMmszOHVuVW13U2F2RXd0MDczSE5UVGpRZEpQZ3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4NTc1CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuNC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMQo4ZGdmaW5xdnByREt6bENJRzRSanZRZFRSQ21mWDd1ZVRZVE1GSHdmM0Rtdm9saGFiYlRtNVUyU2JPR2ZSZlRpcXMyUTM2TWFmYVZPZm9scE1PUnpCdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.4.2/HouseholdInventoryManager_1.4.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGdWSzN1Zy82OGNXbXFoaWxoSE5icEZTd0VIVG9UVmpnWmxvU0tEb1FLK1BoZlRPWDMyQVl4RnFFcE9OT0MxcnRYSE9GM29WV25TTktYZkcxSEN6OHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk1MzM2CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuNC4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMgo1TzV6bmxlNWtjTmRZcFoyYzhVdk1qQ3BWWXZXUldrQXZwSDhET1prS2E0Z1VPSWdXOWNGOXZyOU5hSzRncGk3cDB4aW1WRnhCc2w1RHlQakZsUVJCUT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.4.1/HouseholdInventoryManager_1.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGk2WFJYK1g0bkFMbi9OdlVlTUZ2TGU2cVJFY1FvTUh4TDFPdFBHYXNqSjZUUGVTa0tVbW1pZ0hsMmszOHVuVW13U2F2RXd0MDczSE5UVGpRZEpQZ3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4NTc1CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuNC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMQo4ZGdmaW5xdnByREt6bENJRzRSanZRZFRSQ21mWDd1ZVRZVE1GSHdmM0Rtdm9saGFiYlRtNVUyU2JPR2ZSZlRpcXMyUTM2TWFmYVZPZm9scE1PUnpCdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/household-inventory-manager-v1.4.2/HouseholdInventoryManager_1.4.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYVl4anE5TTcxaGdWSzN1Zy82OGNXbXFoaWxoSE5icEZTd0VIVG9UVmpnWmxvU0tEb1FLK1BoZlRPWDMyQVl4RnFFcE9OT0MxcnRYSE9GM29WV25TTktYZkcxSEN6OHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk1MzM2CWZpbGU6SG91c2Vob2xkIEludmVudG9yeSBNYW5hZ2VyXzEuNC4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMgo1TzV6bmxlNWtjTmRZcFoyYzhVdk1qQ3BWWXZXUldrQXZwSDhET1prS2E0Z1VPSWdXOWNGOXZyOU5hSzRncGk3cDB4aW1WRnhCc2w1RHlQakZsUVJCUT09Cg=="
     }
   }
 }
