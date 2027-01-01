@@ -1,15 +1,15 @@
 {
-  "version": "1.5.2",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T09:32:33+00:00",
+  "version": "1.5.3",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T13:35:24+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/password-manager-v1.5.2/PasswordManager_1.5.2_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSFlVdURIQWozL0lLbHQ2SERSb2dtd0lHNUo3VlZVSjBZdUpsRG5sendobzEvTU8xYXRlVTN2UkxLdnk1Nk03ZUZMSU9IaEFtaXdvMTFFdEEwWjRDS1BXckhlTXVHelFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NjU3CWZpbGU6UGFzc3dvcmQgTWFuYWdlcl8xLjUuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS41LjIKMEM3U0grZXRnSDBRSVZWY0tqWlVubUFyQlVrQVBWNmp2a0NnaUF3WUlYMGd0NU8xNytQWTZQT0lGeGZzRG1FUWJENUR4QTdmTEpYejdaVnAwUTlrQ2c9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/password-manager-v1.5.3/PasswordManager_1.5.3_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSFlVdURIQWozL0gxS1dOd2J5ejRXT3F6cUxoa09zVmdWRml2MlhCZllIc0ZlalhFUlNvcjRabjkzVUdGV25haGk1cHpVeDlzalMzRWRIRzhGNnk3UFdMNEhCZ3NQNFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk5Njg4CWZpbGU6UGFzc3dvcmQgTWFuYWdlcl8xLjUuM194NjRfZW4tVVMubXNpCXZlcnNpb246MS41LjMKbHBXMlAraE1sMGlOZ2VIQUpDMmdFNWtkcVVXM0N4OUtPL3V6Y0YxNFFEQ0F6Z0dhSGFDbHRMMGNWRERpN0IrTi9BUk9Yc3hOa1ZOMjFMdCtxK0JlREE9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/password-manager-v1.5.2/PasswordManager_1.5.2_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSFlVdURIQWozL0lLbHQ2SERSb2dtd0lHNUo3VlZVSjBZdUpsRG5sendobzEvTU8xYXRlVTN2UkxLdnk1Nk03ZUZMSU9IaEFtaXdvMTFFdEEwWjRDS1BXckhlTXVHelFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NjU3CWZpbGU6UGFzc3dvcmQgTWFuYWdlcl8xLjUuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS41LjIKMEM3U0grZXRnSDBRSVZWY0tqWlVubUFyQlVrQVBWNmp2a0NnaUF3WUlYMGd0NU8xNytQWTZQT0lGeGZzRG1FUWJENUR4QTdmTEpYejdaVnAwUTlrQ2c9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/password-manager-v1.5.3/PasswordManager_1.5.3_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSFlVdURIQWozL0gxS1dOd2J5ejRXT3F6cUxoa09zVmdWRml2MlhCZllIc0ZlalhFUlNvcjRabjkzVUdGV25haGk1cHpVeDlzalMzRWRIRzhGNnk3UFdMNEhCZ3NQNFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk5Njg4CWZpbGU6UGFzc3dvcmQgTWFuYWdlcl8xLjUuM194NjRfZW4tVVMubXNpCXZlcnNpb246MS41LjMKbHBXMlAraE1sMGlOZ2VIQUpDMmdFNWtkcVVXM0N4OUtPL3V6Y0YxNFFEQ0F6Z0dhSGFDbHRMMGNWRERpN0IrTi9BUk9Yc3hOa1ZOMjFMdCtxK0JlREE9PQo="
     }
   }
 }

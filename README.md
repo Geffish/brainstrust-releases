@@ -33,7 +33,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Network Planner](network-planner/) 1.6.2: Design networks on screen, configure every device through forms or a built-in command line, and test them with a packet-level simulator.
 - [Network Tools](network-tools/) 1.2.2: Finds the devices on your network, checks them for risky services, and shows what this device has open and plugged in.
 - [NFC Spy](nfc-spy/) 0.3.2: Reads NFC tags and cards with your phone, showing their ID, chip type and every record stored on them, and writes text, links, email addresses, phone numbers and map locations to tags.
-- [Password Manager](password-manager/) 1.5.2: A password manager that generates strong passwords and keeps them in an encrypted file you control.
+- [Password Manager](password-manager/) 1.5.3: A password manager that generates strong passwords and keeps them in an encrypted file you control.
 - [Photo Series](photo-series/) 0.5.0: 
 - [Pool Competitions](pool-competitions/) 1.0.1: Runs pool competitions from the first draw to the final: knock-out draws, singles round robins with a knock-out ladder, team round robins and tournament timing.
 - [Pool Queue Manager](pool-queue-manager/) 1.2.0: 
