@@ -38,7 +38,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Pool Competitions](pool-competitions/) 1.0.2: Runs pool competitions from the first draw to the final: knock-out draws, singles round robins with a knock-out ladder, team round robins and tournament timing.
 - [Pool Queue Manager](pool-queue-manager/) 1.2.1: 
 - [Quiz Master](quiz-master/) 1.3.2: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
-- [Random Value Generator](random-value-generator/) 0.3.0: 
+- [Random Value Generator](random-value-generator/) 0.3.1: 
 - [Raster to Vector](raster-to-vector/) 1.3.2: Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.
 - [Remind Me](remind-me/) 0.5.0: 
 - [SecureWipe Pro](securewipe-pro/) 1.3.2: Overwrites a drive's free space so deleted files can't be recovered, without touching the files still on it.

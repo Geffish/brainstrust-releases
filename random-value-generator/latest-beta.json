@@ -1,15 +1,15 @@
 {
-  "version": "0.3.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- The history list keeps its scroll bar.",
-  "pub_date": "2026-12-29T13:02:33+00:00",
+  "version": "0.3.1",
+  "notes": "### Fixed\n\n- Boxes no longer close when you press inside them and let go outside, as when selecting text.\n\n### Security\n\n- The app can only read files you pick, no longer your whole user folder.\n- The app's window now only loads content that comes with the app, so text from a file or the internet can't run as a program in it.\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T14:40:17+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/random-value-generator-v0.3.0/RandomValueGenerator_0.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMmpJajNyeEhGWjdabGErYUl6cWhsNGQwSWYxcWtjdDRMWlVTL2xjSWdCRFpNTzBHNkttR0t6ditFRk9GR25kQjZXdFMvb1BnTWdNSmJsZnpiVjZWUlJHZm54VkhVQ1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ4MDQ1CWZpbGU6UmFuZG9tIFZhbHVlIEdlbmVyYXRvcl8wLjMuMF94NjRfZW4tVVMubXNpCnVYc2IvaE5mRnRnTjhocCtuTWpaUWE3N1ozb1lEQm5FMkxkWVZ5Q2VIMlhKb0ZHWVNHYWxiRklIU0UybFk1QldRS1hPSGcxUVJISTJWUThrd1hoR0NRPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/random-value-generator-v0.3.1/RandomValueGenerator_0.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMmpJajNyeEhGWnlJa0YyeSt5Y24xZGhNT1Z2UHlmbHNZNGRnbzg4UkZmQXpSSSs1ZU1SZ2h6SmVQTG1DMzBXZlAyT2FDSUQ4bm1MQjV6RUw3citSMXdGcFlEYXpyZmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAyODI4CWZpbGU6UmFuZG9tIFZhbHVlIEdlbmVyYXRvcl8wLjMuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MC4zLjEKbDRNY29mbGVMaEZXRXRKaGJ5aWQ1a1VnNFoxb1hmQklXRGZmRXlEZmtYT0dlWHVWZWlnSFJtSWtrTDJzc3UyMTFWcTZFdHlrT3dNeUdjNnpJMXQzRHc9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/random-value-generator-v0.3.0/RandomValueGenerator_0.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMmpJajNyeEhGWjdabGErYUl6cWhsNGQwSWYxcWtjdDRMWlVTL2xjSWdCRFpNTzBHNkttR0t6ditFRk9GR25kQjZXdFMvb1BnTWdNSmJsZnpiVjZWUlJHZm54VkhVQ1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ4MDQ1CWZpbGU6UmFuZG9tIFZhbHVlIEdlbmVyYXRvcl8wLjMuMF94NjRfZW4tVVMubXNpCnVYc2IvaE5mRnRnTjhocCtuTWpaUWE3N1ozb1lEQm5FMkxkWVZ5Q2VIMlhKb0ZHWVNHYWxiRklIU0UybFk1QldRS1hPSGcxUVJISTJWUThrd1hoR0NRPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/random-value-generator-v0.3.1/RandomValueGenerator_0.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMmpJajNyeEhGWnlJa0YyeSt5Y24xZGhNT1Z2UHlmbHNZNGRnbzg4UkZmQXpSSSs1ZU1SZ2h6SmVQTG1DMzBXZlAyT2FDSUQ4bm1MQjV6RUw3citSMXdGcFlEYXpyZmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAyODI4CWZpbGU6UmFuZG9tIFZhbHVlIEdlbmVyYXRvcl8wLjMuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MC4zLjEKbDRNY29mbGVMaEZXRXRKaGJ5aWQ1a1VnNFoxb1hmQklXRGZmRXlEZmtYT0dlWHVWZWlnSFJtSWtrTDJzc3UyMTFWcTZFdHlrT3dNeUdjNnpJMXQzRHc9PQo="
     }
   }
 }
