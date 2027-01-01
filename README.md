@@ -34,7 +34,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Network Tools](network-tools/) 1.2.2: Finds the devices on your network, checks them for risky services, and shows what this device has open and plugged in.
 - [NFC Spy](nfc-spy/) 0.3.2: Reads NFC tags and cards with your phone, showing their ID, chip type and every record stored on them, and writes text, links, email addresses, phone numbers and map locations to tags.
 - [Password Manager](password-manager/) 1.5.3: A password manager that generates strong passwords and keeps them in an encrypted file you control.
-- [Photo Series](photo-series/) 0.5.0: 
+- [Photo Series](photo-series/) 0.5.1: 
 - [Pool Competitions](pool-competitions/) 1.0.1: Runs pool competitions from the first draw to the final: knock-out draws, singles round robins with a knock-out ladder, team round robins and tournament timing.
 - [Pool Queue Manager](pool-queue-manager/) 1.2.0: 
 - [Quiz Master](quiz-master/) 1.3.2: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.

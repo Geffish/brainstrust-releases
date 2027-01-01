@@ -1,15 +1,15 @@
 {
-  "version": "0.5.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- Short windows scroll the whole screen; the photos keep at least a usable height.\n- People: the Named section now starts closed, and its open state is no longer remembered.",
-  "pub_date": "2026-12-29T14:38:49+00:00",
+  "version": "0.5.1",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed.\n- The agreement screen showed as plain, unstyled text, because the app's own security rules blocked its styling. It looks right again.\n\n### Security\n\n- The self-hosted server no longer answers other websites. Before this, any website open in a browser on the same computer could read its photos. It also needs a password before it will listen beyond that computer.\n- The saved Claude API key is now encrypted by Windows for your account. A key saved by an earlier version is encrypted the first time this version starts.\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T13:47:40+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/photo-series-v0.5.0/PhotoSeries_0.5.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHNLamlNQkQ0U2UxSUlvZ0ZBTlNOajdyMllIenlRaWhJdUlqNHlyUzhyZWRHRHNxVHRGTEQ1ajZxR1F0ZGtneVQyN1RyTDlOSDBLNHVsbDArMFo3U1lzenZIU2xTbmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUwMTQ1CWZpbGU6UGhvdG8gU2VyaWVzXzAuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMApJc0NaNFdMdjVYbENBTjVsZ0dvNWxTRXVLREd2Z0RtdkZjWGJIdVpBSExWei9hcFB0d2VPd2J6S0c0L2s4OUZ5dCtuWFNUR3FsQkY5TmtmakFVK3RBUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/photo-series-v0.5.1/PhotoSeries_0.5.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHNLamlNQkQ0U1pxYkJmMmpkaklwSGJLOGt2ZmpEdCtyQTVjVEVjSDNURzNyUHZib2lNVm5Ed2J1SVZBMTVCTzVFa3MrQUxpeE1kQ0NXYjdoSlJqbDdOWGMyTFFJWmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODExMTc3CWZpbGU6UGhvdG8gU2VyaWVzXzAuNS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMQorbE1JMDh2dVBhNTUvVU4vQkxpZlkzS01nSGFpMlA4TkV5azFUWjFIcVNoOHJUSVFnMElNRHV1aHRCcUt6RlBaa25WN2duRFgwcDV2U21Ed2lBaDVCZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/photo-series-v0.5.0/PhotoSeries_0.5.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHNLamlNQkQ0U2UxSUlvZ0ZBTlNOajdyMllIenlRaWhJdUlqNHlyUzhyZWRHRHNxVHRGTEQ1ajZxR1F0ZGtneVQyN1RyTDlOSDBLNHVsbDArMFo3U1lzenZIU2xTbmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUwMTQ1CWZpbGU6UGhvdG8gU2VyaWVzXzAuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMApJc0NaNFdMdjVYbENBTjVsZ0dvNWxTRXVLREd2Z0RtdkZjWGJIdVpBSExWei9hcFB0d2VPd2J6S0c0L2s4OUZ5dCtuWFNUR3FsQkY5TmtmakFVK3RBUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/photo-series-v0.5.1/PhotoSeries_0.5.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcHNLamlNQkQ0U1pxYkJmMmpkaklwSGJLOGt2ZmpEdCtyQTVjVEVjSDNURzNyUHZib2lNVm5Ed2J1SVZBMTVCTzVFa3MrQUxpeE1kQ0NXYjdoSlJqbDdOWGMyTFFJWmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODExMTc3CWZpbGU6UGhvdG8gU2VyaWVzXzAuNS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMQorbE1JMDh2dVBhNTUvVU4vQkxpZlkzS01nSGFpMlA4TkV5azFUWjFIcVNoOHJUSVFnMElNRHV1aHRCcUt6RlBaa25WN2duRFgwcDV2U21Ed2lBaDVCZz09Cg=="
     }
   }
 }
