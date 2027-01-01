@@ -1,15 +1,15 @@
 {
-  "version": "0.5.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- The top bar scrolls sideways on narrow windows.",
-  "pub_date": "2026-12-29T15:55:34+00:00",
+  "version": "0.5.1",
+  "notes": "### Security\n\n- The app's window now only loads content that comes with the app, so text from a file or the internet can't run as a program in it.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T08:59:20+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/font-vault-v0.5.0/FontVault_0.5.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMHZiUG5xZzJQclE3dzBoZHFyNlBFNDhLL3ltRnNhNk9uNDVMTG05ZDgvaHB0UmkrZGRyZ0ZWWGQyaFVPUXM1czJrSWg4TEoxMDY4TlZQT2x0VDA5ay95bFdEejdXcEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU5NjUwCWZpbGU6Rm9udFZhdWx0XzAuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMApyLzB2V3g0a2RjVWsvTC9OUkVReStLV0ZGNWpyRlhseW1wdzJqT2g4VWNqYmpweWdmNW9FQXBCMk41NWQyL2JLQXZYTVI3ejNQTjFJUmNXZk5LSGFBdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/font-vault-v0.5.1/FontVault_0.5.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMHZiUG5xZzJQclZvc2RzazZhQ2NjSUVXTVI3SVZSRlQ1RHpJZ0ZRSW52RHQ4eEVhTkNXZDI1RXhDZ3A0ZGo0RlZEbVYvckFsZGZVeW13cDBjY3N2aVJFVDlCTWllNWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkzNTAwCWZpbGU6Rm9udFZhdWx0XzAuNS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMQpkZkJ2L2xqL1puVU1PRFZCRWkvK1ZKaVVaZHJIVFlSK3AzanNDbHkrdjQzWlBiYnJydUsrSzMwdXNHY2FIWG1MakFrQXdSeDFVdWVmUG5VUVQvNnJBUT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/font-vault-v0.5.0/FontVault_0.5.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMHZiUG5xZzJQclE3dzBoZHFyNlBFNDhLL3ltRnNhNk9uNDVMTG05ZDgvaHB0UmkrZGRyZ0ZWWGQyaFVPUXM1czJrSWg4TEoxMDY4TlZQT2x0VDA5ay95bFdEejdXcEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU5NjUwCWZpbGU6Rm9udFZhdWx0XzAuNS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMApyLzB2V3g0a2RjVWsvTC9OUkVReStLV0ZGNWpyRlhseW1wdzJqT2g4VWNqYmpweWdmNW9FQXBCMk41NWQyL2JLQXZYTVI3ejNQTjFJUmNXZk5LSGFBdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/font-vault-v0.5.1/FontVault_0.5.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMHZiUG5xZzJQclZvc2RzazZhQ2NjSUVXTVI3SVZSRlQ1RHpJZ0ZRSW52RHQ4eEVhTkNXZDI1RXhDZ3A0ZGo0RlZEbVYvckFsZGZVeW13cDBjY3N2aVJFVDlCTWllNWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkzNTAwCWZpbGU6Rm9udFZhdWx0XzAuNS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjUuMQpkZkJ2L2xqL1puVU1PRFZCRWkvK1ZKaVVaZHJIVFlSK3AzanNDbHkrdjQzWlBiYnJydUsrSzMwdXNHY2FIWG1MakFrQXdSeDFVdWVmUG5VUVQvNnJBUT09Cg=="
     }
   }
 }
