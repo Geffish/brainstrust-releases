@@ -1,7 +1,7 @@
 {
   "name": "Network Planner",
-  "version": "1.6.1",
-  "date": "31/12/2026",
+  "version": "1.6.2",
+  "date": "01/01/2027",
   "description": "Design networks on screen, configure every device through forms or a built-in command line, and test them with a packet-level simulator.",
   "site": null,
   "prerelease": false
