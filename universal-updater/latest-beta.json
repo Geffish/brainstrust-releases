@@ -1,15 +1,15 @@
 {
-  "version": "1.2.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T06:50:29+00:00",
+  "version": "1.2.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T12:32:14+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.1/UniversalUpdater_1.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNDd0RW02c3pZajNma253Zjk5b1VsWCsweHV6dXlmNXUzOWFoOXNjZTQ3WUhaalZzNFF5bUdMZnhocSszR1VsWG1Rc0RhYkFRQ1B5T04zdXJzZGcyTUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4ODEwCWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4xCmtqVVhFWWpMWUxLTVFkZGV5K2VydUlMcDFxRUpoY1pDbXNRSk1iSmIycEwza3E3bW8xZXgrRDVNanNucVA0MEdHK3ZvWGFiTnpndG9QbTRqZlZNMENRPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.2/UniversalUpdater_1.2.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNDFmdTJ6K25ZZ2ZWMkFlVVA2V0FSekFraUNMNHh3ZDRlV21MM2J4Q1NMTlloblFwNERpTFU2dCtBRkFFMFZRY1Q2bFhqWm1Hd2dwcUhXTlhDK3Z5SGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA2NzA2CWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4yCkFoYTAvb09SLzJkUmF4UGViY2oyb1U3cStHem1Oc2tuc1gybGgzMkdiclpqYm82bE9jTnFVUVJhVEhDQXkwS3g2dTQ1NVZZaFgvRWxMbzUxVWlVc0R3PT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.1/UniversalUpdater_1.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNDd0RW02c3pZajNma253Zjk5b1VsWCsweHV6dXlmNXUzOWFoOXNjZTQ3WUhaalZzNFF5bUdMZnhocSszR1VsWG1Rc0RhYkFRQ1B5T04zdXJzZGcyTUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4ODEwCWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4xCmtqVVhFWWpMWUxLTVFkZGV5K2VydUlMcDFxRUpoY1pDbXNRSk1iSmIycEwza3E3bW8xZXgrRDVNanNucVA0MEdHK3ZvWGFiTnpndG9QbTRqZlZNMENRPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/universal-updater-v1.2.2/UniversalUpdater_1.2.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTTZmemtSblQrNDFmdTJ6K25ZZ2ZWMkFlVVA2V0FSekFraUNMNHh3ZDRlV21MM2J4Q1NMTlloblFwNERpTFU2dCtBRkFFMFZRY1Q2bFhqWm1Hd2dwcUhXTlhDK3Z5SGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA2NzA2CWZpbGU6VW5pdmVyc2FsIFVwZGF0ZXJfMS4yLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMi4yCkFoYTAvb09SLzJkUmF4UGViY2oyb1U3cStHem1Oc2tuc1gybGgzMkdiclpqYm82bE9jTnFVUVJhVEhDQXkwS3g2dTQ1NVZZaFgvRWxMbzUxVWlVc0R3PT0K"
     }
   }
 }
