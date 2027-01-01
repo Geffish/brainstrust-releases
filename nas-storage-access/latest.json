@@ -1,15 +1,15 @@
 {
-  "version": "1.3.0",
-  "notes": "### Changed\n\n- Setting up is shorter: the app no longer asks for your language and region. It uses your device's regional settings, and follows them if they change. To choose your own, turn off **Use system settings** in Settings \u2192 General \u2192 Language and region. If you already chose yours, they're kept.",
-  "pub_date": "2026-12-30T06:06:51+00:00",
+  "version": "1.4.0",
+  "notes": "### Added\n\n- **This PC beside the drive (Windows):** your own folders on the left, the drive on the right, as in FileZilla. Drag a file by its name from one side to the other to copy it, or use Cut, Copy and Paste. **Show this PC** hides or shows that side. In a narrow window, tabs switch between the two.\n- **Cut, copy and paste** files and folders within the drive, between its shares, and between the drive and this PC: buttons, a right-click menu (a long press on Android), and Ctrl+X, Ctrl+C and Ctrl+V. Moving within a share is almost instant.\n- **Subfolders** lists every file in a folder and all the folders below it, with a Folder column. It fills in as it searches, and you can stop it.\n- **Type filter:** show only pictures, videos, music, documents or archives, or type your own endings, such as `jpg, png`.\n- **Keep both** when a name is already there: the new copy is named \"photo (2).jpg\".\n- Open, rename, delete (to the Recycle Bin) and make folders on this PC.\n\n### Changed\n\n- Uploads keep each file's modified date, when the drive allows it.\n- When you choose Replace, the old file is only replaced once the new copy is complete. Cancelling leaves the old file as it was.\n- The file list scrolls inside the window, so the buttons stay in view.\n- Removed the template notice from the legal documents.\n\n### Fixed\n\n- Android: uploading a file to the drive works. Before, it stopped with \"expected the file's bytes\".",
+  "pub_date": "2027-01-01T01:15:39+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.3.0/NASStorageAccess_1.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4UlIyaEIwNWE3UWxRQ3ZFcS9lUlRSWi9icFM3M3BITkczSDR3OWdXN2tPR1pOVUVDTlRZTGZQUXB4R1JJVVZscFg1TGZodTdaa2RTbFBaRHEzUjJnTlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA5MzIwCWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMApzVlBjY0tKbDRnQzloczFaNUk2TXZJMWE2amxOeTBqSWpJdW0wV1VKeEdUK0dYMjZNTFpjRk5lMjZEUzI3enNqUkFaaE1RVTlzck5wVGN3VVluY3hDUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.4.0/NASStorageAccess_1.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4UmNHNmpSTGVEbXpySmVVbk5XZkZ1V0xxc0RDMVN5K0o5ZWJyZXRxbTZzeTJUTk1kODY3TGdtTXlmd2o3dE55MzB1YTVNNTBaNmlKVE1XQUNMMjgxL0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY1NTUyCWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMAorUjY1dHQ5QU1aK2FYVlVPY09uSGZXWWl0U1VNdTlZYkI2a0pYRUYrQWs2UE9KYWlycldCNkRJaVhDc1JHTWl4SUFxNGhZVFlZY0tQTDE1TlkrWnhDdz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.3.0/NASStorageAccess_1.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4UlIyaEIwNWE3UWxRQ3ZFcS9lUlRSWi9icFM3M3BITkczSDR3OWdXN2tPR1pOVUVDTlRZTGZQUXB4R1JJVVZscFg1TGZodTdaa2RTbFBaRHEzUjJnTlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA5MzIwCWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuMy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjMuMApzVlBjY0tKbDRnQzloczFaNUk2TXZJMWE2amxOeTBqSWpJdW0wV1VKeEdUK0dYMjZNTFpjRk5lMjZEUzI3enNqUkFaaE1RVTlzck5wVGN3VVluY3hDUT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/nas-storage-access-v1.4.0/NASStorageAccess_1.4.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTnU5RWF0c3V4UmNHNmpSTGVEbXpySmVVbk5XZkZ1V0xxc0RDMVN5K0o5ZWJyZXRxbTZzeTJUTk1kODY3TGdtTXlmd2o3dE55MzB1YTVNNTBaNmlKVE1XQUNMMjgxL0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY1NTUyCWZpbGU6TkFTIFN0b3JhZ2UgQWNjZXNzXzEuNC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjQuMAorUjY1dHQ5QU1aK2FYVlVPY09uSGZXWWl0U1VNdTlZYkI2a0pYRUYrQWs2UE9KYWlycldCNkRJaVhDc1JHTWl4SUFxNGhZVFlZY0tQTDE1TlkrWnhDdz09Cg=="
     }
   }
 }
