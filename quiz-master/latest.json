@@ -1,15 +1,15 @@
 {
-  "version": "1.3.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T08:03:16+00:00",
+  "version": "1.3.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T07:53:42+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.3.1/QuizMaster_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMDFkdkYwTXJNWS9pNklpOWRBc3NtUlNhTVdMZjdBUVlLTkVmbTZXenVaVkNrRmhCWW5PdVZ4K1crM2UzS0pkVnRsRFdPd3RIV20xMjcyK1JmT2ppSGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAyMjY4CWZpbGU6UXVpeiBNYXN0ZXJfMS4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4xCjQwZHBKT3lOVFBReEEyTUhLNGdYQlpZM3BxS0hxS3kwK0VQaWdYVHpZQ3liRlNrdDE5NGpVZzFmZFNPVEdsajVnTWZObXZhaHFCaW1QZlRDV1JBK0R3PT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.3.2/QuizMaster_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMDUyVTY4bDBqWi9FZldyMmpaNmM0TG96UFM3SkozY1J5OFFpY2JiZG5keXZZYlZGNC8xNjFRUTdOb1V5Q2RwNm1RRnFnR0lLandVWTlPM0ZhajZnUVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg3MTAzCWZpbGU6UXVpeiBNYXN0ZXJfMS4zLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4yClRnWTVyYUsxcGU2bjF0eXN6RG0vVFovNkVrSi9lZDVXZnI0WVk4UHRqdnJJWWlwYUw2aUVWWmpWckNoSE5XalV3a3VTMU55dFdZUkh2MXg5ZXI5cEFnPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.3.1/QuizMaster_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMDFkdkYwTXJNWS9pNklpOWRBc3NtUlNhTVdMZjdBUVlLTkVmbTZXenVaVkNrRmhCWW5PdVZ4K1crM2UzS0pkVnRsRFdPd3RIV20xMjcyK1JmT2ppSGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAyMjY4CWZpbGU6UXVpeiBNYXN0ZXJfMS4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4xCjQwZHBKT3lOVFBReEEyTUhLNGdYQlpZM3BxS0hxS3kwK0VQaWdYVHpZQ3liRlNrdDE5NGpVZzFmZFNPVEdsajVnTWZObXZhaHFCaW1QZlRDV1JBK0R3PT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/quiz-master-v1.3.2/QuizMaster_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUc3VxbjJ0RWVsMDUyVTY4bDBqWi9FZldyMmpaNmM0TG96UFM3SkozY1J5OFFpY2JiZG5keXZZYlZGNC8xNjFRUTdOb1V5Q2RwNm1RRnFnR0lLandVWTlPM0ZhajZnUVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg3MTAzCWZpbGU6UXVpeiBNYXN0ZXJfMS4zLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4yClRnWTVyYUsxcGU2bjF0eXN6RG0vVFovNkVrSi9lZDVXZnI0WVk4UHRqdnJJWWlwYUw2aUVWWmpWckNoSE5XalV3a3VTMU55dFdZUkh2MXg5ZXI5cEFnPT0K"
     }
   }
 }
