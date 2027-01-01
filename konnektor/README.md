@@ -2,11 +2,11 @@
 
 
 
-**Version 1.2.0**, released 29/12/2026.
+**Version 1.3.0**, released 01/01/2027.
 
 | Download | File | Size | Notes |
 |---|---|---|---|
-| Windows installer | [Konnektor_1.2.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/konnektor-v1.2.0/Konnektor_1.2.0_x64.setup.msi) | 4.8 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
+| Windows installer | [Konnektor_1.3.0_x64.setup.msi](https://github.com/Geffish/brainstrust-releases/releases/download/konnektor-v1.3.0/Konnektor_1.3.0_x64.setup.msi) | 4.9 MB | Installs for you only (no administrator rights needed), or for all users. Updates itself. |
 
 Windows files need Microsoft Edge WebView2, which is built into Windows 10 and 11. They aren't code-signed yet, so Windows SmartScreen may warn first: choose **More info**, then **Run anyway**.
 
@@ -14,26 +14,15 @@ All versions: [releases tagged konnektor-v…](https://github.com/Geffish/brains
 
 ## What's new
 
-#### Added
+#### Security
 
-- Help is rewritten, with a topic list. New topics: selecting several files on the host, copying files between computers in each direction, copying text, the mouse and keyboard, and fixing problems.
-- The Relay box can come pre-filled with a built-in relay address, so Session Codes work with no setup. It stays empty until a relay is running, and an address you type yourself always wins.
-- The relay server now comes with Konnektor. Help → "Running your own relay server" has a Save relay server… button and step-by-step setup with a Copy button for each command. Konnektor never runs the relay itself.
-- Links from the main screen to that Help section: under the Relay box, on the Session Code line, and when Start Hosting finds that people outside your network can't reach this PC.
-- `relay-server/SETUP.md`: the same setup for developers, plus a rented Linux server.
-
-#### Changed
-
-- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.
-- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.
-- The relay server (1.0.2) runs in the background with no console window on Windows.
-
-#### Fixed
-
-- Shift + click and Ctrl + click now work on the host, so you can select several files. Ctrl + drag, Shift + drag and Ctrl + mouse wheel work too. Before, Konnektor sent plain clicks and dropped the held key. Both computers need this version.
-- Dragging past the edge of the picture no longer leaves the mouse button held down on the host.
-- The viewing toolbar wraps in a narrow window, so none of its buttons is off screen.
-- Help no longer points to the project README, which users can't open.
+- Saved passwords are now encrypted by Windows for your account. Passwords saved by earlier versions are encrypted the first time this version starts. A connections file copied to another PC or Windows account no longer gives its passwords away: type the password again there.
+- The password check between the two computers is new (SPAKE2). Somebody who records a connection, or runs the relay it goes through, can no longer use the recording to guess the password, and the viewer now checks the host too. Messages can't be repeated, reordered or relabelled on the way.
+- Hosting no longer opens a port in your router to the whole internet by itself. If you connect over the internet without a Session Code or a VPN, tick **Open this port to the internet through my router** before you start hosting.
+- The relay server that comes with Konnektor (1.0.3) drops connections that say nothing for 10 seconds, so they can't pile up and block it. To update a relay you already run, save it again from Help.
+- **Both computers need this version.** Version 1.2 and earlier can't connect to 1.3, and Konnektor says so when it meets one.
+- The app's window now only loads content that comes with the app, so text from a file or the internet can't run as a program in it.
+- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.
 
 ---
 © BrainsTrust Software Development. All rights reserved. Support: geffish67@gmail.com
