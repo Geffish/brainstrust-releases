@@ -36,7 +36,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Password Manager](password-manager/) 1.5.3: A password manager that generates strong passwords and keeps them in an encrypted file you control.
 - [Photo Series](photo-series/) 0.5.1: 
 - [Pool Competitions](pool-competitions/) 1.0.2: Runs pool competitions from the first draw to the final: knock-out draws, singles round robins with a knock-out ladder, team round robins and tournament timing.
-- [Pool Queue Manager](pool-queue-manager/) 1.2.0: 
+- [Pool Queue Manager](pool-queue-manager/) 1.2.1: 
 - [Quiz Master](quiz-master/) 1.3.2: Party and quiz-night games for one shared screen: a phrase puzzle with a spinning wheel, and true-or-false trivia decided by a coin flip.
 - [Random Value Generator](random-value-generator/) 0.3.0: 
 - [Raster to Vector](raster-to-vector/) 1.3.2: Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.

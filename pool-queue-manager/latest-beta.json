@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.",
-  "pub_date": "2026-12-29T12:36:40+00:00",
+  "version": "1.2.1",
+  "notes": "### Fixed\n\n- The question about checking for updates at start-up showed without its styling, so it was easy to miss. It now appears as a box again.\n- The countdown has its own colour for each table again.\n- Adding a name: clicking again in the name field, or on the **+** button, no longer closes the keyboard and clears the name.\n\n### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T14:38:57+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-queue-manager-v1.2.0/PoolQueueManager_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK05na2dQd2lqMHR6eU9DaklIQTBFVktQbGlSNGx4R1FMWGNoVkI0bnJET2M3MWZuNlhST0J2S2QvSGJyR3ptcXBxVzdPTENjb3h4S05sY0pKYlZ6WnpBYWh3UytuUndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3MDE5CWZpbGU6UG9vbCBRdWV1ZSBNYW5hZ2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApOM3BTVW9oUHFxcnNiM3JONzRqOWRVcWwxZFViaVk2bjdHWS8zYVVSYWUxaXMxcG42YWFmeEhWL3lNSDJac3VtNkhvWjBDYXloNmNsZmtxN2QvSGlEQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-queue-manager-v1.2.1/PoolQueueManager_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK05na2dQd2lqMGxGMnRqRzdJczRNdEQxSm0zY0pNZ2xHd1JXVXRHUUI2Y25EZ254S3ZLblNVVXRTaE94NHlGWWlSZFJzd3JNMlM1akdpMlNJV2duVnNQVUxWMXNTa3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAzNDg1CWZpbGU6UG9vbCBRdWV1ZSBNYW5hZ2VyXzEuMi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMQpscFppNHFqYStwUXRuamdXOXpnOGlKa2pOWTFkUEhHQTZFSGJ3dDJzV3FGM1pqWWordHNvcmQyRUJYOVgxSUlWWERQL2IyUXEreWV0dGVtc3ozeFlCdz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-queue-manager-v1.2.0/PoolQueueManager_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK05na2dQd2lqMHR6eU9DaklIQTBFVktQbGlSNGx4R1FMWGNoVkI0bnJET2M3MWZuNlhST0J2S2QvSGJyR3ptcXBxVzdPTENjb3h4S05sY0pKYlZ6WnpBYWh3UytuUndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3MDE5CWZpbGU6UG9vbCBRdWV1ZSBNYW5hZ2VyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApOM3BTVW9oUHFxcnNiM3JONzRqOWRVcWwxZFViaVk2bjdHWS8zYVVSYWUxaXMxcG42YWFmeEhWL3lNSDJac3VtNkhvWjBDYXloNmNsZmtxN2QvSGlEQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/pool-queue-manager-v1.2.1/PoolQueueManager_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK05na2dQd2lqMGxGMnRqRzdJczRNdEQxSm0zY0pNZ2xHd1JXVXRHUUI2Y25EZ254S3ZLblNVVXRTaE94NHlGWWlSZFJzd3JNMlM1akdpMlNJV2duVnNQVUxWMXNTa3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODAzNDg1CWZpbGU6UG9vbCBRdWV1ZSBNYW5hZ2VyXzEuMi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMQpscFppNHFqYStwUXRuamdXOXpnOGlKa2pOWTFkUEhHQTZFSGJ3dDJzV3FGM1pqWWordHNvcmQyRUJYOVgxSUlWWERQL2IyUXEreWV0dGVtc3ozeFlCdz09Cg=="
     }
   }
 }
