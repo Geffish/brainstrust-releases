@@ -1,15 +1,15 @@
 {
-  "version": "0.3.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- The sidebar scrolls on short windows.",
-  "pub_date": "2026-12-29T07:45:03+00:00",
+  "version": "0.3.1",
+  "notes": "### Fixed\n\n- Boxes no longer close when you press inside them and let go outside, as when selecting text.\n\n### Security\n\n- The app's window now only loads content that comes with the app, so text from a file or the internet can't run as a program in it.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T08:48:56+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.3.0/CyberShield_0.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNXpLWE1YZUYxKytYZGttUlg1ZFFoM2Y2bWdGV0IzS2NXMFpkS2hCTktUdWx6c2Vla3VQOUNSMnRFdTFyNzFWNlo2QXNKV0NOaXRQMzJ5TzNNdVJFZ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTMwMTk0CWZpbGU6Q3liZXJTaGllbGRfMC4zLjBfeDY0X2VuLVVTLm1zaQpjeHY1NzhBUVZRcS9Ddm9Qc1RYMkNrY2JiVFM5YmNVNU1PcmQ0dWR5ajJEbGllU3BkeVEwRUFiVlQ1eTZmMEYxRERySFAvbjFRNVh5T2luelBkNHVBZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.3.1/CyberShield_0.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNTQwZk9DUnBEWnBMQ1Z2NGhiM3hxVlpXbkhkeUNnZmVHaktRVHJTdm93REV5TmxIMTdTUnlIRkxmWUh6UCtseDNwN3g2SFRra0FYdGd1dnBxNW9UclFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkwODg3CWZpbGU6Q3liZXJTaGllbGRfMC4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4xClJsUU83M2dtUHBTb05KTnNyREhBL0JlQ0x5QjhwSzN0MnUrMThOenFQSWRMeHliRUNQWDJiSEdjODZ4TE5UMFMybFk3UnhMSzNra2dtcmdBMEZrL0FnPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.3.0/CyberShield_0.3.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNXpLWE1YZUYxKytYZGttUlg1ZFFoM2Y2bWdGV0IzS2NXMFpkS2hCTktUdWx6c2Vla3VQOUNSMnRFdTFyNzFWNlo2QXNKV0NOaXRQMzJ5TzNNdVJFZ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTMwMTk0CWZpbGU6Q3liZXJTaGllbGRfMC4zLjBfeDY0X2VuLVVTLm1zaQpjeHY1NzhBUVZRcS9Ddm9Qc1RYMkNrY2JiVFM5YmNVNU1PcmQ0dWR5ajJEbGllU3BkeVEwRUFiVlQ1eTZmMEYxRERySFAvbjFRNVh5T2luelBkNHVBZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.3.1/CyberShield_0.3.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNTQwZk9DUnBEWnBMQ1Z2NGhiM3hxVlpXbkhkeUNnZmVHaktRVHJTdm93REV5TmxIMTdTUnlIRkxmWUh6UCtseDNwN3g2SFRra0FYdGd1dnBxNW9UclFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkwODg3CWZpbGU6Q3liZXJTaGllbGRfMC4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4xClJsUU83M2dtUHBTb05KTnNyREhBL0JlQ0x5QjhwSzN0MnUrMThOenFQSWRMeHliRUNQWDJiSEdjODZ4TE5UMFMybFk3UnhMSzNra2dtcmdBMEZrL0FnPT0K"
     }
   }
 }
