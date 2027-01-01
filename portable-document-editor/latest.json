@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "notes": "The first version: a private PDF reader. Editing and saving come later.\n\n### Added\n\n- Open PDF documents by choosing them, dropping them on the window, or from Windows' \"Open with\" and other Android apps, including password-protected documents.\n- Smooth scrolling, zoom, fit to width or page, and rotate. Dimmed or dark pages for reading at night.\n- Page thumbnails and the document's contents list in a side panel.\n- Search with every match highlighted, and selecting and copying text.\n- Printing of all pages or a range (Windows and web).\n- Recent documents (Windows), and going back to the page you were on.\n\n### Security\n\n- Documents never leave your device, and opening one never connects to the internet.\n- Scripts, attachments and programs inside a document never run.\n- Links show where they really go and ask before opening. Only web and email links are allowed.\n- On Windows, the list of recent documents is encrypted for your Windows account.",
+  "pub_date": "2027-01-01T16:11:48+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/portable-document-editor-v0.1.0/PortableDocumentEditor_0.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbWw1dSsyR3hLUlNPZDZPOThmUnRURUJOcnZlK2J1MCtpbHBQZ01IdnhMbWJtVWt2TXRmM1FaVkp1YUl3ZytrUC84d1NEOXFTbVdnaEU4MjNlMFBxK0t3WHFzT1JoVXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5NTQzCWZpbGU6UG9ydGFibGUgRG9jdW1lbnQgRWRpdG9yXzAuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjEuMAp3MFc3dTNUME1oWFNmNXNuLzhNMUdMTUp0N0xwS2hMTTg5b2hXNisyWFlRSnJCalN0TUIzMFdjM2tKMGhiZ1VLMkJVVWFrczloK05XR3NGL1huaGZDUT09Cg=="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/portable-document-editor-v0.1.0/PortableDocumentEditor_0.1.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbWw1dSsyR3hLUlNPZDZPOThmUnRURUJOcnZlK2J1MCtpbHBQZ01IdnhMbWJtVWt2TXRmM1FaVkp1YUl3ZytrUC84d1NEOXFTbVdnaEU4MjNlMFBxK0t3WHFzT1JoVXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5NTQzCWZpbGU6UG9ydGFibGUgRG9jdW1lbnQgRWRpdG9yXzAuMS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjEuMAp3MFc3dTNUME1oWFNmNXNuLzhNMUdMTUp0N0xwS2hMTTg5b2hXNisyWFlRSnJCalN0TUIzMFdjM2tKMGhiZ1VLMkJVVWFrczloK05XR3NGL1huaGZDUT09Cg=="
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Portable Document Editor",
+  "version": "0.1.0",
+  "date": "02/01/2027",
+  "description": "Opens and reads PDF documents on your own device, with search, thumbnails, contents and printing. Editing tools are coming in later versions.",
+  "site": "https://brainstrust-pdf-editor.web.app",
+  "prerelease": false
+}
