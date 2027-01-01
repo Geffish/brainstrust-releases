@@ -1,15 +1,15 @@
 {
-  "version": "0.4.1",
-  "notes": "### Security\n\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
-  "pub_date": "2027-01-01T08:57:58+00:00",
+  "version": "0.4.2",
+  "notes": "### Fixed\n\n- The question about checking for updates at start-up showed without its styling, so it was easy to miss. It now appears as a box again.",
+  "pub_date": "2027-01-01T12:05:00+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shift-scheduler-v0.4.1/ShiftScheduler_0.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSazVHQU04NWRiRzNSYThUaktXMStFTjlqYytCVTBFU1dpTlJxUVFGWk81QVRQbGVqaUFpV0hpdU0raFo2MXpvMFcvZEhNOEgybDZSK3FPbGtiRitkTlZuWkhXanExM2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkyNjQwCWZpbGU6U2hpZnQgU2NoZWR1bGVyXzAuNC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMQpPYTl3N29VekNiMGdrcWg1b2ZEdHRIdTVMcWV2STNnR3dFM2Qzem5hSHlvK3VhQkk5SW15ekdadlFuWklsWVZRYkVqM0RURFpzZXEvK0xpSS9VMmFBZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shift-scheduler-v0.4.2/ShiftScheduler_0.4.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSazVHQU04NWRiRzQyZWExSUdZTTVtU21oWGFRVjB2TTRDdDdwWXNZSlE1ZW1RZnlpMVRUZFBwNlhndnlhZTVkUXA3U3pWK1hKdk85ZlF2OFh0NkZDZ2tDRXN4ZkgxOUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0OTc2CWZpbGU6U2hpZnQgU2NoZWR1bGVyXzAuNC4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMgpjMXNLdVc1Uno3MUZpdTFRYVdIMzJxYXJ0ajlSeWpsazhRNHRNTTMzcllEWnQvdm95OGNSdWtjSldUMTJCTHBXRFZZZHY2bDVOT1BZR01EeC8wcFBDUT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shift-scheduler-v0.4.1/ShiftScheduler_0.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSazVHQU04NWRiRzNSYThUaktXMStFTjlqYytCVTBFU1dpTlJxUVFGWk81QVRQbGVqaUFpV0hpdU0raFo2MXpvMFcvZEhNOEgybDZSK3FPbGtiRitkTlZuWkhXanExM2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkyNjQwCWZpbGU6U2hpZnQgU2NoZWR1bGVyXzAuNC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMQpPYTl3N29VekNiMGdrcWg1b2ZEdHRIdTVMcWV2STNnR3dFM2Qzem5hSHlvK3VhQkk5SW15ekdadlFuWklsWVZRYkVqM0RURFpzZXEvK0xpSS9VMmFBZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shift-scheduler-v0.4.2/ShiftScheduler_0.4.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSazVHQU04NWRiRzQyZWExSUdZTTVtU21oWGFRVjB2TTRDdDdwWXNZSlE1ZW1RZnlpMVRUZFBwNlhndnlhZTVkUXA3U3pWK1hKdk85ZlF2OFh0NkZDZ2tDRXN4ZkgxOUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0OTc2CWZpbGU6U2hpZnQgU2NoZWR1bGVyXzAuNC4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjQuMgpjMXNLdVc1Uno3MUZpdTFRYVdIMzJxYXJ0ajlSeWpsazhRNHRNTTMzcllEWnQvdm95OGNSdWtjSldUMTJCTHBXRFZZZHY2bDVOT1BZR01EeC8wcFBDUT09Cg=="
     }
   }
 }
