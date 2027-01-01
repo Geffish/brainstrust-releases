@@ -1,15 +1,15 @@
 {
-  "version": "2.2.1",
-  "notes": "### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
-  "pub_date": "2027-01-01T08:56:26+00:00",
+  "version": "2.2.2",
+  "notes": "### Fixed\n\n- The question about checking for updates at start-up showed without its styling, so it was easy to miss. It now appears as a box again.",
+  "pub_date": "2027-01-01T14:37:51+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/darkweb-scraper-v2.2.1/DarkWebIntelligenceScraper_2.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2NiUHZuZUtzY09FMnVlTTNVTEJjRVpHcEFwb1N6Z2pFT2taMlNLcnNSM0ptZnNJc09KKzl6UTR0c2k3YWFjZkF1OWlUSitjTWIrdlVqWXBLTFFVMUdVMEgvUUJJSlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkxNDU1CWZpbGU6RGFyayBXZWIgSW50ZWxsaWdlbmNlIFNjcmFwZXJfMi4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMi4xCldMbGY4THo1Rm4xZzlWcEdHTE84RTdDdEJNSUZmN0ptc2hNOFc1SzBvZXRHNlFrMlBxK1JSMC9kNzR2STRJQnBpZTluS3VtbHF3Um9wMmlOb3lzNkN3PT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/darkweb-scraper-v2.2.2/DarkWebIntelligenceScraper_2.2.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2NiUHZuZUtzY0c5Mm8wc1ZFRUVNcS9hdFlGWXRmL0ZiWWhlR0VCNnZpd2EwS041SStjU2I1c0JoRWFXQkhFM25VR2xMb215V20yZmxuT081Vk8wK29RQ0xwenRJUFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1Njc1CWZpbGU6RGFyayBXZWIgSW50ZWxsaWdlbmNlIFNjcmFwZXJfMi4yLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMi4yCkpzMlg3OWJyVDk4MndsQ2JybEo2UHc1MWI3QklqbUVYYk9BZkpjUmJYM08wWGNKMGdDcy9KbFB3T2ZDQkhGVW5KUFZiOC9IcTQ3MngxZHl6dXM4TUJ3PT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/darkweb-scraper-v2.2.1/DarkWebIntelligenceScraper_2.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2NiUHZuZUtzY09FMnVlTTNVTEJjRVpHcEFwb1N6Z2pFT2taMlNLcnNSM0ptZnNJc09KKzl6UTR0c2k3YWFjZkF1OWlUSitjTWIrdlVqWXBLTFFVMUdVMEgvUUJJSlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkxNDU1CWZpbGU6RGFyayBXZWIgSW50ZWxsaWdlbmNlIFNjcmFwZXJfMi4yLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMi4xCldMbGY4THo1Rm4xZzlWcEdHTE84RTdDdEJNSUZmN0ptc2hNOFc1SzBvZXRHNlFrMlBxK1JSMC9kNzR2STRJQnBpZTluS3VtbHF3Um9wMmlOb3lzNkN3PT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/darkweb-scraper-v2.2.2/DarkWebIntelligenceScraper_2.2.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2NiUHZuZUtzY0c5Mm8wc1ZFRUVNcS9hdFlGWXRmL0ZiWWhlR0VCNnZpd2EwS041SStjU2I1c0JoRWFXQkhFM25VR2xMb215V20yZmxuT081Vk8wK29RQ0xwenRJUFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1Njc1CWZpbGU6RGFyayBXZWIgSW50ZWxsaWdlbmNlIFNjcmFwZXJfMi4yLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjIuMi4yCkpzMlg3OWJyVDk4MndsQ2JybEo2UHc1MWI3QklqbUVYYk9BZkpjUmJYM08wWGNKMGdDcy9KbFB3T2ZDQkhGVW5KUFZiOC9IcTQ3MngxZHl6dXM4TUJ3PT0K"
     }
   }
 }
