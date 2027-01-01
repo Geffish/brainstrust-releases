@@ -1,15 +1,15 @@
 {
-  "version": "1.4.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T07:59:51+00:00",
+  "version": "1.4.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T12:27:53+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.4.1/ShotClock_1.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWXpNd2cwOVA1ZGh2K04zVSt0L3JyMzBRWlVpK3R5WTRyU2hOdE9lU3ZNUENMUmovQ1dtSUxyc1F5dVU2RWIveEJnaElFU3hzU2drK3IxNThucGlwSXYweGE1R0VQc3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5NjEwCWZpbGU6U2hvdCBDbG9ja18xLjQuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS40LjEKY1JHeDJseGxEME9mcXUyeGdWUHlYbkl0SUJIUnVRaHpqcDI4OExXS2lsVHdJaTY0NmdBbHVKS2tvMHhCUWZEOUhUUmNBM2lnQXlDT1N3bHM3RzNrRHc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.4.2/ShotClock_1.4.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWXpNd2cwOVA1ZHI3ekNSOEJ6aFFsRC9MVzU2d0dGWEtRVXhJY1hwNTl1alFNUFdsZ1ZVRkpIaFJyZ1plYzBGa2czUnkrcXlTMUl5S2NyUGU0VFFPSjBaNWV6M1NndUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0NDU1CWZpbGU6U2hvdCBDbG9ja18xLjQuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS40LjIKOGNmV1RiT2NVUUJ3NW5BclB4aEtraWFCS3VidWFhekZyNU9vWGVsNlN0ZkJadEFSNWRDU0pZc2V5ekgzZkgvTVpBTFFKZ2tVSXR6MGpJS2lFQzlYRHc9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.4.1/ShotClock_1.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWXpNd2cwOVA1ZGh2K04zVSt0L3JyMzBRWlVpK3R5WTRyU2hOdE9lU3ZNUENMUmovQ1dtSUxyc1F5dVU2RWIveEJnaElFU3hzU2drK3IxNThucGlwSXYweGE1R0VQc3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5NjEwCWZpbGU6U2hvdCBDbG9ja18xLjQuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS40LjEKY1JHeDJseGxEME9mcXUyeGdWUHlYbkl0SUJIUnVRaHpqcDI4OExXS2lsVHdJaTY0NmdBbHVKS2tvMHhCUWZEOUhUUmNBM2lnQXlDT1N3bHM3RzNrRHc9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/shot-clock-v1.4.2/ShotClock_1.4.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWXpNd2cwOVA1ZHI3ekNSOEJ6aFFsRC9MVzU2d0dGWEtRVXhJY1hwNTl1alFNUFdsZ1ZVRkpIaFJyZ1plYzBGa2czUnkrcXlTMUl5S2NyUGU0VFFPSjBaNWV6M1NndUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0NDU1CWZpbGU6U2hvdCBDbG9ja18xLjQuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS40LjIKOGNmV1RiT2NVUUJ3NW5BclB4aEtraWFCS3VidWFhekZyNU9vWGVsNlN0ZkJadEFSNWRDU0pZc2V5ekgzZkgvTVpBTFFKZ2tVSXR6MGpJS2lFQzlYRHc9PQo="
     }
   }
 }
