@@ -1,15 +1,15 @@
 {
-  "version": "0.5.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T06:50:57+00:00",
+  "version": "0.5.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T12:35:48+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.5.1/WiFiSnoop_0.5.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelRTUkJoaDQwU013NEprekd1Rm90TVhLNG54aFRDakYvMUsvekJ6YzZDdXlwT2pEOWNzVGc3RHFSSm9uaDRaNXZCckh2d2pKUStCRys5aVNhbGlQMmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MDI3CWZpbGU6V2lGaSBTbm9vcF8wLjUuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MC41LjEKOWxFYmFZUWJNeUIrQjR5c3J3NzlhT3E2b3U1TENmVys0bXpXclQ1Zi9DYnZHbGlTZlcvU1U1NGpmUmwxSlV1ck1wYTRHcFFyM0tZcndOTjhzbXB4Q1E9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.5.2/WiFiSnoop_0.5.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHemExUkUvLzh2ajN5N0pKb3NBZU0wK0hqQitsenVCc3dVUHBaSmhrT2MzOWszMFVCVE5kbVgwcDNrdlRuL3R0N3FjYit3dmsveTFweWMwVnBYWHVjbUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA2OTAyCWZpbGU6V2lGaSBTbm9vcF8wLjUuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MC41LjIKeXkvSmJJY1BGdTdXTUhnNVJGVXo3U1QzNHJYeFV5Y1FBT1lwV2o0eW45RWJ1K0xMYmh6UzgrUGlucE9UMklSMmV1WlZsUFlTc2pPR24za1BIL042QkE9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.5.1/WiFiSnoop_0.5.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHelRTUkJoaDQwU013NEprekd1Rm90TVhLNG54aFRDakYvMUsvekJ6YzZDdXlwT2pEOWNzVGc3RHFSSm9uaDRaNXZCckh2d2pKUStCRys5aVNhbGlQMmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MDI3CWZpbGU6V2lGaSBTbm9vcF8wLjUuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MC41LjEKOWxFYmFZUWJNeUIrQjR5c3J3NzlhT3E2b3U1TENmVys0bXpXclQ1Zi9DYnZHbGlTZlcvU1U1NGpmUmwxSlV1ck1wYTRHcFFyM0tZcndOTjhzbXB4Q1E9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/wifi-snoop-v0.5.2/WiFiSnoop_0.5.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRblJnZytUU3NHemExUkUvLzh2ajN5N0pKb3NBZU0wK0hqQitsenVCc3dVUHBaSmhrT2MzOWszMFVCVE5kbVgwcDNrdlRuL3R0N3FjYit3dmsveTFweWMwVnBYWHVjbUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA2OTAyCWZpbGU6V2lGaSBTbm9vcF8wLjUuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MC41LjIKeXkvSmJJY1BGdTdXTUhnNVJGVXo3U1QzNHJYeFV5Y1FBT1lwV2o0eW45RWJ1K0xMYmh6UzgrUGlucE9UMklSMmV1WlZsUFlTc2pPR24za1BIL042QkE9PQo="
     }
   }
 }
