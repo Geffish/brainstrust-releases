@@ -12,7 +12,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 
 - [8-Ball League Manager](8-ball-league-manager/) 0.3.0: 
 - [Baseball Cap Mockup Generator](baseball-cap-mockup-generator/) 1.1.2: Design your own baseball caps, or put your team name on 30 ready-made designs. Choose the cap type, shape, materials, colours and closure, add artwork to every panel, and see it all on a 3D cap you can spin.
-- [BitTorrent Search Engine](bittorrent-search-engine/) 2.2.1: 
+- [BitTorrent Search Engine](bittorrent-search-engine/) 2.2.2: 
 - [BrainsTrust Media Player](brainstrust-media-player/) 1.1.0: Cross-platform multimedia player, image viewer and file converter built with Tauri.
 - [Cue Sports Space Planner](cue-sports-space-planner/) 1.2.1: 
 - [CyberShield](cybershield/) 0.3.1: 

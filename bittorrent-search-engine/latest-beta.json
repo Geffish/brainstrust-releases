@@ -1,15 +1,15 @@
 {
-  "version": "2.2.1",
-  "notes": "### Security\n\n- Updated SQLite, the database inside the app, which had a known vulnerability.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
-  "pub_date": "2027-01-01T08:47:10+00:00",
+  "version": "2.2.2",
+  "notes": "### Fixed\n\n- The agreement screen showed as plain, unstyled text, because the app's own security rules blocked its styling. It looks right again.",
+  "pub_date": "2027-01-01T11:54:01+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.2.1/BitTorrentSearchEngine_2.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV1hCQTN4OWU5RllkV3BmWXR1aDh0ZWxoWjRxS2g5Q05IR1NUaHFjaEgrU3ZtcmVxNjYvVlFRNjVQRGhpeGdINXU0eTNQbTJ3WFkvdFhlaitrN2tJd2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg4ODMwCWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjIuMQpYUWZVWEN6S3lsZklCNVFLVXdNVXZYSDNZZW9rV1NlVlpSblpSY3RPMFgwOTVVVlJWa09VREdGT1Jrb2VqOGdnekxHQkFJYm1DRWsybFJCQUxUOWtCQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.2.2/BitTorrentSearchEngine_2.2.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV2RTSVFCbDlGQ3FuZFBqSitNRXNvZDEyODh1T09yaTRvZEhlQllVNEZXS3V2RSt4WklyR1hReWFXbDluY2tNQU1GeGFRN1FpaGVCTXdYVTFMVm5wMmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0Mjk1CWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMi4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjIuMgpueFpSZ2ZndWdXTHZETnBNbE5GbWo1MVhCYkNZY3NFNEN1WFNxM3NhclZ2eGI3MkVLbFZjMmVVQkFQOXY3VElxT2RGZmN3N1hObUJmd1hxUTJqcmZDQT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.2.1/BitTorrentSearchEngine_2.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV1hCQTN4OWU5RllkV3BmWXR1aDh0ZWxoWjRxS2g5Q05IR1NUaHFjaEgrU3ZtcmVxNjYvVlFRNjVQRGhpeGdINXU0eTNQbTJ3WFkvdFhlaitrN2tJd2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg4ODMwCWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjIuMQpYUWZVWEN6S3lsZklCNVFLVXdNVXZYSDNZZW9rV1NlVlpSblpSY3RPMFgwOTVVVlJWa09VREdGT1Jrb2VqOGdnekxHQkFJYm1DRWsybFJCQUxUOWtCQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.2.2/BitTorrentSearchEngine_2.2.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV2RTSVFCbDlGQ3FuZFBqSitNRXNvZDEyODh1T09yaTRvZEhlQllVNEZXS3V2RSt4WklyR1hReWFXbDluY2tNQU1GeGFRN1FpaGVCTXdYVTFMVm5wMmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA0Mjk1CWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMi4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjIuMgpueFpSZ2ZndWdXTHZETnBNbE5GbWo1MVhCYkNZY3NFNEN1WFNxM3NhclZ2eGI3MkVLbFZjMmVVQkFQOXY3VElxT2RGZmN3N1hObUJmd1hxUTJqcmZDQT09Cg=="
     }
   }
 }
