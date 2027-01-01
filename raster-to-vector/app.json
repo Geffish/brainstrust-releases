@@ -1,7 +1,7 @@
 {
   "name": "Raster to Vector",
-  "version": "1.3.1",
-  "date": "31/12/2026",
+  "version": "1.3.2",
+  "date": "01/01/2027",
   "description": "Turns a picture made of pixels into a vector drawing that scales cleanly, for cutting machines, laser engravers, sign-making, printing and CAD.",
   "site": "https://brainstrust-raster-to-vector.web.app",
   "prerelease": false
