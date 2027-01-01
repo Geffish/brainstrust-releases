@@ -1,15 +1,15 @@
 {
-  "version": "0.6.2",
-  "notes": "### Changed\n\n- Removed the template notice from the End User Licence Agreement, Terms of Service, Privacy Policy and Copyright Notice. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T06:20:50+00:00",
+  "version": "0.6.3",
+  "notes": "### Security\n\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T15:53:31+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.2/KestrelMail_0.6.2_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeGFHd21sb05scGJLbXFNN2tzLzdIbFQyQ1VCUVlRS3hwakxna2pKVzJRZ0t0bW1McVQ3WWdEVjE3cnV6RnNnSTY5MzROcWJmTGg2dFJ2YWlPb3MxVFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk2NjE0CWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMgpjZnNub2Zwd2JDN1ZadHMwWjZKd1dqbGlEQ2Y0V2ZxNmxnVHArVnloZ21mSmdtYmE3ZWFTT1laTlZ3K0FzVnBMT2ZxKys4WmNaRzFCendzV3dmaW9EQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.3/KestrelMail_0.6.3_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeFNFN1UwbXIzRkZoaDdrNGZmMnNhSGxRSlEzUWxEZGlERVYvcVBzZUQrd0NId29XSzhTMWNWclc2V2FJcVRmRDdmZnAvcjdxQzdEK3FicUVza2E4QWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk3NTIxCWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4zX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMwpVTUJOYXNTZGtrSXZsZWZUWlNqeVVGRVM5VmRqUjN3WXBSYitJZTBBSHZDWEFwMldNU3k2QTV1MlhSZStpL3A1bEUrUVZ0V25IQTAvdHZjZ0RZWmtEQT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.2/KestrelMail_0.6.2_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeGFHd21sb05scGJLbXFNN2tzLzdIbFQyQ1VCUVlRS3hwakxna2pKVzJRZ0t0bW1McVQ3WWdEVjE3cnV6RnNnSTY5MzROcWJmTGg2dFJ2YWlPb3MxVFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk2NjE0CWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMgpjZnNub2Zwd2JDN1ZadHMwWjZKd1dqbGlEQ2Y0V2ZxNmxnVHArVnloZ21mSmdtYmE3ZWFTT1laTlZ3K0FzVnBMT2ZxKys4WmNaRzFCendzV3dmaW9EQT09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/kestrel-mail-v0.6.3/KestrelMail_0.6.3_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUFhWeFNIRlJzeFNFN1UwbXIzRkZoaDdrNGZmMnNhSGxRSlEzUWxEZGlERVYvcVBzZUQrd0NId29XSzhTMWNWclc2V2FJcVRmRDdmZnAvcjdxQzdEK3FicUVza2E4QWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk3NTIxCWZpbGU6S2VzdHJlbCBNYWlsXzAuNi4zX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjYuMwpVTUJOYXNTZGtrSXZsZWZUWlNqeVVGRVM5VmRqUjN3WXBSYitJZTBBSHZDWEFwMldNU3k2QTV1MlhSZStpL3A1bEUrUVZ0V25IQTAvdHZjZ0RZWmtEQT09Cg=="
     }
   }
 }
