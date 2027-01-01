@@ -1,15 +1,15 @@
 {
-  "version": "0.3.1",
-  "notes": "### Fixed\n\n- Boxes no longer close when you press inside them and let go outside, as when selecting text.\n\n### Security\n\n- The app's window now only loads content that comes with the app, so text from a file or the internet can't run as a program in it.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
-  "pub_date": "2027-01-01T08:48:56+00:00",
+  "version": "0.3.2",
+  "notes": "### Fixed\n\n- The Firewall page no longer shows \"CoInitializeEx failed: Cannot change thread mode after it is set\", and firewall profiles and rules load again.\n- The Security Score no longer stays on \"Loading...\".",
+  "pub_date": "2027-01-01T15:47:57+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.3.1/CyberShield_0.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNTQwZk9DUnBEWnBMQ1Z2NGhiM3hxVlpXbkhkeUNnZmVHaktRVHJTdm93REV5TmxIMTdTUnlIRkxmWUh6UCtseDNwN3g2SFRra0FYdGd1dnBxNW9UclFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkwODg3CWZpbGU6Q3liZXJTaGllbGRfMC4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4xClJsUU83M2dtUHBTb05KTnNyREhBL0JlQ0x5QjhwSzN0MnUrMThOenFQSWRMeHliRUNQWDJiSEdjODZ4TE5UMFMybFk3UnhMSzNra2dtcmdBMEZrL0FnPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.3.2/CyberShield_0.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNTdURElyNTRjYW12R3ZUaWEvZEpPNDlEOS9wci91cTBzOHoyK2pkRTZ3c1pDdW92OGhHSlBZQUFnOXlzWW9oRjFRTTFsYnprUGxJcU1VSUtjOFFFcEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE4NDE2CWZpbGU6Q3liZXJTaGllbGRfMC4zLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4yCkx3OW03eVZMbWFwQ3BZZEMwTDI5UlJLNExxOWh6ZWlhcXVzY3JGWG5LZnArdkJvMno2OHRHZFJxeTNjUG0wWHNCQjZ2OXdEaG52dm1xeG5EZnRrSkNnPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.3.1/CyberShield_0.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNTQwZk9DUnBEWnBMQ1Z2NGhiM3hxVlpXbkhkeUNnZmVHaktRVHJTdm93REV5TmxIMTdTUnlIRkxmWUh6UCtseDNwN3g2SFRra0FYdGd1dnBxNW9UclFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkwODg3CWZpbGU6Q3liZXJTaGllbGRfMC4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4xClJsUU83M2dtUHBTb05KTnNyREhBL0JlQ0x5QjhwSzN0MnUrMThOenFQSWRMeHliRUNQWDJiSEdjODZ4TE5UMFMybFk3UnhMSzNra2dtcmdBMEZrL0FnPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cybershield-v0.3.2/CyberShield_0.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzBrdElVWndVNTdURElyNTRjYW12R3ZUaWEvZEpPNDlEOS9wci91cTBzOHoyK2pkRTZ3c1pDdW92OGhHSlBZQUFnOXlzWW9oRjFRTTFsYnprUGxJcU1VSUtjOFFFcEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE4NDE2CWZpbGU6Q3liZXJTaGllbGRfMC4zLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMy4yCkx3OW03eVZMbWFwQ3BZZEMwTDI5UlJLNExxOWh6ZWlhcXVzY3JGWG5LZnArdkJvMno2OHRHZFJxeTNjUG0wWHNCQjZ2OXdEaG52dm1xeG5EZnRrSkNnPT0K"
     }
   }
 }
