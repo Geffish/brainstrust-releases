@@ -14,7 +14,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Baseball Cap Mockup Generator](baseball-cap-mockup-generator/) 1.1.1: Design your own baseball caps, or put your team name on 30 ready-made designs. Choose the cap type, shape, materials, colours and closure, add artwork to every panel, and see it all on a 3D cap you can spin.
 - [BitTorrent Search Engine](bittorrent-search-engine/) 2.2.1: 
 - [BrainsTrust Media Player](brainstrust-media-player/) 1.1.0: Cross-platform multimedia player, image viewer and file converter built with Tauri.
-- [Cue Sports Space Planner](cue-sports-space-planner/) 1.2.0: 
+- [Cue Sports Space Planner](cue-sports-space-planner/) 1.2.1: 
 - [CyberShield](cybershield/) 0.3.0: 
 - [Dark Web Intelligence Scraper](darkweb-scraper/) 2.2.0: 
 - [Debloater for Windows](debloater-for-windows/) 1.3.1: Cleans up a Windows PC: removes trialware and unwanted preinstalled apps, reviews privacy settings, and turns off unneeded startup items and services.

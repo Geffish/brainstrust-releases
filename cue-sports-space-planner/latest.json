@@ -1,15 +1,15 @@
 {
-  "version": "1.2.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- The control panel's sections (Add a table, Minimum cue clearance, Selected table, Zoom, Layout file) are now collapsible: closed to start with, and opening one closes the others.",
-  "pub_date": "2026-12-29T12:10:44+00:00",
+  "version": "1.2.1",
+  "notes": "### Fixed\n\n- Boxes no longer close when you press inside them and let go outside, as when selecting text.\n\n### Security\n\n- The app's window now only loads content that comes with the app, so text from a file or the internet can't run as a program in it.\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T08:47:40+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.2.0/CueSportsSpacePlanner_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHVockRaaXJFM0s4TXR4b3poNzJBR3Q5L24wNkpOSUlvdGI1cVFvN283djZ0Z0hlUFpKajJHY3p1S1hFamgvTDRkVHVBcWdCQkVYL3ZiMjF5NWhXMndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ1MTczCWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApkWnMyaHpuSVBxUTE0SWNFOUhwam03T3ZaQlZlRldGbGprY3dPOVpFcXJPa0FxMHVDNnVoV3RJNVVCZmdVNEw0RGxUZG04b1JDemkwazl6T0RwZjZEdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.2.1/CueSportsSpacePlanner_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHZ5TGY4YXdCek5KZUVXek4yODFVM3FYZG1nQ3U4b0k2TTl0TGJkM2MwRkY3d3ZxSjNLVGZmc1A3NWQzR3BENWV2MEJETG5QZmh0U044T0VsYWNvL0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5OTI1CWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMQppdnMxUWxlK2ZnSnhRVjNQc3BJQVV0WWNPcHNGYjVIUUJVeWJPaHhnS3VqNnFYRTNmV0JUdzVRamlSY2g1VXVMUDFBamlwUG91ZG12SjFzVnFLNUtCZz09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.2.0/CueSportsSpacePlanner_1.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHVockRaaXJFM0s4TXR4b3poNzJBR3Q5L24wNkpOSUlvdGI1cVFvN283djZ0Z0hlUFpKajJHY3p1S1hFamgvTDRkVHVBcWdCQkVYL3ZiMjF5NWhXMndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ1MTczCWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMApkWnMyaHpuSVBxUTE0SWNFOUhwam03T3ZaQlZlRldGbGprY3dPOVpFcXJPa0FxMHVDNnVoV3RJNVVCZmdVNEw0RGxUZG04b1JDemkwazl6T0RwZjZEdz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/cue-sports-space-planner-v1.2.1/CueSportsSpacePlanner_1.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWUxIV2lQZ0kxWHZ5TGY4YXdCek5KZUVXek4yODFVM3FYZG1nQ3U4b0k2TTl0TGJkM2MwRkY3d3ZxSjNLVGZmc1A3NWQzR3BENWV2MEJETG5QZmh0U044T0VsYWNvL0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5OTI1CWZpbGU6Q3VlIFNwb3J0cyBTcGFjZSBQbGFubmVyXzEuMi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjIuMQppdnMxUWxlK2ZnSnhRVjNQc3BJQVV0WWNPcHNGYjVIUUJVeWJPaHhnS3VqNnFYRTNmV0JUdzVRamlSY2g1VXVMUDFBamlwUG91ZG12SjFzVnFLNUtCZz09Cg=="
     }
   }
 }
