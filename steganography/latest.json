@@ -1,15 +1,15 @@
 {
-  "version": "1.4.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T08:00:58+00:00",
+  "version": "1.4.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T12:15:03+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/steganography-v1.4.1/Steganography_1.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWS9wVUx6RUVwU2lUd3MxaFdXUmQ1YnpIRy93Q0NzQk5PZmt6U24xSkdnL296c3V6M2w1dHhiRCtTd3FRbjEvMHI5WmZZU1JpaXdGYWJGU3ZEb0d4MHpKYzRyN3NRV1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAwMTIxCWZpbGU6U3RlZ2Fub2dyYXBoeV8xLjQuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS40LjEKM3FObWpwOHNzQzg1VWpRcUpwejluNEpjTlkvSzdwbGwzS01yakJCK2lrc2NUemw0dnNPZ2Jqb2tPK0RHNG9DUkZBK0lYWmpCVkdTQkJTQjdhL2pRRFE9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/steganography-v1.4.2/Steganography_1.4.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWS9wVUx6RUVwU2dTMGY2eUs2VFhIT1c1MmYrVTNIdno2RzkzN2hRQXlnbkJmT2RjMzgzblg4WGVTNDA4N0lBb2ZlU0xWeWV1ZjBnQmxiYlRsNFI4V3ZrcFZFNlpqaWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1MjcyCWZpbGU6U3RlZ2Fub2dyYXBoeV8xLjQuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS40LjIKVURnRzBZVGUvRmlaeHgyYUdlZ3BHNjBWQmQ3YTR3SzFZdEszOUp1UlBtcFFUMFZ6R1ZTdVNLR0hnd1RaWmcvSW1jbVhMVmtyS3JPSFhacEgvLyt2QUE9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/steganography-v1.4.1/Steganography_1.4.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWS9wVUx6RUVwU2lUd3MxaFdXUmQ1YnpIRy93Q0NzQk5PZmt6U24xSkdnL296c3V6M2w1dHhiRCtTd3FRbjEvMHI5WmZZU1JpaXdGYWJGU3ZEb0d4MHpKYzRyN3NRV1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAwMTIxCWZpbGU6U3RlZ2Fub2dyYXBoeV8xLjQuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS40LjEKM3FObWpwOHNzQzg1VWpRcUpwejluNEpjTlkvSzdwbGwzS01yakJCK2lrc2NUemw0dnNPZ2Jqb2tPK0RHNG9DUkZBK0lYWmpCVkdTQkJTQjdhL2pRRFE9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/steganography-v1.4.2/Steganography_1.4.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWS9wVUx6RUVwU2dTMGY2eUs2VFhIT1c1MmYrVTNIdno2RzkzN2hRQXlnbkJmT2RjMzgzblg4WGVTNDA4N0lBb2ZlU0xWeWV1ZjBnQmxiYlRsNFI4V3ZrcFZFNlpqaWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA1MjcyCWZpbGU6U3RlZ2Fub2dyYXBoeV8xLjQuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS40LjIKVURnRzBZVGUvRmlaeHgyYUdlZ3BHNjBWQmQ3YTR3SzFZdEszOUp1UlBtcFFUMFZ6R1ZTdVNLR0hnd1RaWmcvSW1jbVhMVmtyS3JPSFhacEgvLyt2QUE9PQo="
     }
   }
 }

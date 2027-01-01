@@ -45,7 +45,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [Shift Scheduler](shift-scheduler/) 0.4.2: Desktop employee shift scheduler with multi-venue rosters and configurable pay rates
 - [Shirt Mockup Studio](shirt-mockup/) 1.2.0: Designs T-shirts, polos and hoodies on a 3D garment, with flat templates to draw on and print-ready panels to send to a printer.
 - [Shot Clock](shot-clock/) 1.4.1: A shot clock and two-player scoreboard for pool competitions.
-- [Steganography](steganography/) 1.4.1: Hides a text file inside a picture, encrypted with a password, and gets it back out.
+- [Steganography](steganography/) 1.4.2: Hides a text file inside a picture, encrypted with a password, and gets it back out.
 - [Subnet Calculator](subnet-calculator/) 1.4.1: Plans IPv4 and IPv6 networks: subnets, VLSM and address details.
 - [Torrent Agent](torrent-agent/) 0.6.0: Downloads and manages torrents and magnet links, with built-in search, RSS automatic downloads and a speed schedule. Windows desktop app, portable app and a headless server with a web interface.
 - [Universal Updater](universal-updater/) 1.2.1: Checks every package manager on your PC for updates in one place (winget, Microsoft Store, Chocolatey, Scoop, pip and npm, plus Windows Update), shows what would change, and updates what you choose with the output live on screen.
