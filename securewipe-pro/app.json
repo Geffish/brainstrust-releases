@@ -1,7 +1,7 @@
 {
   "name": "SecureWipe Pro",
-  "version": "1.3.1",
-  "date": "31/12/2026",
+  "version": "1.3.2",
+  "date": "01/01/2027",
   "description": "Overwrites a drive's free space so deleted files can't be recovered, without touching the files still on it.",
   "site": "https://brainstrust-disk-wiper.web.app",
   "prerelease": false

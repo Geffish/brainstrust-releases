@@ -1,15 +1,15 @@
 {
-  "version": "1.3.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T06:49:01+00:00",
+  "version": "1.3.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Secure Format no longer runs its administrator step from a file in the temporary folder, which another program could have changed while Windows asked for permission.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T08:49:39+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.3.1/SecureWipePro_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlg3MkY1dEo5T3VEWVpPSlFQRmNpTGh5Mk1sbkpZaHpUZ1JBaHUvcjJVdmlsY2d3MFA0eXJjNTlvTjFPSzRmWWp6S1k3NEt0UE9RSndmS2dwNGRzWUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4MDYwCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4xCmxOWEVhUkZIazFsS01Bc0FBSmFMMTArdXV5OFFVNmIrc0IyclEwa0ZybHBCNTRXaEFEU2NGYWptdkNrYy9leVVoeGJxNktYa3N6bmY2NEs2ZllDRUJnPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.3.2/SecureWipePro_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYllreHVEdTZPT29sWmhVSklzQnluOTN6QjdGRjREUHJTSHBKSVRMODFzaU9Wa29pVUlXWTZndnpzWUlva1VmRmlVVm1QZmUxMGJzK285TmdmWmhDMVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkxOTEzCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4zLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4yCnp4QTBzYitJQ01wQ05BMmE4TGFXbnM3NlJyMXREQzBIblBpRXE3VHFtVzVHdzlkSDJ3a1hQeU5DUlZPV3BRVlJvb3hsTzJqb21DenVRKzMrdE9lYUJRPT0K"
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.3.1/SecureWipePro_1.3.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYlg3MkY1dEo5T3VEWVpPSlFQRmNpTGh5Mk1sbkpZaHpUZ1JBaHUvcjJVdmlsY2d3MFA0eXJjNTlvTjFPSzRmWWp6S1k3NEt0UE9RSndmS2dwNGRzWUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk4MDYwCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4zLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4xCmxOWEVhUkZIazFsS01Bc0FBSmFMMTArdXV5OFFVNmIrc0IyclEwa0ZybHBCNTRXaEFEU2NGYWptdkNrYy9leVVoeGJxNktYa3N6bmY2NEs2ZllDRUJnPT0K"
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/securewipe-pro-v1.3.2/SecureWipePro_1.3.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRk4vZEk2aTFIYllreHVEdTZPT29sWmhVSklzQnluOTN6QjdGRjREUHJTSHBKSVRMODFzaU9Wa29pVUlXWTZndnpzWUlva1VmRmlVVm1QZmUxMGJzK285TmdmWmhDMVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkxOTEzCWZpbGU6U2VjdXJlV2lwZSBQcm9fMS4zLjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMy4yCnp4QTBzYitJQ01wQ05BMmE4TGFXbnM3NlJyMXREQzBIblBpRXE3VHFtVzVHdzlkSDJ3a1hQeU5DUlZPV3BRVlJvb3hsTzJqb21DenVRKzMrdE9lYUJRPT0K"
     }
   }
 }
