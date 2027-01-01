@@ -1,15 +1,15 @@
 {
-  "version": "1.2.1",
-  "notes": "### Changed\n\n- Removed the template notice from the legal documents. The terms haven't changed, so you don't need to accept them again.",
-  "pub_date": "2026-12-31T08:47:24+00:00",
+  "version": "1.2.2",
+  "notes": "### Fixed\n\n- Boxes no longer close while you're using them. Pressing in a field and letting go outside the box, as when selecting text, closed it and lost what you'd typed. Cancelling a file picker did the same.\n\n### Security\n\n- Android: your data goes into a cloud backup only when the phone can encrypt the backup itself first. Copying to a new phone still works.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T13:08:46+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.2.1/NetworkTools_1.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VEdRUmZpMVc0NWtlNTBYdUxtbUdrMWc4T0NoaFVjNzlvSjgvV3dwYXRCQ1FERndqZUIzTjVXUU5xVTIzVHpCbjZwRTV6c3V2dEJwV2R3T0k5bnlndXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA2MTk1CWZpbGU6TmV0d29yayBUb29sc18xLjIuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjEKOGpBY0VwWkdNNjNOTUhKSHdLdi9VSzdmekt4SkhwcjloNno0RnB5UjJWZFQrSERGZmg3T3pzMnhHNDFDSi9oZWd1RjE1WWd6OWdYQ3hiblNTTDZOQ2c9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.2.2/NetworkTools_1.2.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VERYcEtIQWxOVzhEcDdWTy85QTcxQ3lpZWloMWNDRjFBMnJHejQ2Y25PYi9YSDNKYlZwa3hLc21wZkJWMXNES3dwTzcvbjd6UnBocjhPNzgvcHcrNHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk5MjA5CWZpbGU6TmV0d29yayBUb29sc18xLjIuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjIKSjR0OUd4cEZBRUg4SWV2a21aRFJjQkRsRHQ2NG9qMlZuUE81VlBZR2dQWGV6T2M2eXNsTlZYRXlZa0hWek02akFSZWR1YWUyS3N4cWNKNUtBQS84RHc9PQo="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.2.1/NetworkTools_1.2.1_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VEdRUmZpMVc0NWtlNTBYdUxtbUdrMWc4T0NoaFVjNzlvSjgvV3dwYXRCQ1FERndqZUIzTjVXUU5xVTIzVHpCbjZwRTV6c3V2dEJwV2R3T0k5bnlndXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA2MTk1CWZpbGU6TmV0d29yayBUb29sc18xLjIuMV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjEKOGpBY0VwWkdNNjNOTUhKSHdLdi9VSzdmekt4SkhwcjloNno0RnB5UjJWZFQrSERGZmg3T3pzMnhHNDFDSi9oZWd1RjE1WWd6OWdYQ3hiblNTTDZOQ2c9PQo="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/network-tools-v1.2.2/NetworkTools_1.2.2_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMUFZOStZSGJ4VERYcEtIQWxOVzhEcDdWTy85QTcxQ3lpZWloMWNDRjFBMnJHejQ2Y25PYi9YSDNKYlZwa3hLc21wZkJWMXNES3dwTzcvbjd6UnBocjhPNzgvcHcrNHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk5MjA5CWZpbGU6TmV0d29yayBUb29sc18xLjIuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MS4yLjIKSjR0OUd4cEZBRUg4SWV2a21aRFJjQkRsRHQ2NG9qMlZuUE81VlBZR2dQWGV6T2M2eXNsTlZYRXlZa0hWek02akFSZWR1YWUyS3N4cWNKNUtBQS84RHc9PQo="
     }
   }
 }
