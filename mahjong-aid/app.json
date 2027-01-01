@@ -1,7 +1,7 @@
 {
   "name": "Mahjong Aid",
-  "version": "0.4.1",
-  "date": "31/12/2026",
+  "version": "0.4.2",
+  "date": "01/01/2027",
   "description": "Helps you learn mahjong: photograph your rack and Mahjong Aid reads your tiles on your phone, shows the best way to group them, which tile to throw out and which scoring hands to aim for, with each combination explained, for Hong Kong, Riichi, Chinese Official, Taiwanese and Western rules.",
   "site": "https://brainstrust-mahjong-aid.web.app",
   "prerelease": false
