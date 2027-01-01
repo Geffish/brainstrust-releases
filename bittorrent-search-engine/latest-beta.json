@@ -1,15 +1,15 @@
 {
-  "version": "2.2.0",
-  "notes": "### Changed\n\n- Every screen now scrolls to content below or beside the window, by mouse wheel (Shift + wheel sideways), touchpad, swipe or keyboard, not only with Tab. Scroll bars are hidden unless a list or log needs one.\n- Click and drag any screen with the mouse to scroll it up, down, left or right when part of it is out of view. Buttons, fields, sliders and text selection work as before.\n- The search side scrolls as a whole when the filters don't fit; the results list keeps its scroll bar.",
-  "pub_date": "2026-12-29T07:36:42+00:00",
+  "version": "2.2.1",
+  "notes": "### Security\n\n- Updated SQLite, the database inside the app, which had a known vulnerability.\n- Updated the libraries inside the app that had known vulnerabilities, and removed the developer's folder names from the app's files.",
+  "pub_date": "2027-01-01T08:47:10+00:00",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.2.0/BitTorrentSearchEngine_2.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV2ZXMVhKTDNubnZJaUpjRWFSNVp0cDJwL2JFQnZROWRDUy9FeVRhQXFWdTV3ZjJOeldXcFhBbWdzM1hIYmk3eExQZDdsMlRweEQyN1VNeVIvNlA0V2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI5NzYxCWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjIuMAp5VDFCejMzN3UyMkdZK1ZxUEt6L2xEWWFtb08rNnU3aGUrb2U2WEJyVGY3STFYTXRnMDZwV3Q0ZEVmdW1qSnhJRnNaRzlGZTMxa3BrYjNOWTFsRkhDZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.2.1/BitTorrentSearchEngine_2.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV1hCQTN4OWU5RllkV3BmWXR1aDh0ZWxoWjRxS2g5Q05IR1NUaHFjaEgrU3ZtcmVxNjYvVlFRNjVQRGhpeGdINXU0eTNQbTJ3WFkvdFhlaitrN2tJd2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg4ODMwCWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjIuMQpYUWZVWEN6S3lsZklCNVFLVXdNVXZYSDNZZW9rV1NlVlpSblpSY3RPMFgwOTVVVlJWa09VREdGT1Jrb2VqOGdnekxHQkFJYm1DRWsybFJCQUxUOWtCQT09Cg=="
     },
     "windows-x86_64-msi": {
-      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.2.0/BitTorrentSearchEngine_2.2.0_x64.setup.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV2ZXMVhKTDNubnZJaUpjRWFSNVp0cDJwL2JFQnZROWRDUy9FeVRhQXFWdTV3ZjJOeldXcFhBbWdzM1hIYmk3eExQZDdsMlRweEQyN1VNeVIvNlA0V2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI5NzYxCWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMi4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjIuMAp5VDFCejMzN3UyMkdZK1ZxUEt6L2xEWWFtb08rNnU3aGUrb2U2WEJyVGY3STFYTXRnMDZwV3Q0ZEVmdW1qSnhJRnNaRzlGZTMxa3BrYjNOWTFsRkhDZz09Cg=="
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/bittorrent-search-engine-v2.2.1/BitTorrentSearchEngine_2.2.1_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWEMvRUpEeGpSV1hCQTN4OWU5RllkV3BmWXR1aDh0ZWxoWjRxS2g5Q05IR1NUaHFjaEgrU3ZtcmVxNjYvVlFRNjVQRGhpeGdINXU0eTNQbTJ3WFkvdFhlaitrN2tJd2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg4ODMwCWZpbGU6Qml0VG9ycmVudCBTZWFyY2ggRW5naW5lXzIuMi4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoyLjIuMQpYUWZVWEN6S3lsZklCNVFLVXdNVXZYSDNZZW9rV1NlVlpSblpSY3RPMFgwOTVVVlJWa09VREdGT1Jrb2VqOGdnekxHQkFJYm1DRWsybFJCQUxUOWtCQT09Cg=="
     }
   }
 }
