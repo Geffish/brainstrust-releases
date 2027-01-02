@@ -1,0 +1,8 @@
+{
+  "name": "Forensic File Recovery",
+  "version": "1.0.0",
+  "date": "02/01/2027",
+  "description": "Scans drives and disk images for deleted files and recovers them to another drive, without changing the drive it scans.",
+  "site": "https://brainstrust-file-recovery.web.app",
+  "prerelease": false
+}

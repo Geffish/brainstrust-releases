@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "First release.\n\n### Added\n\n- **Quick scan** reads a drive's own lists of files (NTFS, FAT12, FAT16, FAT32 and exFAT) and finds deleted files with their names, folders and dates.\n- **Deep scan** also searches all the free space for more than 40 kinds of file by their contents, for when the lists are gone or the drive was formatted.\n- Scan a drive letter, a whole disk or a disk image. The drive is only ever read, never changed.\n- A map of the drive shows where deleted files turn up, with progress, speed and time left. Stop early and keep what's been found.\n- Filter by name or folder, type, condition, size and date, and sort by any column, even with millions of files.\n- Each file shows how likely it is to be complete, and why.\n- Recover to another drive, with the original folders if you like. Saving to the scanned drive is refused, and nothing is ever replaced.\n- A recovery report (CSV) with each file's original place and SHA-256 checksum.\n- Windows installer, and a portable EXE that runs from a USB stick.\n- A searchable Help Guide (press **F1**), light and dark themes, update checks if you want them, and backup and restore of your settings.",
+  "pub_date": "2027-01-02T04:48:41+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/forensic-file-recovery-v1.0.0/ForensicFileRecovery_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMEw0VCtGalBOMXdVWGhZaDZWa2pTNlk3VEhwRWRnNlM4aXg0UDhxVW45ZStNYWxkcFNDTkhDQWVOVkZUd2IxeHMrZU1zdjcwd2xQVEdremNBRHkrZEdkSE1XcTMwS2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY1Mjg1CWZpbGU6Rm9yZW5zaWMgRmlsZSBSZWNvdmVyeV8xLjAuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjAKNlF4SXZsL20wMnAvWFFVcy9xZS9SMVRsNi9yNkc5ZVJjUDczZkg0MEQ2blJLeGFYSEtqa1JXbWpYNzFlaGEvRlRYcHljdVR4M3VicndWMGxLZVdNRHc9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/Geffish/brainstrust-releases/releases/download/forensic-file-recovery-v1.0.0/ForensicFileRecovery_1.0.0_x64.setup.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMEw0VCtGalBOMXdVWGhZaDZWa2pTNlk3VEhwRWRnNlM4aXg0UDhxVW45ZStNYWxkcFNDTkhDQWVOVkZUd2IxeHMrZU1zdjcwd2xQVEdremNBRHkrZEdkSE1XcTMwS2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY1Mjg1CWZpbGU6Rm9yZW5zaWMgRmlsZSBSZWNvdmVyeV8xLjAuMF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjAKNlF4SXZsL20wMnAvWFFVcy9xZS9SMVRsNi9yNkc5ZVJjUDczZkg0MEQ2blJLeGFYSEtqa1JXbWpYNzFlaGEvRlRYcHljdVR4M3VicndWMGxLZVdNRHc9PQo="
+    }
+  }
+}
