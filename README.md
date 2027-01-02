@@ -15,7 +15,7 @@ Windows files aren't code-signed yet, so Windows SmartScreen may warn before ins
 - [BitTorrent Search Engine](bittorrent-search-engine/) 2.2.2: 
 - [BrainsTrust Media Player](brainstrust-media-player/) 1.1.0: Cross-platform multimedia player, image viewer and file converter built with Tauri.
 - [Cue Sports Space Planner](cue-sports-space-planner/) 1.2.1: 
-- [CyberShield](cybershield/) 0.3.2: 
+- [CyberShield](cybershield/) 0.3.3: 
 - [Dark Web Intelligence Scraper](darkweb-scraper/) 2.2.2: 
 - [Debloater for Windows](debloater-for-windows/) 1.3.2: Cleans up a Windows PC: removes trialware and unwanted preinstalled apps, reviews privacy settings, and turns off unneeded startup items and services.
 - [Dork Builder](dork-builder/) 1.3.2: Builds advanced search queries that show what a website exposes by mistake, for checking sites you're responsible for.
